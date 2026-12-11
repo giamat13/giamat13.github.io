@@ -28,4 +28,7 @@ for (const r of repos) {
 }
 out.sort((a, b) => b.pushed.localeCompare(a.pushed));
 writeFileSync('projects.json', JSON.stringify(out, null, 1));
+// keep the count in the static HTML (tab title, share preview, headline before JS runs) in sync
+const html = readFileSync('index.html', 'utf8');
+writeFileSync('index.html', html.replace(/\b\d+ (things|projects)\b/g, `${out.length} $1`));
 console.log(`${out.length} projects`);
