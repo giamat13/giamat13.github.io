@@ -913,17 +913,6 @@
   "pushed": "2026-07-30T09:25:39Z"
  },
  {
-  "name": "Claude-usage-dashboard",
-  "title": "Claude usage dashboard",
-  "description": "",
-  "language": "HTML",
-  "site": null,
-  "download": "https://github.com/giamat13/Claude-usage-dashboard/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/Claude-usage-dashboard",
-  "pushed": "2026-07-29T14:16:18Z"
- },
- {
   "name": "minecraft-food-mod",
   "title": "minecraft food mod",
   "description": "",
