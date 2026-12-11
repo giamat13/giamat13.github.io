@@ -67,12 +67,13 @@ h2 em{font-style:normal;font-size:.9rem;color:var(--mut);font-weight:500;margin-
 .huge .av{width:60px;height:60px;border-radius:17px;font-size:1.6rem}
 .t{font-weight:700;overflow-wrap:anywhere;flex:1;letter-spacing:-.01em}
 .huge .t{font-size:1.4rem}
-.meta{display:flex;gap:8px;align-items:center;color:var(--mut);font-size:.82rem;position:relative}
+.d{margin:0;color:var(--mut);font-size:.92rem;position:relative;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.meta{flex-wrap:wrap;display:flex;gap:8px;align-items:center;color:var(--mut);font-size:.82rem;position:relative}
 .tag{border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em}
 .tag.site{color:#34d399;border-color:color-mix(in srgb,#34d399 40%,transparent)}
-.tag.dl{color:#fbbf24;border-color:color-mix(in srgb,#fbbf24 40%,transparent)}
-.btns{display:flex;gap:8px;margin-top:auto;position:relative}
-a.b{flex:1;display:flex;justify-content:center;align-items:center;gap:6px;padding:10px 14px;border-radius:11px;border:1px solid var(--line);color:var(--fg);text-decoration:none;font-size:.9rem;font-weight:500;transition:.2s}
+select{padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font:inherit;font-size:.9rem}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;position:relative}
+a.b{flex:1 1 auto;white-space:nowrap;display:flex;justify-content:center;align-items:center;gap:6px;padding:10px 14px;border-radius:11px;border:1px solid var(--line);color:var(--fg);text-decoration:none;font-size:.9rem;font-weight:500;transition:.2s}
 a.b:hover{border-color:var(--a);background:color-mix(in srgb,var(--a) 10%,transparent)}
 a.b.main{background:linear-gradient(100deg,var(--a),var(--b));border:0;color:#fff;font-weight:700;box-shadow:0 8px 22px -10px var(--a)}
 a.b.main:hover{filter:brightness(1.12);transform:translateY(-1px)}
@@ -110,15 +111,15 @@ footer a{color:var(--fg)}
 <div class="chips" id="chips">
 <button class="chip on" data-k="all">All</button>
 <button class="chip" data-k="site">Live sites</button>
-<button class="chip" data-k="download">Downloads</button>
 </div>
+<select id="lang" aria-label="Language"><option value="">All languages</option></select>
 </div>
 
 <div id="root"></div>
 <footer>Built automatically from <a href="https://github.com/GIAMAT13">github.com/GIAMAT13</a> · refreshed daily</footer>
 </main>
 <script>
-const root=document.getElementById('root'),q=document.getElementById('q'),stats=document.getElementById('stats');
+const lang=document.getElementById('lang'),root=document.getElementById('root'),q=document.getElementById('q'),stats=document.getElementById('stats');
 let data=[],kind='all';
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const hue=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))%360;return h};
@@ -126,27 +127,28 @@ const ago=d=>{const n=Math.floor((Date.now()-new Date(d))/864e5);return n<1?'Upd
 const ext='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>';
 const dl='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>';
 const gh='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.7 5.38-5.26 5.66.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>';
-const main=p=>`<a class="b main" href="${esc(p.url)}">${p.kind==='site'?'Open site '+ext:'Download '+dl}</a>`;
-const src=p=>`<a class="b" href="${esc(p.source)}">${gh} Source</a>`;
-const card=p=>{const h=hue(p.name);return`<div class="card" style="--h1:hsl(${h} 80% 62%);--h2:hsl(${(h+50)%360} 80% 55%)"><div class="head"><div class="av">${esc(p.title[0].toUpperCase())}</div><div class="t">${esc(p.title)}</div></div><div class="meta"><span class="tag ${p.kind==='site'?'site':'dl'}">${p.kind==='site'?'Live':'Download'}</span>${ago(p.pushed)}</div><div class="btns">${main(p)}${src(p)}</div></div>`};
-const pill=p=>`<div class="pill"><span class="t">${esc(p.title)}</span><a href="${esc(p.url)}">${p.kind==='site'?'Site':'Download'}</a><a href="${esc(p.source)}">Source</a></div>`;
+const btn=(h,cls,t)=>`<a class="b ${cls}" href="${esc(h)}">${t}</a>`;
+const btns=p=>(p.site?btn(p.site,'main','Open site '+ext):'')+btn(p.download,p.site?'':'main',(p.release?'Download ':'Download ZIP ')+dl)+btn(p.source,'',gh+' GitHub');
+const card=p=>{const h=hue(p.name);return`<div class="card" style="--h1:hsl(${h} 80% 62%);--h2:hsl(${(h+50)%360} 80% 55%)"><div class="head"><div class="av">${esc(p.title[0].toUpperCase())}</div><div class="t">${esc(p.title)}</div></div>${p.description?`<p class="d">${esc(p.description)}</p>`:''}<div class="meta">${p.site?'<span class="tag site">Live</span>':''}${p.language?`<span class="tag">${esc(p.language)}</span>`:''}${ago(p.pushed)}</div><div class="btns">${btns(p)}</div></div>`};
 let io;
 function reveal(){io?.disconnect();io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const el=e.target;setTimeout(()=>el.classList.add('in'),(+el.dataset.i%8)*60);io.unobserve(el)}}),{rootMargin:'0px 0px -40px'});
   document.querySelectorAll('.card').forEach((el,i)=>{el.dataset.i=i;io.observe(el)})}
 function render(){
   const f=q.value.trim().toLowerCase();
-  const items=data.filter(p=>(kind==='all'||p.kind===kind)&&(p.title+p.name).toLowerCase().includes(f));
+  const items=data.filter(p=>(kind==='all'||p.site)&&(!lang.value||p.language===lang.value)&&(p.title+p.name).toLowerCase().includes(f));
   root.innerHTML=items.length?`<div class="grid">${items.map(card).join('')}</div>`:'<div class="empty">No projects match your search.</div>';
   reveal();
 }
 function countUp(el,to){const t0=performance.now();(function s(t){const p=Math.min((t-t0)/900,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(s)})(t0)}
-q.oninput=render;
+q.oninput=render;lang.onchange=render;
 document.getElementById('chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;kind=b.dataset.k;document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));render()};
 document.addEventListener('mousemove',e=>{const c=e.target.closest?.('.card');if(c){const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')}});
 document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==q){e.preventDefault();q.focus()}});
 fetch('projects.json').then(r=>r.json()).then(d=>{
   data=d;
-  const cells=[['Projects',d.length],['Live sites',d.filter(p=>p.kind==='site').length],['Downloads',d.filter(p=>p.kind!=='site').length]];
+  const cells=[['Projects',d.length],['Live sites',d.filter(p=>p.site).length],['Languages',new Set(d.map(p=>p.language).filter(Boolean)).size]];
+  const cnt={};d.forEach(p=>p.language&&(cnt[p.language]=(cnt[p.language]||0)+1));
+  lang.innerHTML+=Object.entries(cnt).sort((x,y)=>y[1]-x[1]).map(([l,n])=>`<option value="${esc(l)}">${esc(l)} (${n})</option>`).join('');
   stats.innerHTML=cells.map(([l,n])=>`<div class="stat"><b data-n="${n}">0</b><span>${l}</span></div>`).join('');
   stats.querySelectorAll('b').forEach(b=>countUp(b,+b.dataset.n));
   render();

@@ -16,15 +16,15 @@ for (let p = 1; ; p++) {
 const out = [];
 for (const r of repos) {
   if (r.fork || r.private || r.name.toLowerCase() === SITE) continue;
-  let url, kind;
-  if (r.has_pages) { url = `https://${USER.toLowerCase()}.github.io/${r.name}/`; kind = 'site'; }
-  else {
-    const rel = await api(`repos/${USER}/${r.name}/releases/latest`);
-    const asset = rel?.assets?.[0];
-    url = asset ? asset.browser_download_url : `${r.html_url}/archive/refs/heads/${r.default_branch}.zip`;
-    kind = 'download';
-  }
-  out.push({ name: r.name, title: t.names?.[r.name] ?? r.name.replace(/[-_]/g, ' '), kind, url, source: r.html_url, pushed: r.pushed_at });
+  const rel = await api(`repos/${USER}/${r.name}/releases/latest`);
+  const asset = rel?.assets?.[0];
+  const download = asset ? asset.browser_download_url : `${r.html_url}/archive/refs/heads/${r.default_branch}.zip`;
+  out.push({
+    name: r.name, title: t.names?.[r.name] ?? r.name.replace(/[-_]/g, ' '),
+    description: r.description ?? '', language: r.language ?? '',
+    site: r.has_pages ? `https://${USER.toLowerCase()}.github.io/${r.name}/` : null,
+    download, release: !!asset, source: r.html_url, pushed: r.pushed_at,
+  });
 }
 out.sort((a, b) => b.pushed.localeCompare(a.pushed));
 writeFileSync('projects.json', JSON.stringify(out, null, 1));
