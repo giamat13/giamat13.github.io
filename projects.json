@@ -1,5 +1,38 @@
 [
  {
+  "name": "last-ember",
+  "title": "last ember",
+  "description": "Last Ember - first-person Ice Age survival game (Unity 6 URP, Blender)",
+  "language": "C#",
+  "site": "https://giamat13.github.io/last-ember/",
+  "download": "https://github.com/giamat13/last-ember/releases/download/v0.3.0/LastEmber-v0.3.0-windows.zip",
+  "release": true,
+  "source": "https://github.com/giamat13/last-ember",
+  "pushed": "2026-12-12T17:47:50Z"
+ },
+ {
+  "name": "wrapped-anything-claude",
+  "title": "wrapped anything claude",
+  "description": "",
+  "language": "",
+  "site": null,
+  "download": "https://github.com/giamat13/wrapped-anything-claude/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/wrapped-anything-claude",
+  "pushed": "2026-12-12T16:49:05Z"
+ },
+ {
+  "name": "search-in-pi",
+  "title": "search in pi",
+  "description": "",
+  "language": "Python",
+  "site": null,
+  "download": "https://github.com/giamat13/search-in-pi/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/search-in-pi",
+  "pushed": "2026-12-12T11:23:45Z"
+ },
+ {
   "name": "Kidlearn",
   "title": "Kidlearn",
   "description": "",
@@ -20,28 +53,6 @@
   "release": true,
   "source": "https://github.com/giamat13/Vortex-spinning-top",
   "pushed": "2026-12-11T16:31:43Z"
- },
- {
-  "name": "search-in-pi",
-  "title": "search in pi",
-  "description": "",
-  "language": "Python",
-  "site": null,
-  "download": "https://github.com/giamat13/search-in-pi/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/search-in-pi",
-  "pushed": "2026-12-11T15:32:52Z"
- },
- {
-  "name": "last-ember",
-  "title": "last ember",
-  "description": "Last Ember - first-person Ice Age survival game (Unity 6 URP, Blender)",
-  "language": "C#",
-  "site": null,
-  "download": "https://github.com/giamat13/last-ember/releases/download/v0.2.2/LastEmber-v0.2.2-windows.zip",
-  "release": true,
-  "source": "https://github.com/giamat13/last-ember",
-  "pushed": "2026-12-11T09:27:31Z"
  },
  {
   "name": "screen-time-track",
