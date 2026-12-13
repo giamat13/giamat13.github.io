@@ -8,7 +8,29 @@
   "download": "https://github.com/giamat13/last-ember/releases/download/v0.3.0/LastEmber-v0.3.0-windows.zip",
   "release": true,
   "source": "https://github.com/giamat13/last-ember",
-  "pushed": "2026-12-12T17:47:50Z"
+  "pushed": "2026-12-13T17:01:02Z"
+ },
+ {
+  "name": "monkeyC-design-skill",
+  "title": "monkeyC design skill",
+  "description": "",
+  "language": "Monkey C",
+  "site": null,
+  "download": "https://github.com/giamat13/monkeyC-design-skill/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/monkeyC-design-skill",
+  "pushed": "2026-12-13T13:32:38Z"
+ },
+ {
+  "name": "gamepad-for-vscode",
+  "title": "gamepad for vscode",
+  "description": "Use an Xbox gamepad in VS Code: Git, run code, quick messages to Claude Code (Windows)",
+  "language": "JavaScript",
+  "site": null,
+  "download": "https://github.com/giamat13/gamepad-for-vscode/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/gamepad-for-vscode",
+  "pushed": "2026-12-12T18:24:35Z"
  },
  {
   "name": "wrapped-anything-claude",
