@@ -1,5 +1,16 @@
 [
  {
+  "name": "flight-sim",
+  "title": "flight sim",
+  "description": "Browser flight simulator with real-world terrain, buildings and live traffic (Three.js)",
+  "language": "HTML",
+  "site": "https://flightsim.giamat13.com/",
+  "download": "https://github.com/giamat13/flight-sim/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/flight-sim",
+  "pushed": "2026-12-18T18:47:39Z"
+ },
+ {
   "name": "last-ember",
   "title": "last ember",
   "description": "Last Ember - first-person Ice Age survival game (Unity 6 URP, Blender)",
@@ -1098,17 +1109,6 @@
   "release": false,
   "source": "https://github.com/giamat13/deep-research",
   "pushed": "2026-07-07T13:46:15Z"
- },
- {
-  "name": "flight-sim",
-  "title": "flight sim",
-  "description": "",
-  "language": "HTML",
-  "site": "https://flightsim.giamat13.com/",
-  "download": "https://github.com/giamat13/flight-sim/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/flight-sim",
-  "pushed": "2026-07-07T11:52:00Z"
  },
  {
   "name": "ai-model",
