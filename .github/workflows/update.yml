@@ -1,5 +1,5 @@
 name: update-and-deploy
-# Pages source is "GitHub Actions": this workflow refreshes the data and then publishes the site.
+# Pages only serves the redirect/ folder (site moved to giamat13.com on Cloudflare); this workflow still refreshes the data and pushes it, which Cloudflare redeploys.
 # Pushes made here with GITHUB_TOKEN do not start another run, so there is no loop.
 on:
   schedule: [{ cron: '0 3 * * *' }]
@@ -41,6 +41,6 @@ jobs:
           git diff --cached --quiet || (git commit -m "update projects" && git pull --rebase && git push)
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
-        with: { path: . }
+        with: { path: redirect }
       - id: deploy
         uses: actions/deploy-pages@v4

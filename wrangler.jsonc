@@ -1,0 +1,10 @@
+{
+  "name": "giamat13-site",
+  "compatibility_date": "2026-12-18",
+  "main": "worker.js",
+  "assets": { "directory": "./", "binding": "ASSETS", "run_worker_first": true },
+  "routes": [
+    { "pattern": "giamat13.com", "custom_domain": true },
+    { "pattern": "www.giamat13.com", "custom_domain": true }
+  ]
+}
