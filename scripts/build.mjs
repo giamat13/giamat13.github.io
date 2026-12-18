@@ -60,16 +60,19 @@ const out = [];
 for (const r of repos) {
   const rel = await api(`repos/${r.full_name}/releases/latest`);
   const asset = rel?.assets?.[0];
+  const home = /^https?:\/\//.test(r.homepage?.trim() ?? '') ? r.homepage.trim() : r.homepage?.trim() ? `https://${r.homepage.trim()}` : '';
   const download = asset ? asset.browser_download_url : `${r.html_url}/archive/refs/heads/${r.default_branch}.zip`;
   out.push({
     name: r.name, title: t.names?.[r.name] ?? r.name.replace(/[-_]/g, ' '),
     description: r.description ?? '', language: r.language ?? '',
-    site: r.has_pages ? `https://${r.owner.login.toLowerCase()}.github.io/${r.name}/` : null,
+    // the repo's About > Website wins; otherwise the GitHub Pages URL (checked for redirects below)
+    site: home || (r.has_pages ? `https://${r.owner.login.toLowerCase()}.github.io/${r.name}/` : null), fromHome: !!home && !/\.github\.io(\/|$)/.test(home),
     download, release: !!asset, source: r.html_url, pushed: r.pushed_at,
   });
 }
 // resolve in parallel batches
-for (let i = 0; i < out.length; i += 16) await Promise.all(out.slice(i, i + 16).map(async (p) => { if (p.site) p.site = await resolveSite(p.site); }));
+for (let i = 0; i < out.length; i += 16) await Promise.all(out.slice(i, i + 16).map(async (p) => { if (p.site && !p.fromHome) p.site = await resolveSite(p.site); }));
+for (const p of out) delete p.fromHome;
 out.sort((a, b) => b.pushed.localeCompare(a.pushed));
 writeFileSync('projects.json', JSON.stringify(out, null, 1));
 // keep the count in the static HTML (tab title, share preview, headline before JS runs) in sync
