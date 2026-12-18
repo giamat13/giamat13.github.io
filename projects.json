@@ -1,5 +1,38 @@
 [
  {
+  "name": "Kidlearn",
+  "title": "Kidlearn",
+  "description": "Hebrew learning games for kids: math, letters, memory and more, with cloud-saved progress.",
+  "language": "HTML",
+  "site": "https://kidlearn.giamat13.com",
+  "download": "https://github.com/giamat13/Kidlearn/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/Kidlearn",
+  "pushed": "2026-12-18T19:48:06Z"
+ },
+ {
+  "name": "homework-easy-times",
+  "title": "homework easy times",
+  "description": "Hebrew homework, tasks and exams manager for students",
+  "language": "JavaScript",
+  "site": "https://homework.giamat13.com",
+  "download": "https://github.com/giamat13/homework-easy-times/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/homework-easy-times",
+  "pushed": "2026-12-18T19:36:31Z"
+ },
+ {
+  "name": "last-ember",
+  "title": "last ember",
+  "description": "Last Ember - first-person Ice Age survival game (Unity 6 URP, Blender)",
+  "language": "C#",
+  "site": "https://lastember.giamat13.com",
+  "download": "https://github.com/giamat13/last-ember/releases/download/v0.3.2.1/LastEmber-v0.3.2.1-mac.zip",
+  "release": true,
+  "source": "https://github.com/giamat13/last-ember",
+  "pushed": "2026-12-18T19:28:01Z"
+ },
+ {
   "name": "space-game",
   "title": "space game",
   "description": "",
@@ -22,17 +55,6 @@
   "pushed": "2026-12-18T18:50:22Z"
  },
  {
-  "name": "last-ember",
-  "title": "last ember",
-  "description": "Last Ember - first-person Ice Age survival game (Unity 6 URP, Blender)",
-  "language": "C#",
-  "site": "https://lastember.giamat13.com",
-  "download": "https://github.com/giamat13/last-ember/releases/download/v0.3.2.1/LastEmber-v0.3.2.1-mac.zip",
-  "release": true,
-  "source": "https://github.com/giamat13/last-ember",
-  "pushed": "2026-12-18T18:22:06Z"
- },
- {
   "name": "learnote",
   "title": "learnote",
   "description": "Free offline web app for learning to read music notes (bass & treble clef) with Hebrew note names",
@@ -42,17 +64,6 @@
   "release": false,
   "source": "https://github.com/giamat13/learnote",
   "pushed": "2026-12-18T18:17:37Z"
- },
- {
-  "name": "Kidlearn",
-  "title": "Kidlearn",
-  "description": "",
-  "language": "HTML",
-  "site": "https://kidlearn.giamat13.com/",
-  "download": "https://github.com/giamat13/Kidlearn/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/Kidlearn",
-  "pushed": "2026-12-18T15:56:11Z"
  },
  {
   "name": "Warp-for-garmin",
@@ -449,17 +460,6 @@
   "release": false,
   "source": "https://github.com/giamat13/mind-galaxy",
   "pushed": "2026-11-03T17:46:45Z"
- },
- {
-  "name": "homework-easy-times",
-  "title": "homework easy times",
-  "description": "",
-  "language": "JavaScript",
-  "site": "https://giamat13.github.io/homework-easy-times/",
-  "download": "https://github.com/giamat13/homework-easy-times/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/homework-easy-times",
-  "pushed": "2026-11-03T16:08:15Z"
  },
  {
   "name": "create-connector-skill",
