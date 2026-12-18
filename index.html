@@ -1,6 +1,14 @@
 <!doctype html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7V1XBDHXDW"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag("js",new Date());gtag("config","G-7V1XBDHXDW");
+// every link click (incl. same-site subdomains, which GA does not count as outbound)
+document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest("a[href]");if(a)gtag("event","project_click",{link_url:a.href,link_text:(a.textContent||"").trim().slice(0,80)})});
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>GIAMAT13 — 161 projects</title>
