@@ -23,23 +23,48 @@ async function resolveSite(url) {
 
 const t = JSON.parse(readFileSync('names.json', 'utf8'));
 
+const ME = [USER.toLowerCase()]; // add more login names here if you commit from other accounts
+const MIN_SHARE = 0.1; // someone else's repo is listed only if my commits are at least this share of all commits
+
 const repos = [];
 for (let p = 1; ; p++) {
   const page = await api(`users/${USER}/repos?type=owner&per_page=100&page=${p}`);
-  repos.push(...page);
+  repos.push(...page.filter((r) => !r.fork && !r.private && r.name.toLowerCase() !== SITE));
   if (page.length < 100) break;
+}
+
+// repos of other people / organisations where I committed (public ones; the search API returns at most 1000 commits per account)
+const seen = new Set(repos.map((r) => r.full_name.toLowerCase()));
+const cand = new Set(), orgs = new Set(); // orgs are found by themselves from my commits, no list to maintain
+for (const me of ME) for (let p = 1; p <= 10; p++) {
+  const res = await api(`search/commits?q=author:${me}&per_page=100&page=${p}`).catch(() => null);
+  for (const c of res?.items ?? []) { cand.add(c.repository.full_name); if (c.repository.owner.type === 'Organization') orgs.add(c.repository.owner.login); }
+  if (!res || res.items.length < 100) break;
+  await new Promise((r) => setTimeout(r, 2500)); // search API: 30 requests/minute
+}
+// an org I committed in: all its public repos are candidates, kept by the share rule
+for (const org of orgs) for (let p = 1; ; p++) {
+  const page = (await api(`orgs/${org}/repos?type=public&per_page=100&page=${p}`)) ?? [];
+  for (const r of page) if (!r.fork) cand.add(r.full_name);
+  if (page.length < 100) break;
+}
+for (const full of cand) {
+  if (seen.has(full.toLowerCase()) || ME.includes(full.split('/')[0].toLowerCase())) continue;
+  const [r, con] = await Promise.all([api(`repos/${full}`), api(`repos/${full}/contributors?per_page=100`)]);
+  if (!r || r.private || !con?.length) continue;
+  const mine = con.filter((c) => ME.includes(c.login.toLowerCase())).reduce((n, c) => n + c.contributions, 0);
+  if (mine / con.reduce((n, c) => n + c.contributions, 0) >= MIN_SHARE) repos.push(r);
 }
 
 const out = [];
 for (const r of repos) {
-  if (r.fork || r.private || r.name.toLowerCase() === SITE) continue;
-  const rel = await api(`repos/${USER}/${r.name}/releases/latest`);
+  const rel = await api(`repos/${r.full_name}/releases/latest`);
   const asset = rel?.assets?.[0];
   const download = asset ? asset.browser_download_url : `${r.html_url}/archive/refs/heads/${r.default_branch}.zip`;
   out.push({
     name: r.name, title: t.names?.[r.name] ?? r.name.replace(/[-_]/g, ' '),
     description: r.description ?? '', language: r.language ?? '',
-    site: r.has_pages ? `https://${USER.toLowerCase()}.github.io/${r.name}/` : null,
+    site: r.has_pages ? `https://${r.owner.login.toLowerCase()}.github.io/${r.name}/` : null,
     download, release: !!asset, source: r.html_url, pushed: r.pushed_at,
   });
 }
