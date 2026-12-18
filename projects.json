@@ -26,7 +26,7 @@
   "title": "last ember",
   "description": "Last Ember - first-person Ice Age survival game (Unity 6 URP, Blender)",
   "language": "C#",
-  "site": "https://giamat13.github.io/last-ember/",
+  "site": "https://lastember.giamat13.com/",
   "download": "https://github.com/giamat13/last-ember/releases/download/v0.3.2.1/LastEmber-v0.3.2.1-mac.zip",
   "release": true,
   "source": "https://github.com/giamat13/last-ember",
