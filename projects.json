@@ -1,14 +1,36 @@
 [
  {
+  "name": "learnote",
+  "title": "learnote",
+  "description": "",
+  "language": "JavaScript",
+  "site": "https://giamat13.github.io/learnote/",
+  "download": "https://github.com/giamat13/learnote/archive/refs/heads/master.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/learnote",
+  "pushed": "2026-12-18T18:06:19Z"
+ },
+ {
+  "name": "Kidlearn",
+  "title": "Kidlearn",
+  "description": "",
+  "language": "HTML",
+  "site": "https://giamat13.github.io/Kidlearn/",
+  "download": "https://github.com/giamat13/Kidlearn/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/Kidlearn",
+  "pushed": "2026-12-18T15:56:11Z"
+ },
+ {
   "name": "last-ember",
   "title": "last ember",
   "description": "Last Ember - first-person Ice Age survival game (Unity 6 URP, Blender)",
   "language": "C#",
   "site": "https://giamat13.github.io/last-ember/",
-  "download": "https://github.com/giamat13/last-ember/releases/download/v0.3.1.1/LastEmber-v0.3.1.1-mac.zip",
+  "download": "https://github.com/giamat13/last-ember/releases/download/v0.3.2.1/LastEmber-v0.3.2.1-mac.zip",
   "release": true,
   "source": "https://github.com/giamat13/last-ember",
-  "pushed": "2026-12-17T19:00:56Z"
+  "pushed": "2026-12-18T14:53:12Z"
  },
  {
   "name": "code-req",
@@ -66,17 +88,6 @@
   "pushed": "2026-12-12T11:23:45Z"
  },
  {
-  "name": "Kidlearn",
-  "title": "Kidlearn",
-  "description": "",
-  "language": "HTML",
-  "site": "https://giamat13.github.io/Kidlearn/",
-  "download": "https://github.com/giamat13/Kidlearn/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/Kidlearn",
-  "pushed": "2026-12-11T16:39:50Z"
- },
- {
   "name": "Vortex-spinning-top",
   "title": "Vortex spinning top",
   "description": "Vortex: a 3D-printable PLA spinning top, shape-optimised with a 6-DOF physics simulation and evolution",
@@ -119,17 +130,6 @@
   "release": false,
   "source": "https://github.com/giamat13/etibox",
   "pushed": "2026-12-05T15:08:41Z"
- },
- {
-  "name": "learnote",
-  "title": "learnote",
-  "description": "",
-  "language": "JavaScript",
-  "site": "https://learnote.giamat13.com/",
-  "download": "https://github.com/giamat13/learnote/archive/refs/heads/master.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/learnote",
-  "pushed": "2026-12-03T17:58:38Z"
  },
  {
   "name": "agent-dashboard",
@@ -273,6 +273,17 @@
   "release": false,
   "source": "https://github.com/giamat13/chess-set-ai",
   "pushed": "2026-11-11T14:37:02Z"
+ },
+ {
+  "name": "chess-set-naama",
+  "title": "chess set naama",
+  "description": "",
+  "language": "Python",
+  "site": null,
+  "download": "https://github.com/giamat13/chess-set-naama/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/chess-set-naama",
+  "pushed": "2026-11-10T06:35:20Z"
  },
  {
   "name": "ai-cost-per-task-charts",
