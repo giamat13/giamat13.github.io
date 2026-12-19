@@ -1,5 +1,16 @@
 [
  {
+  "name": "chef-world",
+  "title": "chef world",
+  "description": "",
+  "language": "HTML",
+  "site": "https://chef.giamat13.com",
+  "download": "https://github.com/giamat13/chef-world/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/chef-world",
+  "pushed": "2026-12-19T07:28:38Z"
+ },
+ {
   "name": "Kidlearn",
   "title": "Kidlearn",
   "description": "Hebrew learning games for kids: math, letters, memory and more, with cloud-saved progress.",
@@ -8,7 +19,7 @@
   "download": "https://github.com/giamat13/Kidlearn/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/Kidlearn",
-  "pushed": "2026-12-18T19:48:06Z"
+  "pushed": "2026-12-19T07:03:06Z"
  },
  {
   "name": "homework-easy-times",
@@ -262,17 +273,6 @@
   "release": false,
   "source": "https://github.com/giamat13/preprompt-claude-mod",
   "pushed": "2026-11-17T06:52:55Z"
- },
- {
-  "name": "chef-world",
-  "title": "chef world",
-  "description": "",
-  "language": "HTML",
-  "site": "https://chef.giamat13.com/",
-  "download": "https://github.com/giamat13/chef-world/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/chef-world",
-  "pushed": "2026-11-16T20:30:16Z"
  },
  {
   "name": "triplan",
