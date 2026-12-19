@@ -1,5 +1,16 @@
 [
  {
+  "name": "HackerTyper2.0",
+  "title": "HackerTyper2.0",
+  "description": "Fake hacker OS simulator (CYBER NEXUS): cinematic code typing, simulated hacking apps and secret shortcuts. Everything is simulated.",
+  "language": "JavaScript",
+  "site": "https://hackertyper.giamat13.com",
+  "download": "https://github.com/giamat13/HackerTyper2.0/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/HackerTyper2.0",
+  "pushed": "2026-12-19T12:49:52Z"
+ },
+ {
   "name": "towerbridge-sim",
   "title": "towerbridge sim",
   "description": "",
@@ -8,7 +19,7 @@
   "download": "https://github.com/giamat13/towerbridge-sim/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/towerbridge-sim",
-  "pushed": "2026-12-19T12:45:43Z"
+  "pushed": "2026-12-19T12:47:39Z"
  },
  {
   "name": "last-ember",
@@ -922,17 +933,6 @@
   "release": false,
   "source": "https://github.com/giamat13/life-sim",
   "pushed": "2026-09-04T09:58:42Z"
- },
- {
-  "name": "HackerTyper2.0",
-  "title": "HackerTyper2.0",
-  "description": "",
-  "language": "JavaScript",
-  "site": "https://hackertyper.giamat13.com/",
-  "download": "https://github.com/giamat13/HackerTyper2.0/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/HackerTyper2.0",
-  "pushed": "2026-09-01T11:13:44Z"
  },
  {
   "name": "echosysim",
