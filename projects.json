@@ -30,7 +30,17 @@
   "download": "https://github.com/giamat13/last-ember/releases/download/v0.3.2.1/LastEmber-v0.3.2.1-mac.zip",
   "release": true,
   "source": "https://github.com/giamat13/last-ember",
-  "pushed": "2026-12-19T10:53:32Z"
+  "pushed": "2026-12-19T10:53:32Z",
+  "assets": [
+   {
+    "name": "LastEmber-v0.3.2.1-mac.zip",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.3.2.1/LastEmber-v0.3.2.1-mac.zip"
+   },
+   {
+    "name": "LastEmber-v0.3.2.1-windows.zip",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.3.2.1/LastEmber-v0.3.2.1-windows.zip"
+   }
+  ]
  },
  {
   "name": "triplan",
@@ -115,10 +125,16 @@
   "description": "",
   "language": "Monkey C",
   "site": "https://apps.garmin.com/apps/94f228ea-ffbc-4b1c-8e92-7d6d8568280b",
-  "download": "https://github.com/giamatamat2013/Warp-for-garmin/releases/download/v13.3/Warp-v13.3-sideload.zip",
+  "download": "https://github.com/giamatamat2013/Warp-for-garmin/releases/download/v13.4/Warp-v13.4-sideload.zip",
   "release": true,
   "source": "https://github.com/giamatamat2013/Warp-for-garmin",
-  "pushed": "2026-12-17T14:30:26Z"
+  "pushed": "2026-12-17T14:30:26Z",
+  "assets": [
+   {
+    "name": "Warp-v13.4-sideload.zip",
+    "url": "https://github.com/giamatamat2013/Warp-for-garmin/releases/download/v13.4/Warp-v13.4-sideload.zip"
+   }
+  ]
  },
  {
   "name": "code-req",
@@ -184,7 +200,49 @@
   "download": "https://github.com/giamat13/Vortex-spinning-top/releases/download/V2/Vortex_V2.3mf",
   "release": true,
   "source": "https://github.com/giamat13/Vortex-spinning-top",
-  "pushed": "2026-12-11T16:31:43Z"
+  "pushed": "2026-12-11T16:31:43Z",
+  "assets": [
+   {
+    "name": "Vortex_V2.3mf",
+    "url": "https://github.com/giamat13/Vortex-spinning-top/releases/download/V2/Vortex_V2.3mf"
+   },
+   {
+    "name": "Vortex_V2.stl",
+    "url": "https://github.com/giamat13/Vortex-spinning-top/releases/download/V2/Vortex_V2.stl"
+   },
+   {
+    "name": "Vortex_V2_disc.stl",
+    "url": "https://github.com/giamat13/Vortex-spinning-top/releases/download/V2/Vortex_V2_disc.stl"
+   },
+   {
+    "name": "Vortex_V2_NGHP.3mf",
+    "url": "https://github.com/giamat13/Vortex-spinning-top/releases/download/V2/Vortex_V2_NGHP.3mf"
+   },
+   {
+    "name": "Vortex_V2_NGHP_all.stl",
+    "url": "https://github.com/giamat13/Vortex-spinning-top/releases/download/V2/Vortex_V2_NGHP_all.stl"
+   },
+   {
+    "name": "Vortex_V2_NGHSH.3mf",
+    "url": "https://github.com/giamat13/Vortex-spinning-top/releases/download/V2/Vortex_V2_NGHSH.3mf"
+   },
+   {
+    "name": "Vortex_V2_NGHSH_all.stl",
+    "url": "https://github.com/giamat13/Vortex-spinning-top/releases/download/V2/Vortex_V2_NGHSH_all.stl"
+   },
+   {
+    "name": "Vortex_V2_parts.3mf",
+    "url": "https://github.com/giamat13/Vortex-spinning-top/releases/download/V2/Vortex_V2_parts.3mf"
+   },
+   {
+    "name": "Vortex_V2_rim.stl",
+    "url": "https://github.com/giamat13/Vortex-spinning-top/releases/download/V2/Vortex_V2_rim.stl"
+   },
+   {
+    "name": "Vortex_V2_stem.stl",
+    "url": "https://github.com/giamat13/Vortex-spinning-top/releases/download/V2/Vortex_V2_stem.stl"
+   }
+  ]
  },
  {
   "name": "screen-time-track",
@@ -195,7 +253,13 @@
   "download": "https://github.com/giamat13/screen-time-track/releases/download/v1.1.1/ScreenTime-Setup-1.1.1.exe",
   "release": true,
   "source": "https://github.com/giamat13/screen-time-track",
-  "pushed": "2026-12-07T09:04:10Z"
+  "pushed": "2026-12-07T09:04:10Z",
+  "assets": [
+   {
+    "name": "ScreenTime-Setup-1.1.1.exe",
+    "url": "https://github.com/giamat13/screen-time-track/releases/download/v1.1.1/ScreenTime-Setup-1.1.1.exe"
+   }
+  ]
  },
  {
   "name": "whanrain",
@@ -239,7 +303,17 @@
   "download": "https://github.com/giamat13/agent-dashboard/releases/download/v0.5.1/agent-dashboard-0.5.1.vsix",
   "release": true,
   "source": "https://github.com/giamat13/agent-dashboard",
-  "pushed": "2026-12-03T17:22:04Z"
+  "pushed": "2026-12-03T17:22:04Z",
+  "assets": [
+   {
+    "name": "agent-dashboard-0.5.1.vsix",
+    "url": "https://github.com/giamat13/agent-dashboard/releases/download/v0.5.1/agent-dashboard-0.5.1.vsix"
+   },
+   {
+    "name": "agent-dashboard-0.5.1.vsix.sha256",
+    "url": "https://github.com/giamat13/agent-dashboard/releases/download/v0.5.1/agent-dashboard-0.5.1.vsix.sha256"
+   }
+  ]
  },
  {
   "name": "ATF",
@@ -250,7 +324,17 @@
   "download": "https://github.com/giamatamat2013/ATF/releases/download/v1.3.0/atf-1.3.0-windows-x64.zip",
   "release": true,
   "source": "https://github.com/giamatamat2013/ATF",
-  "pushed": "2026-11-29T08:48:14Z"
+  "pushed": "2026-11-29T08:48:14Z",
+  "assets": [
+   {
+    "name": "atf-1.3.0-windows-x64.zip",
+    "url": "https://github.com/giamatamat2013/ATF/releases/download/v1.3.0/atf-1.3.0-windows-x64.zip"
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "url": "https://github.com/giamatamat2013/ATF/releases/download/v1.3.0/SHA256SUMS.txt"
+   }
+  ]
  },
  {
   "name": "realistic-minecraft-xray",
@@ -448,7 +532,45 @@
   "download": "https://github.com/giamat13/photag/releases/download/v26.0.1/photag-26.0.1-linux-x64.tar.gz",
   "release": true,
   "source": "https://github.com/giamat13/photag",
-  "pushed": "2026-11-05T19:57:03Z"
+  "pushed": "2026-11-05T19:57:03Z",
+  "assets": [
+   {
+    "name": "photag-26.0.1-linux-x64.tar.gz",
+    "url": "https://github.com/giamat13/photag/releases/download/v26.0.1/photag-26.0.1-linux-x64.tar.gz"
+   },
+   {
+    "name": "photag-26.0.1-macos-arm64.zip",
+    "url": "https://github.com/giamat13/photag/releases/download/v26.0.1/photag-26.0.1-macos-arm64.zip"
+   },
+   {
+    "name": "photag-code-26.0.1-rt2.zip",
+    "url": "https://github.com/giamat13/photag/releases/download/v26.0.1/photag-code-26.0.1-rt2.zip"
+   },
+   {
+    "name": "photagSetup.exe",
+    "url": "https://github.com/giamat13/photag/releases/download/v26.0.1/photagSetup.exe"
+   },
+   {
+    "name": "windows-photag-26.0.1-portable.zip",
+    "url": "https://github.com/giamat13/photag/releases/download/v26.0.1/windows-photag-26.0.1-portable.zip"
+   },
+   {
+    "name": "windows-photag-26.0.1.msi",
+    "url": "https://github.com/giamat13/photag/releases/download/v26.0.1/windows-photag-26.0.1.msi"
+   },
+   {
+    "name": "windows-photag-install.bat",
+    "url": "https://github.com/giamat13/photag/releases/download/v26.0.1/windows-photag-install.bat"
+   },
+   {
+    "name": "windows-photag-install.ps1",
+    "url": "https://github.com/giamat13/photag/releases/download/v26.0.1/windows-photag-install.ps1"
+   },
+   {
+    "name": "windows-photagSetup-26.0.1.zip",
+    "url": "https://github.com/giamat13/photag/releases/download/v26.0.1/windows-photagSetup-26.0.1.zip"
+   }
+  ]
  },
  {
   "name": "claude-business-sim",
@@ -558,7 +680,41 @@
   "download": "https://github.com/giamat13/handy/releases/download/v2.6.0/Handy2-2.6.0-linux-nuitka.tar.gz",
   "release": true,
   "source": "https://github.com/giamat13/handy",
-  "pushed": "2026-10-27T12:13:42Z"
+  "pushed": "2026-10-27T12:13:42Z",
+  "assets": [
+   {
+    "name": "Handy2-2.6.0-linux-nuitka.tar.gz",
+    "url": "https://github.com/giamat13/handy/releases/download/v2.6.0/Handy2-2.6.0-linux-nuitka.tar.gz"
+   },
+   {
+    "name": "Handy2-2.6.0-linux-x64.tar.gz",
+    "url": "https://github.com/giamat13/handy/releases/download/v2.6.0/Handy2-2.6.0-linux-x64.tar.gz"
+   },
+   {
+    "name": "Handy2-2.6.0-macos.zip",
+    "url": "https://github.com/giamat13/handy/releases/download/v2.6.0/Handy2-2.6.0-macos.zip"
+   },
+   {
+    "name": "Handy2-2.6.0-onefile.exe",
+    "url": "https://github.com/giamat13/handy/releases/download/v2.6.0/Handy2-2.6.0-onefile.exe"
+   },
+   {
+    "name": "Handy2-2.6.0-portable.zip",
+    "url": "https://github.com/giamat13/handy/releases/download/v2.6.0/Handy2-2.6.0-portable.zip"
+   },
+   {
+    "name": "Handy2-2.6.0-windows-nuitka.zip",
+    "url": "https://github.com/giamat13/handy/releases/download/v2.6.0/Handy2-2.6.0-windows-nuitka.zip"
+   },
+   {
+    "name": "Handy2-NSIS-Setup-2.6.0.exe",
+    "url": "https://github.com/giamat13/handy/releases/download/v2.6.0/Handy2-NSIS-Setup-2.6.0.exe"
+   },
+   {
+    "name": "Handy2Setup.exe",
+    "url": "https://github.com/giamat13/handy/releases/download/v2.6.0/Handy2Setup.exe"
+   }
+  ]
  },
  {
   "name": "runsearch",
@@ -569,7 +725,25 @@
   "download": "https://github.com/giamat13/runsearch/releases/download/v1.0.0/latest.yml",
   "release": true,
   "source": "https://github.com/giamat13/runsearch",
-  "pushed": "2026-10-27T09:00:42Z"
+  "pushed": "2026-10-27T09:00:42Z",
+  "assets": [
+   {
+    "name": "latest.yml",
+    "url": "https://github.com/giamat13/runsearch/releases/download/v1.0.0/latest.yml"
+   },
+   {
+    "name": "runsearch-1.0.0-portable.exe",
+    "url": "https://github.com/giamat13/runsearch/releases/download/v1.0.0/runsearch-1.0.0-portable.exe"
+   },
+   {
+    "name": "runsearch-1.0.0-setup.exe",
+    "url": "https://github.com/giamat13/runsearch/releases/download/v1.0.0/runsearch-1.0.0-setup.exe"
+   },
+   {
+    "name": "runsearch-1.0.0-setup.exe.blockmap",
+    "url": "https://github.com/giamat13/runsearch/releases/download/v1.0.0/runsearch-1.0.0-setup.exe.blockmap"
+   }
+  ]
  },
  {
   "name": "better-xbox-mode",
@@ -580,7 +754,25 @@
   "download": "https://github.com/giamat13/better-xbox-mode/releases/download/v1.0.0/latest.yml",
   "release": true,
   "source": "https://github.com/giamat13/better-xbox-mode",
-  "pushed": "2026-10-27T07:09:55Z"
+  "pushed": "2026-10-27T07:09:55Z",
+  "assets": [
+   {
+    "name": "latest.yml",
+    "url": "https://github.com/giamat13/better-xbox-mode/releases/download/v1.0.0/latest.yml"
+   },
+   {
+    "name": "xbox-mode-1.0.0-portable.exe",
+    "url": "https://github.com/giamat13/better-xbox-mode/releases/download/v1.0.0/xbox-mode-1.0.0-portable.exe"
+   },
+   {
+    "name": "xbox-mode-1.0.0-setup.exe",
+    "url": "https://github.com/giamat13/better-xbox-mode/releases/download/v1.0.0/xbox-mode-1.0.0-setup.exe"
+   },
+   {
+    "name": "xbox-mode-1.0.0-setup.exe.blockmap",
+    "url": "https://github.com/giamat13/better-xbox-mode/releases/download/v1.0.0/xbox-mode-1.0.0-setup.exe.blockmap"
+   }
+  ]
  },
  {
   "name": "wait-rest",
@@ -767,7 +959,13 @@
   "download": "https://github.com/giamat13/I-PC/releases/download/v0.1/tofeset-machshev.exe",
   "release": true,
   "source": "https://github.com/giamat13/I-PC",
-  "pushed": "2026-09-17T18:14:26Z"
+  "pushed": "2026-09-17T18:14:26Z",
+  "assets": [
+   {
+    "name": "tofeset-machshev.exe",
+    "url": "https://github.com/giamat13/I-PC/releases/download/v0.1/tofeset-machshev.exe"
+   }
+  ]
  },
  {
   "name": "Weather-for-garmin",
@@ -910,7 +1108,13 @@
   "download": "https://github.com/giamat13/steps-reminder-for-garmin/releases/download/v1.5.0/stepsreminder.iq",
   "release": true,
   "source": "https://github.com/giamat13/steps-reminder-for-garmin",
-  "pushed": "2026-09-05T15:40:41Z"
+  "pushed": "2026-09-05T15:40:41Z",
+  "assets": [
+   {
+    "name": "stepsreminder.iq",
+    "url": "https://github.com/giamat13/steps-reminder-for-garmin/releases/download/v1.5.0/stepsreminder.iq"
+   }
+  ]
  },
  {
   "name": "food-piramide",
@@ -1163,7 +1367,13 @@
   "download": "https://github.com/giamat13/clonerURL/releases/download/v1.1.0/cloneurl.exe",
   "release": true,
   "source": "https://github.com/giamat13/clonerURL",
-  "pushed": "2026-07-18T18:52:54Z"
+  "pushed": "2026-07-18T18:52:54Z",
+  "assets": [
+   {
+    "name": "cloneurl.exe",
+    "url": "https://github.com/giamat13/clonerURL/releases/download/v1.1.0/cloneurl.exe"
+   }
+  ]
  },
  {
   "name": "bestAI",
@@ -1361,7 +1571,13 @@
   "download": "https://github.com/giamat13/Galgochim-MC/releases/download/v1.0.0/galgochim-1.0.0.jar",
   "release": true,
   "source": "https://github.com/giamat13/Galgochim-MC",
-  "pushed": "2026-06-18T05:09:22Z"
+  "pushed": "2026-06-18T05:09:22Z",
+  "assets": [
+   {
+    "name": "galgochim-1.0.0.jar",
+    "url": "https://github.com/giamat13/Galgochim-MC/releases/download/v1.0.0/galgochim-1.0.0.jar"
+   }
+  ]
  },
  {
   "name": "more-totems",
@@ -1570,7 +1786,21 @@
   "download": "https://github.com/giamatamat2013/Warp-desktop/releases/download/v0.0.0/WARP-Portable-0.0.0.exe",
   "release": true,
   "source": "https://github.com/giamatamat2013/Warp-desktop",
-  "pushed": "2026-05-11T17:42:04Z"
+  "pushed": "2026-05-11T17:42:04Z",
+  "assets": [
+   {
+    "name": "WARP-Portable-0.0.0.exe",
+    "url": "https://github.com/giamatamat2013/Warp-desktop/releases/download/v0.0.0/WARP-Portable-0.0.0.exe"
+   },
+   {
+    "name": "WARP-Setup-0.0.0.deb",
+    "url": "https://github.com/giamatamat2013/Warp-desktop/releases/download/v0.0.0/WARP-Setup-0.0.0.deb"
+   },
+   {
+    "name": "WARP-Setup-0.0.0.exe",
+    "url": "https://github.com/giamatamat2013/Warp-desktop/releases/download/v0.0.0/WARP-Setup-0.0.0.exe"
+   }
+  ]
  },
  {
   "name": "heollama",
@@ -1680,7 +1910,13 @@
   "download": "https://github.com/giamat13/py2exe/releases/download/v0.1.0/py2exe.exe",
   "release": true,
   "source": "https://github.com/giamat13/py2exe",
-  "pushed": "2026-04-24T07:46:05Z"
+  "pushed": "2026-04-24T07:46:05Z",
+  "assets": [
+   {
+    "name": "py2exe.exe",
+    "url": "https://github.com/giamat13/py2exe/releases/download/v0.1.0/py2exe.exe"
+   }
+  ]
  },
  {
   "name": "del100",
@@ -1691,7 +1927,13 @@
   "download": "https://github.com/giamat13/del100/releases/download/v0.0.0/del100.exe",
   "release": true,
   "source": "https://github.com/giamat13/del100",
-  "pushed": "2026-04-23T12:37:56Z"
+  "pushed": "2026-04-23T12:37:56Z",
+  "assets": [
+   {
+    "name": "del100.exe",
+    "url": "https://github.com/giamat13/del100/releases/download/v0.0.0/del100.exe"
+   }
+  ]
  },
  {
   "name": "PC-app-priority-manager",
@@ -1702,7 +1944,13 @@
   "download": "https://github.com/giamat13/PC-app-priority-manager/releases/download/v0.0.0/priority.exe",
   "release": true,
   "source": "https://github.com/giamat13/PC-app-priority-manager",
-  "pushed": "2026-04-21T10:57:40Z"
+  "pushed": "2026-04-21T10:57:40Z",
+  "assets": [
+   {
+    "name": "priority.exe",
+    "url": "https://github.com/giamat13/PC-app-priority-manager/releases/download/v0.0.0/priority.exe"
+   }
+  ]
  },
  {
   "name": "Encryption-text",
@@ -1812,7 +2060,13 @@
   "download": "https://github.com/giamat13/removing_bad_trends_and_curses_chrome_extension/releases/download/v1.2.1/removing_bad_trends_and_curses_chrome_extension.crx",
   "release": true,
   "source": "https://github.com/giamat13/removing_bad_trends_and_curses_chrome_extension",
-  "pushed": "2026-03-26T13:32:03Z"
+  "pushed": "2026-03-26T13:32:03Z",
+  "assets": [
+   {
+    "name": "removing_bad_trends_and_curses_chrome_extension.crx",
+    "url": "https://github.com/giamat13/removing_bad_trends_and_curses_chrome_extension/releases/download/v1.2.1/removing_bad_trends_and_curses_chrome_extension.crx"
+   }
+  ]
  },
  {
   "name": "The-table-of-elements",
@@ -1845,7 +2099,13 @@
   "download": "https://github.com/giamat13/live-price-tracker-chrome-extension/releases/download/v1.1.0/removing_bad_trends_and_curses_chrome_extension.crx",
   "release": true,
   "source": "https://github.com/giamat13/live-price-tracker-chrome-extension",
-  "pushed": "2026-03-23T10:11:05Z"
+  "pushed": "2026-03-23T10:11:05Z",
+  "assets": [
+   {
+    "name": "removing_bad_trends_and_curses_chrome_extension.crx",
+    "url": "https://github.com/giamat13/live-price-tracker-chrome-extension/releases/download/v1.1.0/removing_bad_trends_and_curses_chrome_extension.crx"
+   }
+  ]
  },
  {
   "name": "pro-english",
@@ -1889,7 +2149,13 @@
   "download": "https://github.com/giamat13/decimal-clock-for-garmin/releases/download/v1.1.0/stepsreminder.iq",
   "release": true,
   "source": "https://github.com/giamat13/decimal-clock-for-garmin",
-  "pushed": "2026-03-19T10:36:32Z"
+  "pushed": "2026-03-19T10:36:32Z",
+  "assets": [
+   {
+    "name": "stepsreminder.iq",
+    "url": "https://github.com/giamat13/decimal-clock-for-garmin/releases/download/v1.1.0/stepsreminder.iq"
+   }
+  ]
  },
  {
   "name": "DND-helper",

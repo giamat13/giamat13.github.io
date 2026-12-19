@@ -59,15 +59,15 @@ for (const full of cand) {
 const out = [];
 for (const r of repos) {
   const rel = await api(`repos/${r.full_name}/releases/latest`);
-  const asset = rel?.assets?.[0];
+  const assets = (rel?.assets ?? []).map(({ name, browser_download_url }) => ({ name, url: browser_download_url }));
   const home = /^https?:\/\//.test(r.homepage?.trim() ?? '') ? r.homepage.trim() : r.homepage?.trim() ? `https://${r.homepage.trim()}` : '';
-  const download = asset ? asset.browser_download_url : `${r.html_url}/archive/refs/heads/${r.default_branch}.zip`;
+  const download = assets.length ? assets[0].url : `${r.html_url}/archive/refs/heads/${r.default_branch}.zip`;
   out.push({
     name: r.name, title: t.names?.[r.name] ?? r.name.replace(/[-_]/g, ' '),
     description: r.description ?? '', language: r.language ?? '',
     // the repo's About > Website wins; otherwise the GitHub Pages URL (checked for redirects below)
     site: home || (r.has_pages ? `https://${r.owner.login.toLowerCase()}.github.io/${r.name}/` : null), fromHome: !!home && !/\.github\.io(\/|$)/.test(home),
-    download, release: !!asset, source: r.html_url, pushed: r.pushed_at,
+    download, release: !!assets.length, ...(assets.length && { assets }), source: r.html_url, pushed: r.pushed_at,
   });
 }
 // resolve in parallel batches
