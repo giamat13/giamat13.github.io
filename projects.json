@@ -8,7 +8,18 @@
   "download": "https://github.com/giamat13/triplan/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/triplan",
-  "pushed": "2026-12-19T07:40:46Z"
+  "pushed": "2026-12-19T08:04:10Z"
+ },
+ {
+  "name": "Kidlearn",
+  "title": "Kidlearn",
+  "description": "Hebrew learning games for kids: math, letters, memory and more, with cloud-saved progress.",
+  "language": "HTML",
+  "site": "https://kidlearn.giamat13.com",
+  "download": "https://github.com/giamat13/Kidlearn/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/Kidlearn",
+  "pushed": "2026-12-19T07:43:28Z"
  },
  {
   "name": "chef-world",
@@ -20,17 +31,6 @@
   "release": false,
   "source": "https://github.com/giamat13/chef-world",
   "pushed": "2026-12-19T07:38:44Z"
- },
- {
-  "name": "Kidlearn",
-  "title": "Kidlearn",
-  "description": "Hebrew learning games for kids: math, letters, memory and more, with cloud-saved progress.",
-  "language": "HTML",
-  "site": "https://kidlearn.giamat13.com",
-  "download": "https://github.com/giamat13/Kidlearn/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/Kidlearn",
-  "pushed": "2026-12-19T07:03:06Z"
  },
  {
   "name": "homework-easy-times",
