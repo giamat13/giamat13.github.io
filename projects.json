@@ -1,5 +1,16 @@
 [
  {
+  "name": "triplan",
+  "title": "triplan",
+  "description": "Collaborative trip planner with live sync, AI-assisted ideas and offline support",
+  "language": "HTML",
+  "site": "https://triplan.giamat13.com",
+  "download": "https://github.com/giamat13/triplan/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/triplan",
+  "pushed": "2026-12-19T07:40:46Z"
+ },
+ {
   "name": "chef-world",
   "title": "chef world",
   "description": "",
@@ -8,7 +19,7 @@
   "download": "https://github.com/giamat13/chef-world/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/chef-world",
-  "pushed": "2026-12-19T07:28:38Z"
+  "pushed": "2026-12-19T07:38:44Z"
  },
  {
   "name": "Kidlearn",
@@ -273,17 +284,6 @@
   "release": false,
   "source": "https://github.com/giamat13/preprompt-claude-mod",
   "pushed": "2026-11-17T06:52:55Z"
- },
- {
-  "name": "triplan",
-  "title": "triplan",
-  "description": "",
-  "language": "HTML",
-  "site": "https://triplan.giamat13.com",
-  "download": "https://github.com/giamat13/triplan/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/triplan",
-  "pushed": "2026-11-16T20:16:07Z"
  },
  {
   "name": "spotify-wrapped-style-stats-claude-skill",
