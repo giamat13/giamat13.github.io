@@ -1,14 +1,36 @@
 [
  {
+  "name": "tHe-worst-game-in-the-world",
+  "title": "tHe worst game in the world",
+  "description": "The worst game in the world: a single-file browser game, intentionally terrible.",
+  "language": "HTML",
+  "site": "https://wurst-geme-lul.somevirushosing-site.tamat.giamat13.com",
+  "download": "https://github.com/giamatamat2013/tHe-worst-game-in-the-world/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamatamat2013/tHe-worst-game-in-the-world",
+  "pushed": "2026-12-20T06:34:58Z"
+ },
+ {
+  "name": "x-explaind",
+  "title": "x explaind",
+  "description": "16 visual, interactive explainers of how things work: CPU, GPU, memory, networks, GPS, black holes, rainbows and more.",
+  "language": "HTML",
+  "site": "https://explain.giamat13.com",
+  "download": "https://github.com/giamat13/x-explaind/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/x-explaind",
+  "pushed": "2026-12-19T19:24:42Z"
+ },
+ {
   "name": "satisfaction-things",
   "title": "satisfaction things",
-  "description": "",
+  "description": "14 small interactive visuals to touch, drag and watch: particles, fireworks, black hole, water and more.",
   "language": "HTML",
-  "site": null,
+  "site": "https://satisfaction.giamat13.com",
   "download": "https://github.com/giamat13/satisfaction-things/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/satisfaction-things",
-  "pushed": "2026-12-19T18:55:47Z"
+  "pushed": "2026-12-19T19:14:48Z"
  },
  {
   "name": "Warp-for-garmin",
@@ -606,17 +628,6 @@
   "pushed": "2026-11-05T15:44:17Z"
  },
  {
-  "name": "x-explaind",
-  "title": "x explaind",
-  "description": "",
-  "language": "HTML",
-  "site": "https://giamat13.github.io/x-explaind/",
-  "download": "https://github.com/giamat13/x-explaind/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/x-explaind",
-  "pushed": "2026-11-05T11:20:54Z"
- },
- {
   "name": "mind-galaxy",
   "title": "mind galaxy",
   "description": "",
@@ -850,17 +861,6 @@
   "release": false,
   "source": "https://github.com/giamat13/bg-cmd-for-claude",
   "pushed": "2026-10-17T14:41:41Z"
- },
- {
-  "name": "tHe-worst-game-in-the-world",
-  "title": "tHe worst game in the world",
-  "description": "",
-  "language": "HTML",
-  "site": "https://giamatamat2013.github.io/tHe-worst-game-in-the-world/",
-  "download": "https://github.com/giamatamat2013/tHe-worst-game-in-the-world/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamatamat2013/tHe-worst-game-in-the-world",
-  "pushed": "2026-10-16T06:22:46Z"
  },
  {
   "name": "Ytdlp-ui",
