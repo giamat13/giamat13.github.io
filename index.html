@@ -138,7 +138,7 @@ const download=p=>p.assets?.length>1?`<details class="downloads"><summary class=
 const row=p=>`<li class="row${p.site?' live':''}">
 <div class="name"><h3><span>${esc(p.title)}</span></h3>${p.description?`<p>${esc(p.description)}</p>`:''}</div>
 <span class="lang">${esc(p.language||'Other')}</span><time class="when" datetime="${esc(p.pushed)}">${day(p.pushed)}</time>
-<div class="acts">${p.site?btn(p.site,'Open site',1):''}${download(p)}<a class="src" href="${esc(p.source)}">Source</a></div></li>`;
+<div class="acts">${p.site?btn(p.site,'Open site',1):''}${download(p)}<a class="src" href="${esc(p.source)}">Source</a><a class="src" href="https://donate.giamat13.com/?project=${encodeURIComponent(p.name)}">Donate</a></div></li>`;
 
 function render(){
   const f=$('q').value.trim().toLowerCase(),l=$('lang').value;
