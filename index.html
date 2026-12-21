@@ -9,6 +9,12 @@ gtag("js",new Date());gtag("config","G-7V1XBDHXDW");
 // every link click (incl. same-site subdomains, which GA does not count as outbound)
 document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest("a[href]");if(a)gtag("event","project_click",{link_url:a.href,link_text:(a.textContent||"").trim().slice(0,80)})});
 </script>
+<script>
+// Christmas overlay: window below (local time); ?christmas=1 / ?christmas=0 forces on/off
+const XMAS_START=[11,1],XMAS_END=[11,26];/* [monthIndex, day] */
+function isChristmas(d=new Date()){const p=new URLSearchParams(location.search).get('christmas');if(p!==null)return p==='1';const t=d.getMonth()*100+d.getDate();return t>=XMAS_START[0]*100+XMAS_START[1]&&t<=XMAS_END[0]*100+XMAS_END[1]}
+if(isChristmas()){document.documentElement.dataset.season='christmas';addEventListener('DOMContentLoaded',()=>{const s=document.createElement('div');s.className='xmas-snow';s.setAttribute('aria-hidden','true');s.innerHTML=Array.from({length:26},(_,i)=>`<i style="--x:${(i*37+11)%100}%;--s:${4+(i*5)%5}px;--d:${9+(i*7)%8}s;--l:-${(i*3)%11}s;--w:${(i%2?1:-1)*(12+(i*9)%22)}px"></i>`).join('');document.body.append(s)})}
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>GIAMAT13 — 193 projects</title>
@@ -103,6 +109,18 @@ footer a{color:var(--ink);text-underline-offset:4px}
 }
 @media(max-width:560px){.wrap{padding:0 18px}.bar{position:static}h1{margin-top:44px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Christmas overlay: only active under data-season="christmas" (see isChristmas in <head>) */
+[data-season=christmas]{--paper:#FFFDF8;--ink:#1B4D2B;--ink-soft:#4A6B55;--pink:#C62828;--pink-wash:#F6C9C9;--yellow:#FCEBB0;--rule:#CFE0D2}
+[data-season=christmas] .top span:after{content:" · Merry Christmas 🎄";color:var(--pink)}
+[data-season=christmas] .bar{border-bottom-color:#2E7D32}
+[data-season=christmas] .bar:after{content:"";position:absolute;left:0;right:0;top:100%;height:14px;pointer-events:none;animation:xmas-blink 1.6s ease-in-out infinite alternate;
+  background:radial-gradient(circle at 12px 8px,#C62828 4px,transparent 5px) 0 0/96px 14px,radial-gradient(circle at 36px 8px,#F9A825 4px,transparent 5px) 0 0/96px 14px,radial-gradient(circle at 60px 8px,#2E7D32 4px,transparent 5px) 0 0/96px 14px,radial-gradient(circle at 84px 8px,#fff 4px,transparent 5px) 0 0/96px 14px,linear-gradient(#2E7D32,#2E7D32) 0 0/100% 2px no-repeat}
+[data-season=christmas] .xmas-snow{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:9999}
+[data-season=christmas] .xmas-snow i{position:absolute;top:-12px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;background:#fff;box-shadow:0 0 0 1px #AFC4DE;animation:xmas-fall var(--d) linear var(--l) infinite}
+@keyframes xmas-fall{to{transform:translate3d(var(--w),108vh,0)}}
+@keyframes xmas-blink{from{opacity:.55}}
+@media(prefers-reduced-motion:reduce){[data-season=christmas] .xmas-snow{display:none}[data-season=christmas] .bar:after{opacity:1}}
 </style>
 </head>
 <body>
