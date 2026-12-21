@@ -211,7 +211,7 @@ $('root').onclick=e=>{if(e.target.id==='clear'){$('q').value='';$('lang').value=
 document.addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){e.preventDefault();$('q').focus()}});
 /* New Year promo: from NY_START (local time) until midnight; ?newyear=1 / ?newyear=0 forces on/off */
 (()=>{
-  const NY_START=[11,21];/* [monthIndex, day] */
+  const NY_START=[11,18];/* [monthIndex, day] */
   const q=new URLSearchParams(location.search).get('newyear'),now=new Date();
   const on=q!==null?q==='1':now.getMonth()*100+now.getDate()>=NY_START[0]*100+NY_START[1];
   const box=$('ny');let gone=false;try{gone=sessionStorage.getItem('ny-x')==='1'}catch{}
