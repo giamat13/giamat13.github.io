@@ -121,9 +121,36 @@ footer a{color:var(--ink);text-underline-offset:4px}
 @keyframes xmas-fall{to{transform:translate3d(var(--w),108vh,0)}}
 @keyframes xmas-blink{from{opacity:.55}}
 @media(prefers-reduced-motion:reduce){[data-season=christmas] .xmas-snow{display:none}[data-season=christmas] .bar:after{opacity:1}}
+
+/* New Year promo banner: shown from NY_START until midnight (see script at the end of <body>) */
+.ny{position:relative;overflow:hidden;background:var(--ink);color:#fff}
+.ny[hidden]{display:none}
+.ny:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.9;animation:ny-twinkle 2.4s ease-in-out infinite alternate;
+  background:radial-gradient(circle at 6% 30%,var(--pink) 2px,transparent 3px),radial-gradient(circle at 17% 78%,var(--yellow) 2px,transparent 3px),radial-gradient(circle at 33% 22%,var(--yellow) 1.5px,transparent 2.5px),radial-gradient(circle at 52% 82%,var(--pink) 2px,transparent 3px),radial-gradient(circle at 66% 18%,var(--pink) 1.5px,transparent 2.5px),radial-gradient(circle at 79% 74%,var(--yellow) 2px,transparent 3px),radial-gradient(circle at 91% 28%,var(--pink) 2px,transparent 3px)}
+.ny .wrap{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;padding-block:12px}
+.ny-tag{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:.9rem;letter-spacing:.08em;text-transform:uppercase}
+.ny-tag:before{content:"";width:10px;height:10px;border-radius:50%;background:var(--pink);animation:ny-pulse 1.6s ease-out infinite}
+.ny-msg{margin:0;font:400 clamp(1.15rem,2.8vw,1.7rem)/1.15 var(--head)}
+.ny-time{display:inline-block;min-width:8.6ch;color:var(--yellow)}
+.ny-cta{margin-left:auto;padding:8px 18px;border:2px solid #fff;border-radius:999px;background:var(--yellow);color:var(--ink);font-weight:700;text-decoration:none;white-space:nowrap;box-shadow:3px 3px 0 var(--pink);transition:transform .12s}
+.ny-cta:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--pink)}
+.ny-x{padding:4px 10px;border:0;background:none;color:#fff;font:400 1.6rem/1 var(--body);cursor:pointer;opacity:.75}
+.ny-x:hover{opacity:1}
+@keyframes ny-pulse{0%{box-shadow:0 0 0 0 var(--pink)}80%,100%{box-shadow:0 0 0 10px transparent}}
+@keyframes ny-twinkle{to{opacity:.35}}
+@media(max-width:700px){.ny-cta{margin-left:0}.ny-x{position:absolute;top:4px;right:14px}}
+@media(prefers-reduced-motion:reduce){.ny:before,.ny-tag:before{animation:none}.ny-cta{transition:none}}
 </style>
 </head>
 <body>
+<aside class="ny" id="ny" aria-label="New Year countdown" hidden>
+  <div class="wrap">
+    <span class="ny-tag">New Year</span>
+    <p class="ny-msg" id="ny-msg">Midnight in <span class="ny-time" id="ny-time" role="timer"></span></p>
+    <a class="ny-cta" href="https://newyear.giamat13.com">Launch the fireworks →</a>
+    <button class="ny-x" id="ny-x" type="button" aria-label="Dismiss">×</button>
+  </div>
+</aside>
 <header class="wrap">
   <div class="top"><span>GIAMAT13</span><a href="https://github.com/GIAMAT13">GitHub profile</a></div>
   <h1 id="h" data-text="194 things&#10;I made">194 things<br>I made</h1>
@@ -182,6 +209,25 @@ $('q').oninput=render;$('lang').onchange=render;
 $('seg').onclick=e=>{const b=e.target.closest('button');if(b){setLive(b.dataset.k==='site');render()}};
 $('root').onclick=e=>{if(e.target.id==='clear'){$('q').value='';$('lang').value='';setLive(false);render()}};
 document.addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){e.preventDefault();$('q').focus()}});
+/* New Year promo: from NY_START (local time) until midnight; ?newyear=1 / ?newyear=0 forces on/off */
+(()=>{
+  const NY_START=[11,27];/* [monthIndex, day] */
+  const q=new URLSearchParams(location.search).get('newyear'),now=new Date();
+  const on=q!==null?q==='1':now.getMonth()*100+now.getDate()>=NY_START[0]*100+NY_START[1];
+  const box=$('ny');let gone=false;try{gone=sessionStorage.getItem('ny-x')==='1'}catch{}
+  if(!on||gone)return;
+  const end=new Date(now.getFullYear()+1,0,1),t=$('ny-time'),pad=n=>String(n).padStart(2,'0');
+  let timer;
+  const tick=()=>{
+    const s=Math.max(0,Math.ceil((end-new Date())/1000));
+    if(!s){clearInterval(timer);$('ny-msg').textContent='Happy New Year! 🎆';return}
+    const d=Math.floor(s/86400);
+    t.textContent=`${d?d+'d ':''}${pad(Math.floor(s%86400/3600))}:${pad(Math.floor(s%3600/60))}:${pad(s%60)}`;
+  };
+  tick();timer=setInterval(tick,1000);box.hidden=false;
+  $('ny-x').onclick=()=>{box.hidden=true;clearInterval(timer);try{sessionStorage.setItem('ny-x','1')}catch{}};
+})();
+
 document.addEventListener('click',e=>{document.querySelectorAll('.downloads[open]').forEach(d=>{if(!d.contains(e.target))d.open=false})});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.downloads[open]').forEach(d=>{d.open=false;d.querySelector('summary').focus()})});
 </script>
