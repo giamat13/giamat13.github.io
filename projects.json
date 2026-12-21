@@ -1,5 +1,27 @@
 [
  {
+  "name": "new-year",
+  "title": "new year",
+  "description": "Countdown to midnight with interactive fireworks, fountains and sparks.",
+  "language": "HTML",
+  "site": "https://newyear.giamat13.com",
+  "download": "https://github.com/giamat13/new-year/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/new-year",
+  "pushed": "2026-12-21T15:44:05Z"
+ },
+ {
+  "name": "power-saver",
+  "title": "power saver",
+  "description": "PowerNap: automatic power saving for Windows (sleep, hibernate, GPU off, report)",
+  "language": "Python",
+  "site": null,
+  "download": "https://github.com/giamat13/power-saver/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/power-saver",
+  "pushed": "2026-12-21T15:01:05Z"
+ },
+ {
   "name": "chrismestyle-anything",
   "title": "chrismestyle anything",
   "description": "",
@@ -337,6 +359,17 @@
   "release": false,
   "source": "https://github.com/giamat13/etibox",
   "pushed": "2026-12-05T15:08:41Z"
+ },
+ {
+  "name": "dictionary-tetra",
+  "title": "dictionary tetra",
+  "description": "",
+  "language": "HTML",
+  "site": "https://tetraism.github.io/dictionary-tetra/",
+  "download": "https://github.com/Tetraism/dictionary-tetra/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/Tetraism/dictionary-tetra",
+  "pushed": "2026-12-04T19:14:00Z"
  },
  {
   "name": "agent-dashboard",
@@ -1056,6 +1089,28 @@
   "pushed": "2026-09-11T13:15:16Z"
  },
  {
+  "name": "tetraism-calendar-for-garmin",
+  "title": "tetraism calendar for garmin",
+  "description": "",
+  "language": "Monkey C",
+  "site": null,
+  "download": "https://github.com/Tetraism/tetraism-calendar-for-garmin/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/Tetraism/tetraism-calendar-for-garmin",
+  "pushed": "2026-09-11T11:39:53Z"
+ },
+ {
+  "name": "calendar",
+  "title": "calendar",
+  "description": "",
+  "language": "HTML",
+  "site": "https://tetraism.github.io/calendar/",
+  "download": "https://github.com/Tetraism/calendar/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/Tetraism/calendar",
+  "pushed": "2026-09-11T08:50:16Z"
+ },
+ {
   "name": "Parkour",
   "title": "Parkour",
   "description": "",
@@ -1238,6 +1293,17 @@
   "pushed": "2026-08-11T17:58:23Z"
  },
  {
+  "name": "new-keyborad",
+  "title": "new keyborad",
+  "description": "",
+  "language": "HTML",
+  "site": "https://tetraism.github.io/new-keyborad/",
+  "download": "https://github.com/Tetraism/new-keyborad/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/Tetraism/new-keyborad",
+  "pushed": "2026-08-08T14:46:14Z"
+ },
+ {
   "name": "chess-vs-claude",
   "title": "chess vs claude",
   "description": "",
@@ -1280,6 +1346,17 @@
   "release": false,
   "source": "https://github.com/giamat13/youtube2-concept",
   "pushed": "2026-08-01T09:20:40Z"
+ },
+ {
+  "name": "AI-teacher",
+  "title": "AI teacher",
+  "description": "",
+  "language": "JavaScript",
+  "site": null,
+  "download": "https://github.com/Tetraism/AI-teacher/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/Tetraism/AI-teacher",
+  "pushed": "2026-07-30T11:59:05Z"
  },
  {
   "name": "minecraft-alone-pull",
@@ -1484,6 +1561,17 @@
   "release": false,
   "source": "https://github.com/giamat13/Trivia-minecraft",
   "pushed": "2026-06-29T08:22:46Z"
+ },
+ {
+  "name": "ranking-game",
+  "title": "ranking game",
+  "description": "",
+  "language": "HTML",
+  "site": "https://tsipkat16.github.io/ranking-game/",
+  "download": "https://github.com/Tsipkat16/ranking-game/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/Tsipkat16/ranking-game",
+  "pushed": "2026-06-27T05:49:59Z"
  },
  {
   "name": "microbit-shortcuts",
@@ -1975,17 +2063,6 @@
   "pushed": "2026-04-12T12:27:49Z"
  },
  {
-  "name": "new-year",
-  "title": "new year",
-  "description": "",
-  "language": "HTML",
-  "site": "https://newyear.giamat13.com/",
-  "download": "https://github.com/giamat13/new-year/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/new-year",
-  "pushed": "2026-04-08T13:28:29Z"
- },
- {
   "name": "logging-ram-cpu",
   "title": "logging ram cpu",
   "description": "",
@@ -2034,6 +2111,17 @@
   "release": false,
   "source": "https://github.com/giamat13/the-periodic-table",
   "pushed": "2026-03-24T16:48:11Z"
+ },
+ {
+  "name": "tetris-numbers_chrome-extension",
+  "title": "tetris numbers chrome extension",
+  "description": "",
+  "language": "JavaScript",
+  "site": "https://tetraism.github.io/tetris-numbers_chrome-extension/",
+  "download": "https://github.com/Tetraism/tetris-numbers_chrome-extension/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/Tetraism/tetris-numbers_chrome-extension",
+  "pushed": "2026-03-23T16:46:40Z"
  },
  {
   "name": "live-price-tracker-chrome-extension",
