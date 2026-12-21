@@ -76,6 +76,12 @@ for (const p of out) delete p.fromHome;
 out.sort((a, b) => b.pushed.localeCompare(a.pushed));
 writeFileSync('projects.json', JSON.stringify(out, null, 1));
 // keep the count in the static HTML (tab title, share preview, headline before JS runs) in sync
-const html = readFileSync('index.html', 'utf8');
-writeFileSync('index.html', html.replace(/\b\d+ (things|projects)\b/g, `${out.length} $1`));
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+// crawlable copy of the list for Google (client JS replaces it on load)
+const ssr = `<!--ssr--><ul>${out.map((p) => `<li><a href="/p/${encodeURIComponent(p.name)}">${esc(p.title)}</a>${p.description ? ` - ${esc(p.description)}` : ''}</li>`).join('')}</ul><!--/ssr-->`;
+const html = readFileSync('index.html', 'utf8')
+  .replace(/\b\d+ (things|projects)\b/g, `${out.length} $1`)
+  .replace(/<!--ssr-->[\s\S]*?<!--\/ssr-->|(?<=id="root">)(?=<\/main>)/, ssr);
+writeFileSync('index.html', html);
+writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['', ...out.map((p) => `p/${encodeURIComponent(p.name)}`)].map((u) => `<url><loc>https://giamat13.com/${u}</loc></url>`).join('')}</urlset>\n`);
 console.log(`${out.length} projects`);

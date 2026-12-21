@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://giamat13.com/sitemap.xml

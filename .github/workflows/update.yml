@@ -37,8 +37,15 @@ jobs:
           rm -f og.new.png
           git config user.name github-actions
           git config user.email github-actions@users.noreply.github.com
-          git add projects.json index.html og.png
+          git add projects.json index.html og.png sitemap.xml
           git diff --cached --quiet || (git commit -m "update projects" && git pull --rebase && git push)
+      # IndexNow: one ping tells Bing, Yandex, Naver and Seznam the page changed (free)
+      - name: IndexNow
+        continue-on-error: true
+        run: |
+          node -e "const u=[...require('fs').readFileSync('sitemap.xml','utf8').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);console.log(JSON.stringify({host:'giamat13.com',key:'938af54c9baf091e65595f391a0ea8dd',keyLocation:'https://giamat13.com/938af54c9baf091e65595f391a0ea8dd.txt',urlList:u}))" > indexnow.json
+          curl -fsS -H 'Content-Type: application/json' -d @indexnow.json https://api.indexnow.org/indexnow
+          rm indexnow.json
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with: { path: redirect }
