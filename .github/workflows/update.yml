@@ -42,7 +42,7 @@ jobs:
           rm -f og.new.png
           git config user.name github-actions
           git config user.email github-actions@users.noreply.github.com
-          git add projects.json index.html og.png sitemap.xml feed.xml
+          git add projects.json index.html og.png sitemap.xml feed.xml similar.json
           [ -d thumbs ] && git add -A thumbs
           git diff --cached --quiet || (git commit -m "update projects" && git pull --rebase && git push)
       # IndexNow: one ping tells Bing, Yandex, Naver and Seznam the page changed (free)

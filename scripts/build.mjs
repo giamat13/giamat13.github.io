@@ -81,7 +81,8 @@ for (let i = 0; i < out.length; i += 16) await Promise.all(out.slice(i, i + 16).
 for (let i = 0; i < out.length; i += 16) await Promise.all(out.slice(i, i + 16).map(async (p) => { if (p.site && !p.fromHome) p.site = await resolveSite(p.site); }));
 for (let i = 0; i < out.length; i += 16) await Promise.all(out.slice(i, i + 16).map(async (p) => { texts.set(p.name, `${texts.get(p.name)} ${await checkSite(p)}`); }));
 for (const p of out) delete p.fromHome;
-addSimilar(out, texts);
+// its own file: the home page does not need it
+writeFileSync('similar.json', JSON.stringify(addSimilar(out, texts)));
 out.sort((a, b) => b.pushed.localeCompare(a.pushed));
 writeFileSync('projects.json', JSON.stringify(out, null, 1));
 // keep the count in the static HTML (tab title, share preview, headline before JS runs) in sync

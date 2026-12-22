@@ -14,11 +14,20 @@ const deadline = Date.now() + 20 * 60e3; // what is left over is shot the next n
 const custom = JSON.parse(readFileSync('thumbs.json', 'utf8')).repos;
 
 // Chrome is driven over DevTools so the wait is real time, which loading screens and games need.
-const browser = spawn(chrome, ['--headless=new', '--no-sandbox', '--hide-scrollbars', '--mute-audio', `--user-data-dir=${profile}`, '--remote-debugging-port=0', 'about:blank'], { stdio: 'ignore' });
-const portFile = join(profile, 'DevToolsActivePort');
-for (let i = 0; i < 150 && !existsSync(portFile); i++) await sleep(100);
-const port = readFileSync(portFile, 'utf8').split('\n')[0];
+// Started only when something needs shooting; if it cannot start, the existing pictures are still attached.
+let browser, port, starting;
+const start = () => (starting ??= (async () => {
+  let log = '';
+  browser = spawn(chrome, ['--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--no-first-run', '--hide-scrollbars', '--mute-audio', `--user-data-dir=${profile}`, '--remote-debugging-port=0', 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
+  browser.on('error', (e) => { log += e.message; });
+  browser.stderr.on('data', (d) => { log = (log + d).slice(-2000); });
+  const portFile = join(profile, 'DevToolsActivePort');
+  for (let i = 0; i < 600 && !existsSync(portFile); i++) await sleep(100);
+  if (!existsSync(portFile)) throw new Error(`Chrome did not start: ${log.replace(/\s+/g, ' ')}`);
+  port = readFileSync(portFile, 'utf8').split('\n')[0];
+})());
 async function shoot(url, file, wait) {
+  await start();
   const tab = await (await fetch(`http://127.0.0.1:${port}/json/new?about:blank`, { method: 'PUT' })).json();
   const ws = new WebSocket(tab.webSocketDebuggerUrl);
   const pending = new Map();
@@ -58,7 +67,7 @@ for (const p of projects) {
   }
   if (source && existsSync(file)) p.thumb = `${file}?v=${Date.parse(state[p.name]?.split(' ')[0]) || 0}-${own.wait ?? 5}`; else delete p.thumb;
 }
-browser.kill();
+browser?.kill();
 await sleep(1000);
 // drop images of projects that are gone or no longer live
 const keep = new Set(projects.filter((p) => p.thumb?.startsWith('thumbs/')).map((p) => p.name));

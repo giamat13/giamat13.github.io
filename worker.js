@@ -3,15 +3,37 @@ const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&l
 const LABELS = { games: 'Games', garmin: 'Garmin', minecraft: 'Minecraft', claude: 'Claude tools', ai: 'AI', pc: 'PC tools', study: 'Study', hp: 'Harry Potter', '3d': '3D', web: 'Web tools' };
 const src = (t) => (/^https?:/.test(t) ? t : `/${t}`);
 
-// picked by the nightly script (addSimilar)
-const related = (p, all) => (p.similar || []).map((n) => all.find((x) => x.name === n)).filter(Boolean);
+// ranked by the nightly script (addSimilar), closest first
+async function related(p, all, u, env) {
+  const names = (await (await env.ASSETS.fetch(new URL('/similar.json', u))).json())[p.name] || [];
+  return names.map((n) => all.find((x) => x.name === n)).filter(Boolean);
+}
 
-function page(p, all) {
+// /go?to=<repo>&from=<repo>: counts the move in Google Analytics, then redirects. Only listed projects, so it is not an open redirect.
+async function go(u, env) {
+  const all = await (await env.ASSETS.fetch(new URL('/projects.json', u))).json();
+  const to = all.find((x) => x.name === u.searchParams.get('to'));
+  if (!to) return Response.redirect('https://giamat13.com/', 302);
+  const target = to.site && !to.broken ? to.site : `https://giamat13.com/p/${encodeURIComponent(to.name)}`;
+  const data = { from_project: u.searchParams.get('from') || '(unknown)', to_project: to.name, position: u.searchParams.get('pos') || '', to_url: target };
+  const js = (v) => JSON.stringify(v).replace(/</g, '\\u003c');
+  return new Response(`<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>${esc(to.title)}</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7V1XBDHXDW"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('js',new Date());gtag('config','G-7V1XBDHXDW');
+let gone=false;const go=()=>{if(!gone){gone=true;location.replace(${js(target)})}};
+gtag('event','project_go',{...${js(data)},from_url:document.referrer,event_callback:go});
+setTimeout(go,800); // an ad blocker must not stop the visitor
+</script><a href="${esc(target)}">${esc(to.title)}</a>`, { headers: { 'content-type': 'text/html;charset=utf-8' } });
+}
+
+function page(p, all, others) {
   const d = p.description || `${p.title}, a ${p.language || 'software'} project by GIAMAT13.`;
   const img = p.art || p.thumb;
   const btn = (h, t, main) => `<a class="btn${main ? ' main' : ''}" href="${esc(h)}">${t}</a>`;
   const tags = [...(p.categories || []).filter((c) => LABELS[c]).map((c) => `<a href="/?cat=${c}">${LABELS[c]}</a>`), ...(p.multiplayer ? ['<span>Multiplayer</span>'] : [])].join('');
-  const more = related(p, all).map((x) => `<a class="card" href="/p/${encodeURIComponent(x.name)}">${x.thumb ? `<img src="${esc(src(x.thumb))}" alt="" loading="lazy">` : ''}<b>${esc(x.title)}</b><span>${esc(x.description || x.language)}</span></a>`).join('');
+  const more = others.slice(0, 3).map((x) => `<a class="card" href="/p/${encodeURIComponent(x.name)}">${x.thumb ? `<img src="${esc(src(x.thumb))}" alt="" loading="lazy">` : ''}<b>${esc(x.title)}</b><span>${esc(x.description || x.language)}</span></a>`).join('');
   return `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(p.title)} - GIAMAT13</title><meta name="description" content="${esc(d)}">
 <meta property="og:title" content="${esc(p.title)}"><meta property="og:description" content="${esc(d)}">
@@ -37,16 +59,33 @@ ${img ? `<img class="hero" src="${esc(src(img))}" alt="Screenshot of ${esc(p.tit
 ${more ? `<h2>More like this</h2><div class="more">${more}</div>` : ''}</html>`;
 }
 
+// GET /api/more?project=<repo> or ?url=<live site address> -> every related project, closest first: [{ name, title, description, url, image }]. url goes through /go; the game draws it its own way
+async function more(u, env) {
+  const all = await (await env.ASSETS.fetch(new URL('/projects.json', u))).json();
+  const name = u.searchParams.get('project'), url = u.searchParams.get('url') || '';
+  const bare = (s) => s.replace(/^https?:\/\//, '').replace(/(index\.html)?\/*$/, '').toLowerCase();
+  // the longest matching site wins, so a project under a shared domain beats the domain's root
+  const p = name ? all.find((x) => x.name === name) : all.filter((x) => x.site && `${bare(url)}/`.startsWith(`${bare(x.site)}/`)).sort((a, b) => b.site.length - a.site.length)[0];
+  const list = p ? (await related(p, all, u, env)).map((x, i) => {
+    const img = x.art || x.thumb;
+    const link = `https://giamat13.com/go?${new URLSearchParams({ to: x.name, from: p.name, pos: i + 1 })}`;
+    return { name: x.name, title: x.title, description: x.description, url: link, image: img ? new URL(src(img), 'https://giamat13.com/').href : null };
+  }) : [];
+  return Response.json(list, { headers: { 'access-control-allow-origin': '*', 'cache-control': 'public, max-age=3600' } });
+}
+
 export default {
   async fetch(req, env) {
     const u = new URL(req.url);
     if (u.hostname.startsWith('www.')) { u.hostname = u.hostname.slice(4); return Response.redirect(u.href, 301); }
+    if (u.pathname === '/api/more') return more(u, env);
+    if (u.pathname === '/go') return go(u, env);
     const m = u.pathname.match(/^\/p\/([^/]+)\/?$/);
     if (!m) return env.ASSETS.fetch(req);
     const name = decodeURIComponent(m[1]);
     const all = await (await env.ASSETS.fetch(new URL('/projects.json', u))).json();
     const p = all.find((x) => x.name === name);
     if (!p) return new Response('Not found', { status: 404 });
-    return new Response(page(p, all), { headers: { 'content-type': 'text/html;charset=utf-8' } });
+    return new Response(page(p, all, await related(p, all, u, env)), { headers: { 'content-type': 'text/html;charset=utf-8' } });
   },
 };

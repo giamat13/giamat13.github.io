@@ -35,7 +35,7 @@ const words = (s) => (s.toLowerCase().match(/[a-z\u05d0-\u05ea][a-z0-9\u05d0-\u0
 const GENRES = [/\b(space|shooter|shoot|arcade|snake|pong|drone|racer|racing|runner|dodge|jump|parkour|bomb|asteroids?)\b|חללית|יריות/, /\b(chess|puzzle|2048|tetris|trivia|password game|maze|board game)\b|rock[ -]paper/,
   /simulat|\bsim\b|\b(flight|physics|factory|tycoon)\b|life sim/, /first.person|open.world|\bsurvival\b|three\.?js|\bunity\b|3d (game|world|village)|עולם פתוח/, /\b(learn\w*|math|kids|homework|school|study)\b|music notes|לימוד/, /calculator|converter|\bcalc\b|מחשבון/];
 
-// sets p.similar = the 3 projects closest to p: same kind of thing (categories) and same subject (words of the name, description, README and page)
+// returns { name: every related project, closest first }: same kind of thing (categories) and same subject (words of the name, description, README and page)
 export function addSimilar(projects, texts) {
   const docs = projects.map((p) => {
     const tf = new Map();
@@ -58,8 +58,7 @@ export function addSimilar(projects, texts) {
     const head = `${p.name.replace(/[-_]/g, ' ')} ${p.title} ${p.description} ${(texts.get(p.name) || '').slice(0, 400)}`.toLowerCase();
     return GENRES.map((g, i) => (g.test(head) ? i : -1)).filter((i) => i >= 0);
   });
-  projects.forEach((p, i) => {
-    p.similar = projects.map((x, j) => {
+  return Object.fromEntries(projects.map((p, i) => [p.name, projects.map((x, j) => {
       const shared = cats(p).filter((c) => cats(x).includes(c)).length;
       // someone who liked a game wants a game: never leave the project's kinds
       if (i === j || x.broken || (cats(p).length && !shared)) return null;
@@ -68,6 +67,5 @@ export function addSimilar(projects, texts) {
       const genre = genres[i].filter((g) => genres[j].includes(g)).length / (new Set([...genres[i], ...genres[j]]).size || 1);
       const score = 0.6 * text + 0.5 * genre + 0.5 * (shared / (new Set([...cats(p), ...cats(x)]).size || 1)) + (p.language === x.language ? 0.03 : 0) + (p.multiplayer && x.multiplayer ? 0.05 : 0) + (!!p.site === !!x.site ? 0.05 : 0);
       return { name: x.name, score };
-    }).filter(Boolean).sort((a, b) => b.score - a.score).slice(0, 3).map((x) => x.name);
-  });
+    }).filter(Boolean).sort((a, b) => b.score - a.score).map((x) => x.name)]));
 }
