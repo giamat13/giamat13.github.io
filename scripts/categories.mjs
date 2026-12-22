@@ -5,7 +5,6 @@ const RULES = {
   garmin: /garmin|connect iq|monkey ?c/,
   minecraft: /minecraft|\bmc\b|datapack|resource ?packs?|totems?\b|fabric mod/,
   claude: /claude|\bskills?\b|\bmods?\b(?=.*claude)|\bmcp\b/,
-  ai: /\bai\b|ollama|\bllm\b|language model|semantle/,
   pc: /windows|desktop|\bpc\b|\bcmd\b|\bbat\b|\bram\b|chrome|extension|vs ?code|gamepad|xbox|screen ?(time|shot)|auto ?(mouse|updat)|yt ?dlp|py2exe/,
   study: /learn|homework|school|study|education|explain|kids?\b|periodic|english|tanakh|timetable|solar system|\bpi calc/,
   hp: /harry ?potter|hogwarts|marauders|wizard|muggle|\bhp\b/,
@@ -13,7 +12,7 @@ const RULES = {
 };
 const WEB = /\bcalc|converter|transcri|generator|builder|planner|translat|encrypt|password|editor|manager|\btools?\b|forecast|\brain\b|deals|stats|tracker|visualizer|recipe/;
 // the GitHub topic that stands for each category; a repo carrying it is always in that category
-export const TOPICS = { games: 'game', garmin: 'garmin', minecraft: 'minecraft', claude: 'claude', ai: 'ai', pc: 'pc-tool', study: 'education', hp: 'harry-potter', '3d': '3d', web: 'web-tool' };
+export const TOPICS = { games: 'game', garmin: 'garmin', minecraft: 'minecraft', claude: 'claude', pc: 'pc-tool', study: 'education', hp: 'harry-potter', '3d': '3d', web: 'web-tool' };
 export function categorize(project, overrides = {}, add = {}, remove = {}) {
   const { name } = project, plus = add[name] || [];
   let found = (overrides[name] || detect(project)).filter((c) => !remove[name]?.includes(c));

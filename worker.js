@@ -1,6 +1,6 @@
 // www.giamat13.com -> giamat13.com (301); /p/<name> = one indexable page per project; everything else is static assets.
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-const LABELS = { games: 'Games', garmin: 'Garmin', minecraft: 'Minecraft', claude: 'Claude tools', ai: 'AI', pc: 'PC tools', study: 'Study', hp: 'Harry Potter', '3d': '3D', web: 'Web tools' };
+const LABELS = { games: 'Games', garmin: 'Garmin', minecraft: 'Minecraft', claude: 'Claude tools', pc: 'PC tools', study: 'Study', hp: 'Harry Potter', '3d': '3D', web: 'Web tools' };
 const src = (t) => (/^https?:/.test(t) ? t : `/${t}`);
 
 // ranked by the nightly script (addSimilar), closest first
@@ -32,7 +32,7 @@ function page(p, all, others) {
   const d = p.description || `${p.title}, a ${p.language || 'software'} project by GIAMAT13.`;
   const img = p.art || p.thumb;
   const btn = (h, t, main) => `<a class="btn${main ? ' main' : ''}" href="${esc(h)}">${t}</a>`;
-  const tags = [...(p.categories || []).filter((c) => LABELS[c]).map((c) => `<a href="/?cat=${c}">${LABELS[c]}</a>`), ...(p.multiplayer ? ['<span>Multiplayer</span>'] : [])].join('');
+  const tags = [...(p.categories || []).filter((c) => LABELS[c]).map((c) => `<a class="t-${c}" href="/?cat=${c}">${LABELS[c]}</a>`), ...[['new', 'New', Date.now() - Date.parse(p.created) < 14 * 864e5], ['multiplayer', 'Multiplayer', p.multiplayer], ['featured', 'Featured', p.featured]].filter((t) => t[2]).map(([c, label]) => `<a class="t-${c}" href="/?cat=${c}">${label}</a>`)].join('');
   const more = others.slice(0, 3).map((x) => `<a class="card" href="/p/${encodeURIComponent(x.name)}">${x.thumb ? `<img src="${esc(src(x.thumb))}" alt="" loading="lazy">` : ''}<b>${esc(x.title)}</b><span>${esc(x.description || x.language)}</span></a>`).join('');
   return `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(p.title)} - GIAMAT13</title><meta name="description" content="${esc(d)}">
@@ -44,7 +44,7 @@ function page(p, all, others) {
 *{box-sizing:border-box}body{margin:0 auto;max-width:46rem;padding:24px 18px 64px;background:#FBFBF8;color:#233B7E;font:400 1.0625rem/1.6 Onest,system-ui,sans-serif}
 a{color:inherit}h1,h2{font-family:"Dela Gothic One",Impact,sans-serif;font-weight:400;line-height:1.15;overflow-wrap:anywhere}
 h1{font-size:clamp(2rem,8vw,3.5rem);margin:32px 0 8px}h2{font-size:1.4rem;margin:56px 0 12px}
-.tags{display:flex;flex-wrap:wrap;gap:8px}.tags>*{padding:2px 12px;border-radius:999px;background:#FFBFE1;font-size:.9rem;text-decoration:none}
+.tags{display:flex;flex-wrap:wrap;gap:8px}.tags>*{padding:2px 12px;border-radius:999px;border:2px solid transparent;font-size:.9rem;text-decoration:none}.tags>.t-new{background:#C2185B;color:#fff;text-transform:uppercase;letter-spacing:.08em}.tags>.t-multiplayer{background:#1565C0;color:#fff;border-radius:4px}.tags>.t-featured{background:#FFD54F;color:#3E2723;border-color:#B8860B}.tags>.t-games{background:#6A1B9A;color:#fff;border-radius:999px 4px}.tags>.t-garmin{background:#111;color:#4FC3F7;border-radius:4px;font-family:monospace}.tags>.t-minecraft{background:#4E7D32;color:#fff;border-radius:0;border-color:#6D4C41;border-bottom-width:4px}.tags>.t-claude{background:#F6E3D7;color:#8A3B1C;border-color:#D97757}.tags>.t-pc{background:#ECEFF1;color:#263238;border-color:#546E7A;border-radius:4px}.tags>.t-study{background:#FFF8E1;color:#5D4037;border-color:#8D6E63;border-style:dashed}.tags>.t-hp{background:#740001;color:#FFD700;border-color:#D3A625;border-style:double;border-width:3px;font-family:Georgia,serif}.tags>.t-3d{background:#FF8A65;color:#2D1208;border-color:#BF360C;box-shadow:2px 2px 0 #BF360C;border-radius:4px}.tags>.t-web{background:#E0F7FA;color:#006064;border-color:#00838F}
 .hero{display:block;width:100%;margin:24px 0;border:2px solid #233B7E;border-radius:14px;box-shadow:6px 6px 0 #FF48B0}
 .acts{display:flex;flex-wrap:wrap;gap:12px}.btn{padding:9px 20px;border:2px solid #233B7E;border-radius:999px;text-decoration:none;font-weight:500}.btn.main{background:#233B7E;color:#fff}
 .more{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}

@@ -81,7 +81,8 @@ select{padding:9px 12px;border:2px solid var(--ink);border-radius:999px;backgrou
 .month:has(.rows:empty){display:none}
 .surprise{background:var(--yellow);color:var(--ink);font-family:var(--body);cursor:pointer}
 
-.tag{display:inline-block;margin-left:8px;padding:0 8px;border-radius:999px;background:var(--pink);color:#fff;font-size:.75rem;font-weight:700;vertical-align:middle}.tag.cat{background:none;border:1px solid var(--ink);color:var(--ink);font-weight:500}
+.tag{display:inline-block;margin-left:8px;padding:0 8px;border-radius:999px;background:var(--pink);color:#fff;font-size:.75rem;font-weight:700;vertical-align:middle;border:2px solid transparent}
+.tag.t-new{background:#C2185B;color:#fff;text-transform:uppercase;letter-spacing:.08em}.tag.t-multiplayer{background:#1565C0;color:#fff;border-radius:4px}.tag.t-featured{background:#FFD54F;color:#3E2723;border-color:#B8860B}.tag.t-games{background:#6A1B9A;color:#fff;border-radius:999px 4px}.tag.t-garmin{background:#111;color:#4FC3F7;border-radius:4px;font-family:monospace}.tag.t-minecraft{background:#4E7D32;color:#fff;border-radius:0;border-color:#6D4C41;border-bottom-width:4px}.tag.t-claude{background:#F6E3D7;color:#8A3B1C;border-color:#D97757}.tag.t-pc{background:#ECEFF1;color:#263238;border-color:#546E7A;border-radius:4px}.tag.t-study{background:#FFF8E1;color:#5D4037;border-color:#8D6E63;border-style:dashed}.tag.t-hp{background:#740001;color:#FFD700;border-color:#D3A625;border-style:double;border-width:3px;font-family:Georgia,serif}.tag.t-3d{background:#FF8A65;color:#2D1208;border-color:#BF360C;box-shadow:2px 2px 0 #BF360C;border-radius:4px}.tag.t-web{background:#E0F7FA;color:#006064;border-color:#00838F}
 .name{display:flex;gap:14px;align-items:flex-start;min-width:0}
 .thumb{flex:none;width:160px;height:100px;border:2px solid var(--ink);border-radius:8px;object-fit:cover;background:var(--rule)}
 @media(max-width:560px){.thumb{width:112px;height:70px}}
@@ -228,7 +229,7 @@ const isNew=p=>Date.parse(p.created)>since;
 let data=[],live=false,cat='',shownNow=[];
 const seen=()=>{try{return JSON.parse(localStorage.getItem('opened'))||[]}catch{return[]}};
 // id: [button label, extra words the search box accepts]
-const CATS={games:['Games','משחקים משחק'],garmin:['Garmin','גרמין שעון'],minecraft:['Minecraft','מיינקראפט'],claude:['Claude tools','כלים קלוד'],ai:['AI','בינה מלאכותית'],pc:['PC tools','כלי מחשב'],study:['Study','לימודים'],hp:['Harry Potter','הארי פוטר'],'3d':['3D','תלת מימד הדפסה'],web:['Web tools','כלי ווב אינטרנט'],other:['Other','אחר']};
+const CATS={games:['Games','משחקים משחק'],garmin:['Garmin','גרמין שעון'],minecraft:['Minecraft','מיינקראפט'],claude:['Claude tools','כלים קלוד'],pc:['PC tools','כלי מחשב'],study:['Study','לימודים'],hp:['Harry Potter','הארי פוטר'],'3d':['3D','תלת מימד הדפסה'],web:['Web tools','כלי ווב אינטרנט'],other:['Other','אחר']};
 const catsOf=p=>p.categories||['other'];
 // tags that are filtered like categories
 const TAGS={new:['New','חדש חדשים',isNew],multiplayer:['Multiplayer','רב משתתפים',p=>p.multiplayer],featured:['Featured','מומלץ',p=>p.featured]};
@@ -241,7 +242,7 @@ const day=d=>new Date(d).toLocaleDateString('en-US',{month:'short',day:'numeric'
 const btn=(h,t,main)=>`<a class="btn${main?' main':''}" href="${esc(h)}">${t}</a>`;
 const download=p=>p.assets?.length>1?`<details class="downloads"><summary class="btn${p.site?'':' main'}">Download</summary><div class="download-menu">${p.assets.map(a=>`<a href="${esc(a.url)}">${esc(a.name)}</a>`).join('')}</div></details>`:btn(p.release&&!p.assets?`${p.source}/releases/latest`:p.download,p.release?'Download':'Download ZIP',!p.site);
 const row=p=>`<li class="row${p.site?' live':''}">
-<div class="name">${p.thumb?`<img class="thumb" src="${esc(p.thumb)}" alt="" width="160" height="100">`:''}<div><h3><span>${esc(p.title)}</span>${Object.keys(TAGS).filter(t=>has(p,t)).map(t=>`<b class="tag">${TAGS[t][0]}</b>`).join('')}${catsOf(p).filter(c=>c!=='other'&&CATS[c]).map(c=>`<b class="tag cat">${CATS[c][0]}</b>`).join('')}</h3>${p.description?`<p>${esc(p.description)}</p>`:''}</div></div>
+<div class="name">${p.thumb?`<img class="thumb" src="${esc(p.thumb)}" alt="" width="160" height="100">`:''}<div><h3><span>${esc(p.title)}</span>${Object.keys(TAGS).filter(t=>has(p,t)).map(t=>`<b class="tag t-${t}">${TAGS[t][0]}</b>`).join('')}${catsOf(p).filter(c=>c!=='other'&&CATS[c]).map(c=>`<b class="tag t-${c}">${CATS[c][0]}</b>`).join('')}</h3>${p.description?`<p>${esc(p.description)}</p>`:''}</div></div>
 <span class="lang">${esc(p.language||'Other')}</span><time class="when" datetime="${esc(p.pushed)}">${day(p.pushed)}</time>
 <div class="acts">${p.site?btn(p.site,'Open site',1):''}${download(p)}<a class="src" href="${esc(p.source)}">Source</a></div></li>`;
 

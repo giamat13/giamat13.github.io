@@ -17,7 +17,7 @@ h2{margin:0;font-size:1.2rem;direction:ltr;text-align:right}p{margin:6px 0;color
 <div class="bar"><input id="q" placeholder="חיפוש"><select id="show"><option value="all">הכול</option><option value="manual">ששיניתי</option></select><span id="status"></span></div>
 <main id="list"></main>
 <script>
-const CATS = ['games','garmin','minecraft','claude','ai','pc','study','hp','3d','web','other'];
+const CATS = ['games','garmin','minecraft','claude','pc','study','hp','3d','web','other'];
 const $ = (id) => document.getElementById(id);
 let state;
 const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
@@ -44,11 +44,9 @@ function card(p) {
       ...[['אתר', p.site], ['קוד', p.source], ['דף באתר', `https://giamat13.com/p/${encodeURIComponent(p.name)}`]].filter((x) => x[1]).flatMap(([t, h]) => [el('a', { href: h, target: '_blank', textContent: t }), ' · ']),
       `${p.language || 'ללא שפה'}${p.broken ? ' · האתר שבור' : ''} · ${manual ? 'שינית ידנית' : 'זוהה אוטומטית'}`),
     el('p', { dir: 'ltr' }, `More like this: ${(state.similar[p.name] || []).slice(0, 5).join(', ') || '-'}`),
-    el('div', { className: 'row' }, 'קטגוריות:', ...CATS.map((c) => toggle(c, cats.includes(c), () => flip(c))),
-      ...(p.name in (state.config.add || {}) || p.name in (state.config.remove || {}) ? [el('button', { textContent: 'חזור לאוטומטי', onclick: () => save({ name: p.name, auto: true }) })] : [])),
-    el('div', { className: 'row' }, 'תגיות:',
-      toggle('Multiplayer', p.multiplayer, () => save({ name: p.name, multiplayer: !p.multiplayer })),
-      toggle('Featured', p.featured, () => save({ name: p.name, featured: !p.featured }))));
+    el('div', { className: 'row' }, 'תגיות:', ...CATS.map((c) => toggle(c, cats.includes(c), () => flip(c))),
+      toggle('Multiplayer', p.multiplayer, () => save({ name: p.name, multiplayer: !p.multiplayer })), toggle('Featured', p.featured, () => save({ name: p.name, featured: !p.featured })),
+      ...(p.name in (state.config.add || {}) || p.name in (state.config.remove || {}) ? [el('button', { textContent: 'חזור לאוטומטי', onclick: () => save({ name: p.name, auto: true }) })] : [])));
 }
 
 function render() {
