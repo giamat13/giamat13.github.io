@@ -31,8 +31,8 @@ async function shoot(url, file, wait) {
   });
   try {
     await new Promise((ok, fail) => { ws.onopen = ok; ws.onerror = fail; });
-    // 1280x800 desktop layout scaled down to a 320x200 image
-    await send('Emulation.setDeviceMetricsOverride', { width: 1280, height: 800, deviceScaleFactor: 0.25, mobile: false });
+    // 1280x800 desktop layout scaled down to a 640x400 image
+    await send('Emulation.setDeviceMetricsOverride', { width: 1280, height: 800, deviceScaleFactor: 0.5, mobile: false });
     await send('Page.navigate', { url });
     await sleep(wait * 1000);
     writeFileSync(file, Buffer.from((await send('Page.captureScreenshot', { format: 'png' })).data, 'base64'));
@@ -46,16 +46,17 @@ for (const p of projects) {
   const file = `thumbs/${p.name}.png`;
   const own = custom[p.name] ?? {};
   // thumbs.json wins, then the repo's assets/thumbnail.png, then a screenshot
-  if (own.image || p.art) { p.thumb = own.image || p.art; continue; }
-  const version = custom[p.name] ? `${p.pushed} ${JSON.stringify(own)}` : p.pushed;
-  if (p.site && state[p.name] !== version && Date.now() < deadline) {
+  if (own.image) { p.thumb = own.image; continue; }
+  const source = p.art ? `data:text/html,<body style="margin:0"><img src="${p.art}" style="width:100vw;height:100vh;object-fit:cover">` : p.site;
+  const version = `${p.pushed}${custom[p.name] ? ` ${JSON.stringify(own)}` : ''}${p.art ? ' art' : ''}`;
+  if (source && state[p.name] !== version && Date.now() < deadline) {
     try {
-      if (!(await fetch(p.site, { signal: AbortSignal.timeout(10000) })).ok) throw new Error('site is down');
-      await shoot(p.site, file, own.wait ?? 5);
+      if (!(await fetch(p.art || p.site, { signal: AbortSignal.timeout(10000) })).ok) throw new Error('site is down');
+      await shoot(source, file, own.wait ?? 5);
       state[p.name] = version;
     } catch (e) { console.log(`${p.name}: ${e.message.split('\n')[0]}`); }
   }
-  if (p.site && existsSync(file)) p.thumb = `${file}?v=${Date.parse(state[p.name]?.split(' ')[0]) || 0}-${own.wait ?? 5}`; else delete p.thumb;
+  if (source && existsSync(file)) p.thumb = `${file}?v=${Date.parse(state[p.name]?.split(' ')[0]) || 0}-${own.wait ?? 5}`; else delete p.thumb;
 }
 browser.kill();
 await sleep(1000);

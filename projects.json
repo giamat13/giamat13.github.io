@@ -13,7 +13,12 @@
   "source": "https://github.com/giamat13/new-year",
   "pushed": "2026-12-22T17:31:29Z",
   "created": "2025-12-31T16:23:11Z",
-  "thumb": "thumbs/new-year.png?v=1797960689000-5"
+  "thumb": "thumbs/new-year.png?v=1797960689000-5",
+  "similar": [
+   "satisfaction-things",
+   "basketball-simulator",
+   "learnote"
+  ]
  },
  {
   "name": "basketball-simulator",
@@ -29,7 +34,12 @@
   "source": "https://github.com/giamat13/basketball-simulator",
   "pushed": "2026-12-22T13:03:11Z",
   "created": "2026-02-05T12:41:04Z",
-  "thumb": "thumbs/basketball-simulator.png?v=1797944591000-5"
+  "thumb": "thumbs/basketball-simulator.png?v=1797944591000-5",
+  "similar": [
+   "HackerTyper2.0",
+   "towerbridge-sim",
+   "factory-manager"
+  ]
  },
  {
   "name": "rush2sunset",
@@ -45,7 +55,12 @@
   "source": "https://github.com/giamat13/rush2sunset",
   "pushed": "2026-12-22T12:46:50Z",
   "created": "2026-12-22T11:47:52Z",
-  "thumb": "thumbs/rush2sunset.png?v=1797943610000-5"
+  "thumb": "thumbs/rush2sunset.png?v=1797943610000-5",
+  "similar": [
+   "snake",
+   "space-game",
+   "drone-game"
+  ]
  },
  {
   "name": "satisfaction-things",
@@ -61,7 +76,12 @@
   "source": "https://github.com/giamat13/satisfaction-things",
   "pushed": "2026-12-22T10:02:02Z",
   "created": "2026-07-30T19:43:01Z",
-  "thumb": "thumbs/satisfaction-things.png?v=1797933722000-5"
+  "thumb": "thumbs/satisfaction-things.png?v=1797933722000-5",
+  "similar": [
+   "x-explaind",
+   "new-year",
+   "garden-game"
+  ]
  },
  {
   "name": "PowerNap",
@@ -76,7 +96,12 @@
   "release": false,
   "source": "https://github.com/giamat13/PowerNap",
   "pushed": "2026-12-22T09:44:35Z",
-  "created": "2026-12-21T15:00:33Z"
+  "created": "2026-12-21T15:00:33Z",
+  "similar": [
+   "better-xbox-mode",
+   "handy",
+   "desktop-pet"
+  ]
  },
  {
   "name": "chrismestyle-anything",
@@ -91,7 +116,12 @@
   "release": false,
   "source": "https://github.com/giamat13/chrismestyle-anything",
   "pushed": "2026-12-21T14:47:32Z",
-  "created": "2026-12-21T14:47:23Z"
+  "created": "2026-12-21T14:47:23Z",
+  "similar": [
+   "wrapped-anything-claude",
+   "spotify-wrapped-style-stats-claude-skill",
+   "create-connector-skill"
+  ]
  },
  {
   "name": "screen-time-track",
@@ -112,7 +142,12 @@
   ],
   "source": "https://github.com/giamat13/screen-time-track",
   "pushed": "2026-12-20T13:59:21Z",
-  "created": "2026-06-18T15:59:44Z"
+  "created": "2026-06-18T15:59:44Z",
+  "similar": [
+   "runsearch",
+   "telegram-bot-cmd",
+   "desktop-pet"
+  ]
  },
  {
   "name": "tHe-worst-game-in-the-world",
@@ -128,7 +163,12 @@
   "source": "https://github.com/giamatamat2013/tHe-worst-game-in-the-world",
   "pushed": "2026-12-20T06:34:58Z",
   "created": "2025-11-22T14:36:13Z",
-  "thumb": "thumbs/tHe-worst-game-in-the-world.png?v=1797748498000-5"
+  "thumb": "thumbs/tHe-worst-game-in-the-world.png?v=1797748498000-5",
+  "similar": [
+   "flight-sim",
+   "Warp",
+   "rush2sunset"
+  ]
  },
  {
   "name": "x-explaind",
@@ -144,7 +184,12 @@
   "source": "https://github.com/giamat13/x-explaind",
   "pushed": "2026-12-19T19:24:42Z",
   "created": "2026-09-29T16:05:57Z",
-  "thumb": "thumbs/x-explaind.png?v=1797708282000-5"
+  "thumb": "thumbs/x-explaind.png?v=1797708282000-5",
+  "similar": [
+   "burschool",
+   "Solar-system-model",
+   "the-periodic-table"
+  ]
  },
  {
   "name": "Warp-for-garmin",
@@ -166,7 +211,12 @@
   "source": "https://github.com/giamatamat2013/Warp-for-garmin",
   "pushed": "2026-12-19T15:03:56Z",
   "created": "2026-09-08T17:46:37Z",
-  "thumb": "thumbs/Warp-for-garmin.png?v=1797692636000-5"
+  "thumb": "thumbs/Warp-for-garmin.png?v=1797692636000-5",
+  "similar": [
+   "steps-reminder-for-garmin",
+   "info-keeper-for-garmin",
+   "decimal-clock-for-garmin"
+  ]
  },
  {
   "name": "our-songs-notes",
@@ -182,7 +232,12 @@
   "source": "https://github.com/giamatamat2013/our-songs-notes",
   "pushed": "2026-12-19T13:15:38Z",
   "created": "2026-12-19T13:08:44Z",
-  "thumb": "thumbs/our-songs-notes.png?v=1797686138000-5"
+  "thumb": "thumbs/our-songs-notes.png?v=1797686138000-5",
+  "similar": [
+   "learnote",
+   "burschool",
+   "Solar-system-model"
+  ]
  },
  {
   "name": "last-ember",
@@ -209,7 +264,12 @@
   "pushed": "2026-12-19T13:15:10Z",
   "created": "2026-11-27T17:42:20Z",
   "multiplayer": true,
-  "thumb": "thumbs/last-ember.png?v=1797686110000-5"
+  "thumb": "thumbs/last-ember.png?v=1797686110000-5",
+  "similar": [
+   "town",
+   "flight-sim",
+   "life-sim"
+  ]
  },
  {
   "name": "towerbridge-sim",
@@ -225,7 +285,12 @@
   "source": "https://github.com/giamat13/towerbridge-sim",
   "pushed": "2026-12-19T12:58:08Z",
   "created": "2026-09-26T08:23:22Z",
-  "thumb": "thumbs/towerbridge-sim.png?v=1797685088000-5"
+  "thumb": "thumbs/towerbridge-sim.png?v=1797685088000-5",
+  "similar": [
+   "factory-manager",
+   "basketball-simulator",
+   "HackerTyper2.0"
+  ]
  },
  {
   "name": "HackerTyper2.0",
@@ -242,7 +307,12 @@
   "source": "https://github.com/giamat13/HackerTyper2.0",
   "pushed": "2026-12-19T12:57:29Z",
   "created": "2025-12-08T14:44:41Z",
-  "thumb": "thumbs/HackerTyper2.0.png?v=1797685049000-5"
+  "thumb": "thumbs/HackerTyper2.0.png?v=1797685049000-5",
+  "similar": [
+   "basketball-simulator",
+   "factory-manager",
+   "towerbridge-sim"
+  ]
  },
  {
   "name": "triplan",
@@ -259,7 +329,12 @@
   "source": "https://github.com/giamat13/triplan",
   "pushed": "2026-12-19T08:04:10Z",
   "created": "2026-07-10T20:31:48Z",
-  "thumb": "thumbs/triplan.png?v=1797667450000-5"
+  "thumb": "thumbs/triplan.png?v=1797667450000-5",
+  "similar": [
+   "pizza-calc",
+   "money-save-stats",
+   "statsme"
+  ]
  },
  {
   "name": "Kidlearn",
@@ -277,7 +352,12 @@
   "source": "https://github.com/giamat13/Kidlearn",
   "pushed": "2026-12-19T07:43:28Z",
   "created": "2025-10-30T19:29:16Z",
-  "thumb": "thumbs/Kidlearn.png?v=1797666208000-5"
+  "thumb": "thumbs/Kidlearn.png?v=1797666208000-5",
+  "similar": [
+   "learnote",
+   "homework-easy-times",
+   "mazai"
+  ]
  },
  {
   "name": "chef-world",
@@ -293,7 +373,12 @@
   "source": "https://github.com/giamat13/chef-world",
   "pushed": "2026-12-19T07:38:44Z",
   "created": "2026-09-09T18:44:06Z",
-  "thumb": "thumbs/chef-world.png?v=1797665924000-5"
+  "thumb": "thumbs/chef-world.png?v=1797665924000-5",
+  "similar": [
+   "code-req",
+   "learnote",
+   "whanrain"
+  ]
  },
  {
   "name": "homework-easy-times",
@@ -311,7 +396,12 @@
   "source": "https://github.com/giamat13/homework-easy-times",
   "pushed": "2026-12-18T19:36:31Z",
   "created": "2025-10-28T10:55:37Z",
-  "thumb": "thumbs/homework-easy-times.png?v=1797622591000-5"
+  "thumb": "thumbs/homework-easy-times.png?v=1797622591000-5",
+  "similar": [
+   "learnote",
+   "Kidlearn",
+   "School-timetable"
+  ]
  },
  {
   "name": "space-game",
@@ -329,7 +419,12 @@
   "pushed": "2026-12-18T19:01:59Z",
   "created": "2026-01-23T07:13:24Z",
   "art": "https://raw.githubusercontent.com/giamat13/space-game/HEAD/assets/thumbnail.png",
-  "thumb": "https://raw.githubusercontent.com/giamat13/space-game/HEAD/assets/thumbnail.png"
+  "thumb": "thumbs/space-game.png?v=1797620519000-5",
+  "similar": [
+   "rush2sunset",
+   "snake",
+   "bomb-sim"
+  ]
  },
  {
   "name": "flight-sim",
@@ -346,7 +441,12 @@
   "pushed": "2026-12-18T18:50:22Z",
   "created": "2026-06-22T09:04:39Z",
   "multiplayer": true,
-  "thumb": "thumbs/flight-sim.png?v=1797619822000-5"
+  "thumb": "thumbs/flight-sim.png?v=1797619822000-5",
+  "similar": [
+   "life-sim",
+   "towerbridge-sim",
+   "basketball-simulator"
+  ]
  },
  {
   "name": "learnote",
@@ -362,7 +462,12 @@
   "source": "https://github.com/giamat13/learnote",
   "pushed": "2026-12-18T18:17:37Z",
   "created": "2026-11-19T17:57:27Z",
-  "thumb": "thumbs/learnote.png?v=1797617857000-5"
+  "thumb": "thumbs/learnote.png?v=1797617857000-5",
+  "similar": [
+   "homework-easy-times",
+   "Kidlearn",
+   "School-timetable"
+  ]
  },
  {
   "name": "code-req",
@@ -378,7 +483,12 @@
   "source": "https://github.com/giamat13/code-req",
   "pushed": "2026-12-16T02:45:14Z",
   "created": "2026-10-21T11:01:13Z",
-  "thumb": "thumbs/code-req.png?v=1797389114000-5"
+  "thumb": "thumbs/code-req.png?v=1797389114000-5",
+  "similar": [
+   "chef-world",
+   "learnote",
+   "giamat13ai"
+  ]
  },
  {
   "name": "monkeyC-design-skill",
@@ -394,7 +504,12 @@
   "release": false,
   "source": "https://github.com/giamat13/monkeyC-design-skill",
   "pushed": "2026-12-13T13:32:38Z",
-  "created": "2026-12-13T13:16:08Z"
+  "created": "2026-12-13T13:16:08Z",
+  "similar": [
+   "pong-for-garmin",
+   "Parkour",
+   "bg-cmd-for-claude"
+  ]
  },
  {
   "name": "gamepad-for-vscode",
@@ -410,7 +525,12 @@
   "release": false,
   "source": "https://github.com/giamat13/gamepad-for-vscode",
   "pushed": "2026-12-12T18:24:35Z",
-  "created": "2026-12-12T18:22:23Z"
+  "created": "2026-12-12T18:22:23Z",
+  "similar": [
+   "bg-cmd-for-claude",
+   "better-xbox-mode",
+   "gamepad-support-for-chrome"
+  ]
  },
  {
   "name": "wrapped-anything-claude",
@@ -425,7 +545,12 @@
   "release": false,
   "source": "https://github.com/giamat13/wrapped-anything-claude",
   "pushed": "2026-12-12T16:49:05Z",
-  "created": "2026-12-12T16:48:13Z"
+  "created": "2026-12-12T16:48:13Z",
+  "similar": [
+   "spotify-wrapped-style-stats-claude-skill",
+   "chrismestyle-anything",
+   "create-connector-skill"
+  ]
  },
  {
   "name": "search-in-pi",
@@ -440,7 +565,12 @@
   "release": false,
   "source": "https://github.com/giamat13/search-in-pi",
   "pushed": "2026-12-12T11:23:45Z",
-  "created": "2026-05-14T13:56:01Z"
+  "created": "2026-05-14T13:56:01Z",
+  "similar": [
+   "pi-calc",
+   "Vortex-spinning-top",
+   "ai-model"
+  ]
  },
  {
   "name": "Vortex-spinning-top",
@@ -497,7 +627,12 @@
   ],
   "source": "https://github.com/giamat13/Vortex-spinning-top",
   "pushed": "2026-12-11T16:31:43Z",
-  "created": "2026-12-06T19:39:40Z"
+  "created": "2026-12-06T19:39:40Z",
+  "similar": [
+   "etibox",
+   "chess-set-physics",
+   "srl-eraser"
+  ]
  },
  {
   "name": "whanrain",
@@ -513,7 +648,12 @@
   "source": "https://github.com/giamat13/whanrain",
   "pushed": "2026-12-06T15:36:50Z",
   "created": "2026-12-06T11:57:10Z",
-  "thumb": "thumbs/whanrain.png?v=1796571410000-5"
+  "thumb": "thumbs/whanrain.png?v=1796571410000-5",
+  "similar": [
+   "chef-world",
+   "dnd-helper",
+   "flight-sim"
+  ]
  },
  {
   "name": "etibox",
@@ -528,7 +668,12 @@
   "release": false,
   "source": "https://github.com/giamat13/etibox",
   "pushed": "2026-12-05T15:08:41Z",
-  "created": "2026-11-19T12:04:34Z"
+  "created": "2026-11-19T12:04:34Z",
+  "similar": [
+   "Vortex-spinning-top",
+   "srl-eraser",
+   "URL2GLB"
+  ]
  },
  {
   "name": "dictionary-tetra",
@@ -544,7 +689,12 @@
   "source": "https://github.com/Tetraism/dictionary-tetra",
   "pushed": "2026-12-04T19:14:00Z",
   "created": "2026-03-23T11:21:34Z",
-  "thumb": "thumbs/dictionary-tetra.png?v=1796411640000-5"
+  "thumb": "thumbs/dictionary-tetra.png?v=1796411640000-5",
+  "similar": [
+   "Warp",
+   "Tanakh-Sim",
+   "the-periodic-table"
+  ]
  },
  {
   "name": "agent-dashboard",
@@ -569,7 +719,12 @@
   ],
   "source": "https://github.com/giamat13/agent-dashboard",
   "pushed": "2026-12-03T17:22:04Z",
-  "created": "2026-11-05T18:48:55Z"
+  "created": "2026-11-05T18:48:55Z",
+  "similar": [
+   "Giamat13-claude-skill",
+   "context-dashboard-claude",
+   "gh-release-skill"
+  ]
  },
  {
   "name": "ATF",
@@ -594,7 +749,12 @@
   ],
   "source": "https://github.com/giamatamat2013/ATF",
   "pushed": "2026-11-29T08:48:14Z",
-  "created": "2026-10-27T10:32:56Z"
+  "created": "2026-10-27T10:32:56Z",
+  "similar": [
+   "semantle-word-hunter",
+   "ai-model",
+   "giamat-travel"
+  ]
  },
  {
   "name": "realistic-minecraft-xray",
@@ -609,7 +769,12 @@
   "release": false,
   "source": "https://github.com/giamat13/realistic-minecraft-xray",
   "pushed": "2026-11-26T21:31:18Z",
-  "created": "2026-11-26T10:45:06Z"
+  "created": "2026-11-26T10:45:06Z",
+  "similar": [
+   "Weather-mod-MC",
+   "camman18-golden-dandelion",
+   "minecraft-alone-pull"
+  ]
  },
  {
   "name": "chess-set-physics",
@@ -625,7 +790,12 @@
   "release": false,
   "source": "https://github.com/giamatamat2013/chess-set-physics",
   "pushed": "2026-11-21T07:15:17Z",
-  "created": "2026-11-14T17:23:24Z"
+  "created": "2026-11-14T17:23:24Z",
+  "similar": [
+   "chess-set-template",
+   "chess-set-naama",
+   "chess-set-ai"
+  ]
  },
  {
   "name": "commitpush-mod",
@@ -640,7 +810,12 @@
   "release": false,
   "source": "https://github.com/giamat13/commitpush-mod",
   "pushed": "2026-11-19T13:23:15Z",
-  "created": "2026-11-19T12:14:29Z"
+  "created": "2026-11-19T12:14:29Z",
+  "similar": [
+   "claude-translate-mod",
+   "wait-rest",
+   "Giamat13-claude-skill"
+  ]
  },
  {
   "name": "claude-translate-mod",
@@ -655,7 +830,12 @@
   "release": false,
   "source": "https://github.com/giamat13/claude-translate-mod",
   "pushed": "2026-11-17T14:16:37Z",
-  "created": "2026-11-17T10:50:58Z"
+  "created": "2026-11-17T10:50:58Z",
+  "similar": [
+   "preprompt-claude-mod",
+   "commitpush-mod",
+   "wait-rest"
+  ]
  },
  {
   "name": "preprompt-claude-mod",
@@ -670,7 +850,12 @@
   "release": false,
   "source": "https://github.com/giamat13/preprompt-claude-mod",
   "pushed": "2026-11-17T06:52:55Z",
-  "created": "2026-11-12T15:30:42Z"
+  "created": "2026-11-12T15:30:42Z",
+  "similar": [
+   "claude-translate-mod",
+   "commitpush-mod",
+   "wait-rest"
+  ]
  },
  {
   "name": "spotify-wrapped-style-stats-claude-skill",
@@ -685,7 +870,12 @@
   "release": false,
   "source": "https://github.com/giamat13/spotify-wrapped-style-stats-claude-skill",
   "pushed": "2026-11-14T08:20:42Z",
-  "created": "2026-11-14T07:19:23Z"
+  "created": "2026-11-14T07:19:23Z",
+  "similar": [
+   "wrapped-anything-claude",
+   "create-connector-skill",
+   "chrismestyle-anything"
+  ]
  },
  {
   "name": "desktop-pet",
@@ -700,7 +890,12 @@
   "release": false,
   "source": "https://github.com/giamat13/desktop-pet",
   "pushed": "2026-11-12T20:49:59Z",
-  "created": "2026-07-22T09:53:38Z"
+  "created": "2026-07-22T09:53:38Z",
+  "similar": [
+   "runsearch",
+   "PowerNap",
+   "screen-time-track"
+  ]
  },
  {
   "name": "steam-deals",
@@ -715,7 +910,12 @@
   "release": false,
   "source": "https://github.com/giamat13/steam-deals",
   "pushed": "2026-11-12T19:31:43Z",
-  "created": "2026-11-12T19:31:09Z"
+  "created": "2026-11-12T19:31:09Z",
+  "similar": [
+   "password-crack",
+   "pizza-calc",
+   "statsme"
+  ]
  },
  {
   "name": "claude-talk",
@@ -730,7 +930,12 @@
   "release": false,
   "source": "https://github.com/giamat13/claude-talk",
   "pushed": "2026-11-12T15:58:51Z",
-  "created": "2026-10-11T13:16:46Z"
+  "created": "2026-10-11T13:16:46Z",
+  "similar": [
+   "context-dashboard-claude",
+   "Giamat13-claude-skill",
+   "commitpush-mod"
+  ]
  },
  {
   "name": "chess-set-ai",
@@ -747,7 +952,12 @@
   "release": false,
   "source": "https://github.com/giamat13/chess-set-ai",
   "pushed": "2026-11-11T14:37:02Z",
-  "created": "2026-11-06T21:32:20Z"
+  "created": "2026-11-06T21:32:20Z",
+  "similar": [
+   "chess-set-naama",
+   "chess-set-template",
+   "chess-vs-claude"
+  ]
  },
  {
   "name": "chess-set-naama",
@@ -763,7 +973,12 @@
   "release": false,
   "source": "https://github.com/giamat13/chess-set-naama",
   "pushed": "2026-11-10T06:35:20Z",
-  "created": "2026-11-07T07:11:05Z"
+  "created": "2026-11-07T07:11:05Z",
+  "similar": [
+   "chess-set-template",
+   "chess-set-ai",
+   "chess-set-physics"
+  ]
  },
  {
   "name": "ai-cost-per-task-charts",
@@ -779,7 +994,12 @@
   "source": "https://github.com/giamat13/ai-cost-per-task-charts",
   "pushed": "2026-11-09T20:00:33Z",
   "created": "2026-11-09T20:00:27Z",
-  "thumb": "thumbs/ai-cost-per-task-charts.png?v=1794254433000-5"
+  "thumb": "thumbs/ai-cost-per-task-charts.png?v=1794254433000-5",
+  "similar": [
+   "bestAI",
+   "Minerva",
+   "ai-private-bot"
+  ]
  },
  {
   "name": "bambu-widget",
@@ -795,7 +1015,12 @@
   "release": false,
   "source": "https://github.com/giamat13/bambu-widget",
   "pushed": "2026-11-08T13:36:13Z",
-  "created": "2026-11-08T13:36:08Z"
+  "created": "2026-11-08T13:36:08Z",
+  "similar": [
+   "desktop-pet",
+   "better-xbox-mode",
+   "PowerNap"
+  ]
  },
  {
   "name": "lie-detector4garmin",
@@ -810,7 +1035,12 @@
   "release": false,
   "source": "https://github.com/giamat13/lie-detector4garmin",
   "pushed": "2026-11-07T10:50:39Z",
-  "created": "2026-11-07T10:04:34Z"
+  "created": "2026-11-07T10:04:34Z",
+  "similar": [
+   "quantum-alarm",
+   "stair-challenge-garmin",
+   "Charging-screen"
+  ]
  },
  {
   "name": "chess-set-template",
@@ -826,7 +1056,12 @@
   "release": false,
   "source": "https://github.com/giamat13/chess-set-template",
   "pushed": "2026-11-07T07:10:10Z",
-  "created": "2026-11-07T07:10:04Z"
+  "created": "2026-11-07T07:10:04Z",
+  "similar": [
+   "chess-set-naama",
+   "chess-set-ai",
+   "chess-set-physics"
+  ]
  },
  {
   "name": "calc-for-garmin",
@@ -842,7 +1077,12 @@
   "source": "https://github.com/giamat13/calc-for-garmin",
   "pushed": "2026-11-06T20:04:39Z",
   "created": "2026-09-08T12:32:45Z",
-  "thumb": "thumbs/calc-for-garmin.png?v=1793995479000-5"
+  "thumb": "thumbs/calc-for-garmin.png?v=1793995479000-5",
+  "similar": [
+   "info-keeper-for-garmin",
+   "steps-reminder-for-garmin",
+   "quantum-alarm"
+  ]
  },
  {
   "name": "gh-release-skill",
@@ -857,7 +1097,12 @@
   "release": false,
   "source": "https://github.com/giamat13/gh-release-skill",
   "pushed": "2026-11-05T21:31:13Z",
-  "created": "2026-10-27T06:31:45Z"
+  "created": "2026-10-27T06:31:45Z",
+  "similar": [
+   "create-connector-skill",
+   "spotify-wrapped-style-stats-claude-skill",
+   "clone-orchestrator"
+  ]
  },
  {
   "name": "photag",
@@ -911,7 +1156,12 @@
   "source": "https://github.com/giamat13/photag",
   "pushed": "2026-11-05T19:57:03Z",
   "created": "2026-05-14T19:34:36Z",
-  "thumb": "thumbs/photag.png?v=1793908623000-5"
+  "thumb": "thumbs/photag.png?v=1793908623000-5",
+  "similar": [
+   "better-xbox-mode",
+   "handy",
+   "PowerNap"
+  ]
  },
  {
   "name": "claude-business-sim",
@@ -927,7 +1177,12 @@
   "release": false,
   "source": "https://github.com/giamat13/claude-business-sim",
   "pushed": "2026-11-05T15:44:17Z",
-  "created": "2026-11-05T14:46:24Z"
+  "created": "2026-11-05T14:46:24Z",
+  "similar": [
+   "towerbridge-sim",
+   "basketball-simulator",
+   "HackerTyper2.0"
+  ]
  },
  {
   "name": "mind-galaxy",
@@ -943,7 +1198,12 @@
   "release": false,
   "source": "https://github.com/giamat13/mind-galaxy",
   "pushed": "2026-11-03T17:46:45Z",
-  "created": "2026-11-03T16:53:33Z"
+  "created": "2026-11-03T16:53:33Z",
+  "similar": [
+   "0temp_ai-skill",
+   "AI-skill-reservoir",
+   "Giamat13-claude-skill"
+  ]
  },
  {
   "name": "create-connector-skill",
@@ -958,7 +1218,12 @@
   "release": false,
   "source": "https://github.com/giamat13/create-connector-skill",
   "pushed": "2026-11-03T15:59:17Z",
-  "created": "2026-11-03T13:02:07Z"
+  "created": "2026-11-03T13:02:07Z",
+  "similar": [
+   "spotify-wrapped-style-stats-claude-skill",
+   "chrismestyle-anything",
+   "gh-release-skill"
+  ]
  },
  {
   "name": "more-easter-eggs4google",
@@ -973,7 +1238,12 @@
   "release": false,
   "source": "https://github.com/giamat13/more-easter-eggs4google",
   "pushed": "2026-11-03T13:19:11Z",
-  "created": "2026-11-03T13:03:24Z"
+  "created": "2026-11-03T13:03:24Z",
+  "similar": [
+   "removing_bad_trends_and_curses_chrome_extension",
+   "live-price-tracker-chrome-extension",
+   "gamepad-support-for-chrome"
+  ]
  },
  {
   "name": "HP-librery",
@@ -990,7 +1260,12 @@
   "source": "https://github.com/giamat13/HP-librery",
   "pushed": "2026-11-02T14:14:52Z",
   "created": "2026-09-18T19:49:18Z",
-  "thumb": "thumbs/HP-librery.png?v=1793628892000-5"
+  "thumb": "thumbs/HP-librery.png?v=1793628892000-5",
+  "similar": [
+   "create-connector-skill",
+   "HP-spells-sim",
+   "claude-translate-mod"
+  ]
  },
  {
   "name": "map2globe2",
@@ -1005,7 +1280,13 @@
   "release": false,
   "source": "https://github.com/giamatamat2013/map2globe2",
   "pushed": "2026-10-30T08:02:09Z",
-  "created": "2026-10-30T08:02:03Z"
+  "created": "2026-10-30T08:02:03Z",
+  "broken": true,
+  "similar": [
+   "3dpaint",
+   "onshape2unshape",
+   "Vortex-spinning-top"
+  ]
  },
  {
   "name": "i-am-not-an-iphone",
@@ -1020,7 +1301,12 @@
   "release": false,
   "source": "https://github.com/giamat13/i-am-not-an-iphone",
   "pushed": "2026-10-29T10:29:50Z",
-  "created": "2026-10-29T10:29:43Z"
+  "created": "2026-10-29T10:29:43Z",
+  "similar": [
+   "live-price-tracker-chrome-extension",
+   "AI-teacher",
+   "more-easter-eggs4google"
+  ]
  },
  {
   "name": "clone-orchestrator",
@@ -1035,7 +1321,12 @@
   "release": false,
   "source": "https://github.com/giamat13/clone-orchestrator",
   "pushed": "2026-10-29T06:31:49Z",
-  "created": "2026-10-28T13:07:30Z"
+  "created": "2026-10-28T13:07:30Z",
+  "similar": [
+   "deep-research",
+   "chrismestyle-anything",
+   "create-connector-skill"
+  ]
  },
  {
   "name": "handy",
@@ -1084,7 +1375,12 @@
   ],
   "source": "https://github.com/giamat13/handy",
   "pushed": "2026-10-27T12:13:42Z",
-  "created": "2026-04-23T15:59:37Z"
+  "created": "2026-04-23T15:59:37Z",
+  "similar": [
+   "better-xbox-mode",
+   "PowerNap",
+   "screen-time-track"
+  ]
  },
  {
   "name": "runsearch",
@@ -1117,7 +1413,12 @@
   ],
   "source": "https://github.com/giamat13/runsearch",
   "pushed": "2026-10-27T09:00:42Z",
-  "created": "2026-10-26T13:50:36Z"
+  "created": "2026-10-26T13:50:36Z",
+  "similar": [
+   "screen-time-track",
+   "desktop-pet",
+   "better-xbox-mode"
+  ]
  },
  {
   "name": "better-xbox-mode",
@@ -1150,7 +1451,12 @@
   ],
   "source": "https://github.com/giamat13/better-xbox-mode",
   "pushed": "2026-10-27T07:09:55Z",
-  "created": "2026-10-22T17:34:52Z"
+  "created": "2026-10-22T17:34:52Z",
+  "similar": [
+   "PowerNap",
+   "handy",
+   "runsearch"
+  ]
  },
  {
   "name": "wait-rest",
@@ -1165,7 +1471,12 @@
   "release": false,
   "source": "https://github.com/giamat13/wait-rest",
   "pushed": "2026-10-25T05:15:45Z",
-  "created": "2026-10-25T05:15:40Z"
+  "created": "2026-10-25T05:15:40Z",
+  "similar": [
+   "context-dashboard-claude",
+   "Giamat13-claude-skill",
+   "claude-translate-mod"
+  ]
  },
  {
   "name": "context-dashboard-claude",
@@ -1180,7 +1491,12 @@
   "release": false,
   "source": "https://github.com/giamat13/context-dashboard-claude",
   "pushed": "2026-10-24T17:07:08Z",
-  "created": "2026-10-24T17:06:26Z"
+  "created": "2026-10-24T17:06:26Z",
+  "similar": [
+   "wait-rest",
+   "Giamat13-claude-skill",
+   "claude-talk"
+  ]
  },
  {
   "name": "turnfall",
@@ -1195,7 +1511,12 @@
   "release": false,
   "source": "https://github.com/giamat13/turnfall",
   "pushed": "2026-10-22T04:45:48Z",
-  "created": "2026-10-20T17:55:43Z"
+  "created": "2026-10-20T17:55:43Z",
+  "similar": [
+   "Rock-Paper-Scissors",
+   "the-password-game",
+   "tetris"
+  ]
  },
  {
   "name": "Automatic-perfect-circle",
@@ -1210,7 +1531,12 @@
   "release": false,
   "source": "https://github.com/giamat13/Automatic-perfect-circle",
   "pushed": "2026-10-20T16:58:12Z",
-  "created": "2026-10-20T16:58:06Z"
+  "created": "2026-10-20T16:58:06Z",
+  "similar": [
+   "Ytdlp-ui",
+   "I-PC",
+   "big-telegram"
+  ]
  },
  {
   "name": "bg-cmd-for-claude",
@@ -1226,7 +1552,12 @@
   "release": false,
   "source": "https://github.com/giamat13/bg-cmd-for-claude",
   "pushed": "2026-10-17T14:41:41Z",
-  "created": "2026-10-08T16:16:52Z"
+  "created": "2026-10-08T16:16:52Z",
+  "similar": [
+   "runsearch",
+   "gamepad-for-vscode",
+   "monkeyC-design-skill"
+  ]
  },
  {
   "name": "Ytdlp-ui",
@@ -1241,7 +1572,12 @@
   "release": false,
   "source": "https://github.com/giamat13/Ytdlp-ui",
   "pushed": "2026-10-15T11:50:43Z",
-  "created": "2026-10-15T11:50:37Z"
+  "created": "2026-10-15T11:50:37Z",
+  "similar": [
+   "live-server-HTML-creator",
+   "Automatic-perfect-circle",
+   "big-telegram"
+  ]
  },
  {
   "name": "semantle-word-hunter",
@@ -1256,7 +1592,12 @@
   "release": false,
   "source": "https://github.com/giamat13/semantle-word-hunter",
   "pushed": "2026-10-13T15:49:51Z",
-  "created": "2026-10-04T05:19:03Z"
+  "created": "2026-10-04T05:19:03Z",
+  "similar": [
+   "ai-model",
+   "AI-teacher",
+   "mazai"
+  ]
  },
  {
   "name": "ollama-chat",
@@ -1271,7 +1612,12 @@
   "release": false,
   "source": "https://github.com/giamat13/ollama-chat",
   "pushed": "2026-10-13T14:49:29Z",
-  "created": "2026-10-13T14:49:22Z"
+  "created": "2026-10-13T14:49:22Z",
+  "similar": [
+   "heollama",
+   "AI-teacher",
+   "semantle-word-hunter"
+  ]
  },
  {
   "name": "giamat13ai",
@@ -1287,7 +1633,12 @@
   "source": "https://github.com/giamat13/giamat13ai",
   "pushed": "2026-10-12T17:45:45Z",
   "created": "2026-09-30T18:25:07Z",
-  "thumb": "thumbs/giamat13ai.png?v=1791827145000-5"
+  "thumb": "thumbs/giamat13ai.png?v=1791827145000-5",
+  "similar": [
+   "Warp-for-garmin",
+   "code-req",
+   "Kidlearn"
+  ]
  },
  {
   "name": "quantum-alarm",
@@ -1302,7 +1653,12 @@
   "release": false,
   "source": "https://github.com/giamat13/quantum-alarm",
   "pushed": "2026-10-11T12:18:14Z",
-  "created": "2026-10-11T11:59:50Z"
+  "created": "2026-10-11T11:59:50Z",
+  "similar": [
+   "stair-challenge-garmin",
+   "lie-detector4garmin",
+   "Charging-screen"
+  ]
  },
  {
   "name": "blocky13",
@@ -1317,7 +1673,12 @@
   "release": false,
   "source": "https://github.com/giamat13/blocky13",
   "pushed": "2026-09-30T15:32:15Z",
-  "created": "2026-06-05T11:40:33Z"
+  "created": "2026-06-05T11:40:33Z",
+  "similar": [
+   "Weather-mod-MC",
+   "more-totems",
+   "minecraft-food-mod"
+  ]
  },
  {
   "name": "camman18-scripter",
@@ -1333,7 +1694,12 @@
   "source": "https://github.com/giamat13/camman18-scripter",
   "pushed": "2026-09-22T10:59:15Z",
   "created": "2026-09-22T10:58:53Z",
-  "thumb": "thumbs/camman18-scripter.png?v=1790074755000-5"
+  "thumb": "thumbs/camman18-scripter.png?v=1790074755000-5",
+  "similar": [
+   "our-songs-notes",
+   "chef-world",
+   "camman18-golden-dandelion"
+  ]
  },
  {
   "name": "HP-spells-sim",
@@ -1350,7 +1716,12 @@
   "source": "https://github.com/giamat13/HP-spells-sim",
   "pushed": "2026-09-19T11:11:03Z",
   "created": "2026-07-16T18:27:15Z",
-  "thumb": "thumbs/HP-spells-sim.png?v=1789816263000-5"
+  "thumb": "thumbs/HP-spells-sim.png?v=1789816263000-5",
+  "similar": [
+   "basketball-simulator",
+   "HackerTyper2.0",
+   "towerbridge-sim"
+  ]
  },
  {
   "name": "info-keeper-for-garmin",
@@ -1366,7 +1737,12 @@
   "source": "https://github.com/giamat13/info-keeper-for-garmin",
   "pushed": "2026-09-18T16:51:54Z",
   "created": "2026-09-08T16:24:00Z",
-  "thumb": "thumbs/info-keeper-for-garmin.png?v=1789750314000-5"
+  "thumb": "thumbs/info-keeper-for-garmin.png?v=1789750314000-5",
+  "similar": [
+   "calc-for-garmin",
+   "School-timetable",
+   "Warp-for-garmin"
+  ]
  },
  {
   "name": "Charging-screen",
@@ -1381,7 +1757,12 @@
   "release": false,
   "source": "https://github.com/giamat13/Charging-screen",
   "pushed": "2026-09-18T13:24:19Z",
-  "created": "2026-09-07T17:28:27Z"
+  "created": "2026-09-07T17:28:27Z",
+  "similar": [
+   "quantum-alarm",
+   "stair-challenge-garmin",
+   "steps-reminder-for-garmin"
+  ]
  },
  {
   "name": "I-PC",
@@ -1402,7 +1783,12 @@
   ],
   "source": "https://github.com/giamat13/I-PC",
   "pushed": "2026-09-17T18:14:26Z",
-  "created": "2026-04-16T07:53:19Z"
+  "created": "2026-04-16T07:53:19Z",
+  "similar": [
+   "big-telegram",
+   "Automatic-perfect-circle",
+   "PC-app-priority-manager"
+  ]
  },
  {
   "name": "Weather-for-garmin",
@@ -1417,7 +1803,12 @@
   "release": false,
   "source": "https://github.com/giamat13/Weather-for-garmin",
   "pushed": "2026-09-16T19:02:41Z",
-  "created": "2026-09-13T15:24:38Z"
+  "created": "2026-09-13T15:24:38Z",
+  "similar": [
+   "info-keeper-for-garmin",
+   "lie-detector4garmin",
+   "quantum-alarm"
+  ]
  },
  {
   "name": "Giamat13-claude-skill",
@@ -1432,7 +1823,12 @@
   "release": false,
   "source": "https://github.com/giamat13/Giamat13-claude-skill",
   "pushed": "2026-09-15T16:34:52Z",
-  "created": "2026-07-26T19:26:13Z"
+  "created": "2026-07-26T19:26:13Z",
+  "similar": [
+   "wait-rest",
+   "context-dashboard-claude",
+   "commitpush-mod"
+  ]
  },
  {
   "name": "100RAMoptimal",
@@ -1447,7 +1843,12 @@
   "release": false,
   "source": "https://github.com/giamat13/100RAMoptimal",
   "pushed": "2026-09-15T13:01:00Z",
-  "created": "2026-07-19T10:12:51Z"
+  "created": "2026-07-19T10:12:51Z",
+  "similar": [
+   "desktop-pet",
+   "PowerNap",
+   "handy"
+  ]
  },
  {
   "name": "School-timetable",
@@ -1464,7 +1865,12 @@
   "source": "https://github.com/giamat13/School-timetable",
   "pushed": "2026-09-13T18:52:06Z",
   "created": "2026-09-07T19:40:23Z",
-  "thumb": "thumbs/School-timetable.png?v=1789325526000-5"
+  "thumb": "thumbs/School-timetable.png?v=1789325526000-5",
+  "similar": [
+   "steps-reminder-for-garmin",
+   "learnote",
+   "homework-easy-times"
+  ]
  },
  {
   "name": "Minerva",
@@ -1479,7 +1885,12 @@
   "release": false,
   "source": "https://github.com/giamat13/Minerva",
   "pushed": "2026-09-11T21:23:11Z",
-  "created": "2026-08-17T07:00:10Z"
+  "created": "2026-08-17T07:00:10Z",
+  "similar": [
+   "ai-model",
+   "semantle-word-hunter",
+   "heollama"
+  ]
  },
  {
   "name": "lucid-dream-generator",
@@ -1494,7 +1905,12 @@
   "release": false,
   "source": "https://github.com/giamatamat2013/lucid-dream-generator",
   "pushed": "2026-09-11T13:15:16Z",
-  "created": "2026-09-06T17:46:31Z"
+  "created": "2026-09-06T17:46:31Z",
+  "similar": [
+   "lie-detector4garmin",
+   "quantum-alarm",
+   "Charging-screen"
+  ]
  },
  {
   "name": "tetraism-calendar-for-garmin",
@@ -1509,7 +1925,12 @@
   "release": false,
   "source": "https://github.com/Tetraism/tetraism-calendar-for-garmin",
   "pushed": "2026-09-11T11:39:53Z",
-  "created": "2026-09-06T13:34:24Z"
+  "created": "2026-09-06T13:34:24Z",
+  "similar": [
+   "lie-detector4garmin",
+   "quantum-alarm",
+   "Charging-screen"
+  ]
  },
  {
   "name": "calendar",
@@ -1525,7 +1946,12 @@
   "source": "https://github.com/Tetraism/calendar",
   "pushed": "2026-09-11T08:50:16Z",
   "created": "2026-02-17T12:06:16Z",
-  "thumb": "thumbs/calendar.png?v=1789116616000-5"
+  "thumb": "thumbs/calendar.png?v=1789116616000-5",
+  "similar": [
+   "tetraism-calendar-for-garmin",
+   "money-save-stats",
+   "OwnFIT"
+  ]
  },
  {
   "name": "Parkour",
@@ -1541,7 +1967,12 @@
   "release": false,
   "source": "https://github.com/giamat13/Parkour",
   "pushed": "2026-09-08T18:21:57Z",
-  "created": "2026-09-05T13:59:29Z"
+  "created": "2026-09-05T13:59:29Z",
+  "similar": [
+   "pong-for-garmin",
+   "rush2sunset",
+   "space-game"
+  ]
  },
  {
   "name": "stair-challenge-garmin",
@@ -1556,7 +1987,12 @@
   "release": false,
   "source": "https://github.com/giamatamat2013/stair-challenge-garmin",
   "pushed": "2026-09-08T18:19:06Z",
-  "created": "2026-08-28T15:29:11Z"
+  "created": "2026-08-28T15:29:11Z",
+  "similar": [
+   "quantum-alarm",
+   "lie-detector4garmin",
+   "Charging-screen"
+  ]
  },
  {
   "name": "pong-for-garmin",
@@ -1572,7 +2008,12 @@
   "release": false,
   "source": "https://github.com/giamat13/pong-for-garmin",
   "pushed": "2026-09-08T17:22:17Z",
-  "created": "2026-09-08T17:22:13Z"
+  "created": "2026-09-08T17:22:13Z",
+  "similar": [
+   "Parkour",
+   "rush2sunset",
+   "space-game"
+  ]
  },
  {
   "name": "town",
@@ -1588,7 +2029,12 @@
   "source": "https://github.com/giamat13/town",
   "pushed": "2026-09-06T12:17:56Z",
   "created": "2026-09-06T05:16:15Z",
-  "thumb": "thumbs/town.png?v=1788697076000-5"
+  "thumb": "thumbs/town.png?v=1788697076000-5",
+  "similar": [
+   "flight-sim",
+   "last-ember",
+   "life-sim"
+  ]
  },
  {
   "name": "steps-reminder-for-garmin",
@@ -1610,7 +2056,12 @@
   "source": "https://github.com/giamat13/steps-reminder-for-garmin",
   "pushed": "2026-09-05T15:40:41Z",
   "created": "2026-02-15T14:01:16Z",
-  "thumb": "thumbs/steps-reminder-for-garmin.png?v=1788622841000-5"
+  "thumb": "thumbs/steps-reminder-for-garmin.png?v=1788622841000-5",
+  "similar": [
+   "School-timetable",
+   "Charging-screen",
+   "Warp-for-garmin"
+  ]
  },
  {
   "name": "food-piramide",
@@ -1625,7 +2076,12 @@
   "release": false,
   "source": "https://github.com/giamat13/food-piramide",
   "pushed": "2026-09-04T18:10:03Z",
-  "created": "2026-09-04T17:51:47Z"
+  "created": "2026-09-04T17:51:47Z",
+  "similar": [
+   "pi-calc",
+   "x-explaind",
+   "our-songs-notes"
+  ]
  },
  {
   "name": "life-sim",
@@ -1641,7 +2097,12 @@
   "source": "https://github.com/giamat13/life-sim",
   "pushed": "2026-09-04T09:58:42Z",
   "created": "2026-09-04T08:08:22Z",
-  "thumb": "thumbs/life-sim.png?v=1788515922000-5"
+  "thumb": "thumbs/life-sim.png?v=1788515922000-5",
+  "similar": [
+   "flight-sim",
+   "towerbridge-sim",
+   "HackerTyper2.0"
+  ]
  },
  {
   "name": "echosysim",
@@ -1658,7 +2119,12 @@
   "source": "https://github.com/giamatamat2013/echosysim",
   "pushed": "2026-08-31T16:53:58Z",
   "created": "2026-07-02T12:33:06Z",
-  "thumb": "thumbs/echosysim.png?v=1788195238000-5"
+  "thumb": "thumbs/echosysim.png?v=1788195238000-5",
+  "similar": [
+   "Kidlearn",
+   "Tanakh-Sim",
+   "Catch-the-star"
+  ]
  },
  {
   "name": "num-choose",
@@ -1673,7 +2139,12 @@
   "release": false,
   "source": "https://github.com/giamatamat2013/num-choose",
   "pushed": "2026-08-31T15:15:38Z",
-  "created": "2026-05-09T13:04:38Z"
+  "created": "2026-05-09T13:04:38Z",
+  "similar": [
+   "handy",
+   "Vortex-spinning-top",
+   "drone-game"
+  ]
  },
  {
   "name": "lie-detector",
@@ -1688,7 +2159,12 @@
   "release": false,
   "source": "https://github.com/giamat13/lie-detector",
   "pushed": "2026-08-31T11:57:05Z",
-  "created": "2026-08-30T18:46:38Z"
+  "created": "2026-08-30T18:46:38Z",
+  "similar": [
+   "lie-detector4garmin",
+   "ATF",
+   "desktop-pet"
+  ]
  },
  {
   "name": "thought-machine",
@@ -1703,7 +2179,12 @@
   "release": false,
   "source": "https://github.com/giamat13/thought-machine",
   "pushed": "2026-08-30T18:10:30Z",
-  "created": "2026-08-30T18:10:25Z"
+  "created": "2026-08-30T18:10:25Z",
+  "similar": [
+   "context-dashboard-claude",
+   "Galgochim-MC",
+   "ATF"
+  ]
  },
  {
   "name": "burschool",
@@ -1719,7 +2200,12 @@
   "source": "https://github.com/giamat13/burschool",
   "pushed": "2026-08-29T11:41:19Z",
   "created": "2026-08-29T10:54:12Z",
-  "thumb": "thumbs/burschool.png?v=1788003679000-5"
+  "thumb": "thumbs/burschool.png?v=1788003679000-5",
+  "similar": [
+   "x-explaind",
+   "our-songs-notes",
+   "Solar-system-model"
+  ]
  },
  {
   "name": "factory-manager",
@@ -1734,7 +2220,12 @@
   "release": false,
   "source": "https://github.com/giamat13/factory-manager",
   "pushed": "2026-08-29T06:39:09Z",
-  "created": "2026-08-27T16:01:59Z"
+  "created": "2026-08-27T16:01:59Z",
+  "similar": [
+   "HackerTyper2.0",
+   "towerbridge-sim",
+   "basketball-simulator"
+  ]
  },
  {
   "name": "mazai",
@@ -1751,7 +2242,12 @@
   "source": "https://github.com/giamat13/mazai",
   "pushed": "2026-08-27T08:17:45Z",
   "created": "2026-08-26T09:09:45Z",
-  "thumb": "thumbs/mazai.png?v=1787818665000-5"
+  "thumb": "thumbs/mazai.png?v=1787818665000-5",
+  "similar": [
+   "Kidlearn",
+   "AI-teacher",
+   "ai-model"
+  ]
  },
  {
   "name": "Better-ai-overview",
@@ -1766,7 +2262,12 @@
   "release": false,
   "source": "https://github.com/giamat13/Better-ai-overview",
   "pushed": "2026-08-21T08:16:48Z",
-  "created": "2026-08-21T05:56:40Z"
+  "created": "2026-08-21T05:56:40Z",
+  "similar": [
+   "AI-teacher",
+   "ai-model",
+   "heollama"
+  ]
  },
  {
   "name": "lan-chat-overlay",
@@ -1781,7 +2282,12 @@
   "release": false,
   "source": "https://github.com/giamat13/lan-chat-overlay",
   "pushed": "2026-08-11T17:58:23Z",
-  "created": "2026-08-11T17:00:07Z"
+  "created": "2026-08-11T17:00:07Z",
+  "similar": [
+   "live-server-HTML-creator",
+   "I-PC",
+   "Ytdlp-ui"
+  ]
  },
  {
   "name": "new-keyborad",
@@ -1797,7 +2303,12 @@
   "source": "https://github.com/Tetraism/new-keyborad",
   "pushed": "2026-08-08T14:46:14Z",
   "created": "2026-07-22T07:03:27Z",
-  "thumb": "thumbs/new-keyborad.png?v=1786200374000-5"
+  "thumb": "thumbs/new-keyborad.png?v=1786200374000-5",
+  "similar": [
+   "resource-packs-minecraft-manager",
+   "model-locel-offline-import-helper",
+   "pizza-calc"
+  ]
  },
  {
   "name": "chess-vs-claude",
@@ -1813,7 +2324,12 @@
   "release": false,
   "source": "https://github.com/giamat13/chess-vs-claude",
   "pushed": "2026-08-05T19:55:59Z",
-  "created": "2026-08-05T19:55:54Z"
+  "created": "2026-08-05T19:55:54Z",
+  "similar": [
+   "chess-PGN-viewer",
+   "chess-set-ai",
+   "turnfall"
+  ]
  },
  {
   "name": "giamap",
@@ -1829,7 +2345,12 @@
   "source": "https://github.com/giamat13/giamap",
   "pushed": "2026-08-04T16:57:48Z",
   "created": "2026-08-04T10:08:14Z",
-  "thumb": "thumbs/giamap.png?v=1785862668000-5"
+  "thumb": "thumbs/giamap.png?v=1785862668000-5",
+  "similar": [
+   "Solar-system-model",
+   "homework-easy-times",
+   "rush2sunset"
+  ]
  },
  {
   "name": "password-crack",
@@ -1845,7 +2366,12 @@
   "source": "https://github.com/giamat13/password-crack",
   "pushed": "2026-08-03T10:44:39Z",
   "created": "2026-08-03T10:02:11Z",
-  "thumb": "thumbs/password-crack.png?v=1785753879000-5"
+  "thumb": "thumbs/password-crack.png?v=1785753879000-5",
+  "similar": [
+   "pizza-calc",
+   "money-save-stats",
+   "transcriber"
+  ]
  },
  {
   "name": "youtube2-concept",
@@ -1861,7 +2387,12 @@
   "source": "https://github.com/giamat13/youtube2-concept",
   "pushed": "2026-08-01T09:20:40Z",
   "created": "2026-07-30T10:52:08Z",
-  "thumb": "thumbs/youtube2-concept.png?v=1785576040000-5"
+  "thumb": "thumbs/youtube2-concept.png?v=1785576040000-5",
+  "similar": [
+   "photag",
+   "learnote",
+   "mind-galaxy"
+  ]
  },
  {
   "name": "AI-teacher",
@@ -1876,7 +2407,12 @@
   "release": false,
   "source": "https://github.com/Tetraism/AI-teacher",
   "pushed": "2026-07-30T11:59:05Z",
-  "created": "2026-07-30T10:29:18Z"
+  "created": "2026-07-30T10:29:18Z",
+  "similar": [
+   "semantle-word-hunter",
+   "ai-model",
+   "mazai"
+  ]
  },
  {
   "name": "minecraft-alone-pull",
@@ -1891,7 +2427,12 @@
   "release": false,
   "source": "https://github.com/giamat13/minecraft-alone-pull",
   "pushed": "2026-07-30T09:25:39Z",
-  "created": "2026-07-30T09:25:35Z"
+  "created": "2026-07-30T09:25:35Z",
+  "similar": [
+   "realistic-minecraft-xray",
+   "blocky13",
+   "minecraft-food-mod"
+  ]
  },
  {
   "name": "minecraft-food-mod",
@@ -1906,7 +2447,12 @@
   "release": false,
   "source": "https://github.com/giamat13/minecraft-food-mod",
   "pushed": "2026-07-24T18:11:54Z",
-  "created": "2026-06-01T18:13:16Z"
+  "created": "2026-06-01T18:13:16Z",
+  "similar": [
+   "Galgochim-MC",
+   "blocky13",
+   "Weather-mod-MC"
+  ]
  },
  {
   "name": "pizza-calc",
@@ -1922,7 +2468,12 @@
   "source": "https://github.com/giamat13/pizza-calc",
   "pushed": "2026-07-24T14:47:10Z",
   "created": "2025-12-30T07:09:10Z",
-  "thumb": "thumbs/pizza-calc.png?v=1784904430000-5"
+  "thumb": "thumbs/pizza-calc.png?v=1784904430000-5",
+  "similar": [
+   "calc",
+   "statsme",
+   "password-crack"
+  ]
  },
  {
   "name": "camman18-golden-dandelion",
@@ -1937,7 +2488,12 @@
   "release": false,
   "source": "https://github.com/giamat13/camman18-golden-dandelion",
   "pushed": "2026-07-22T17:02:29Z",
-  "created": "2026-07-22T16:50:58Z"
+  "created": "2026-07-22T16:50:58Z",
+  "similar": [
+   "resource-packs-minecraft-LAVACHICKEN-name",
+   "blocky13",
+   "datapack-minecraft-makesence"
+  ]
  },
  {
   "name": "clonerURL",
@@ -1958,7 +2514,12 @@
   ],
   "source": "https://github.com/giamat13/clonerURL",
   "pushed": "2026-07-18T18:52:54Z",
-  "created": "2026-07-18T09:12:55Z"
+  "created": "2026-07-18T09:12:55Z",
+  "similar": [
+   "PowerNap",
+   "handy",
+   "better-xbox-mode"
+  ]
  },
  {
   "name": "bestAI",
@@ -1974,7 +2535,12 @@
   "source": "https://github.com/giamat13/bestAI",
   "pushed": "2026-07-17T20:00:29Z",
   "created": "2026-06-15T19:38:21Z",
-  "thumb": "thumbs/bestAI.png?v=1784318429000-5"
+  "thumb": "thumbs/bestAI.png?v=1784318429000-5",
+  "similar": [
+   "ai-cost-per-task-charts",
+   "ai-private-bot",
+   "heollama"
+  ]
  },
  {
   "name": "wizard2muggle-fast-comm-Concept",
@@ -1990,7 +2556,12 @@
   "source": "https://github.com/giamatamat2013/wizard2muggle-fast-comm-Concept",
   "pushed": "2026-07-16T13:56:02Z",
   "created": "2026-07-15T13:22:03Z",
-  "thumb": "thumbs/wizard2muggle-fast-comm-Concept.png?v=1784210162000-5"
+  "thumb": "thumbs/wizard2muggle-fast-comm-Concept.png?v=1784210162000-5",
+  "similar": [
+   "MaraudersMapHP",
+   "HarryPotter4CMD",
+   "HP-librery"
+  ]
  },
  {
   "name": "football-live-stats",
@@ -2006,7 +2577,12 @@
   "source": "https://github.com/giamat13/football-live-stats",
   "pushed": "2026-07-16T06:22:58Z",
   "created": "2026-06-12T20:37:23Z",
-  "thumb": "thumbs/football-live-stats.png?v=1784182978000-5"
+  "thumb": "thumbs/football-live-stats.png?v=1784182978000-5",
+  "similar": [
+   "statsme",
+   "money-save-stats",
+   "password-crack"
+  ]
  },
  {
   "name": "resource-packs-minecraft-LAVACHICKEN-name",
@@ -2021,7 +2597,12 @@
   "release": false,
   "source": "https://github.com/giamat13/resource-packs-minecraft-LAVACHICKEN-name",
   "pushed": "2026-07-13T12:36:43Z",
-  "created": "2026-07-13T12:05:29Z"
+  "created": "2026-07-13T12:05:29Z",
+  "similar": [
+   "camman18-golden-dandelion",
+   "resource-packs-minecraft-manager",
+   "minecraft-food-mod"
+  ]
  },
  {
   "name": "Solar-system-model",
@@ -2037,7 +2618,12 @@
   "source": "https://github.com/giamat13/Solar-system-model",
   "pushed": "2026-07-12T14:57:02Z",
   "created": "2025-09-07T16:53:44Z",
-  "thumb": "thumbs/Solar-system-model.png?v=1783868222000-5"
+  "thumb": "thumbs/Solar-system-model.png?v=1783868222000-5",
+  "similar": [
+   "x-explaind",
+   "our-songs-notes",
+   "burschool"
+  ]
  },
  {
   "name": "MaraudersMapHP",
@@ -2052,7 +2638,12 @@
   "release": false,
   "source": "https://github.com/giamat13/MaraudersMapHP",
   "pushed": "2026-07-12T09:33:43Z",
-  "created": "2026-07-07T07:26:15Z"
+  "created": "2026-07-07T07:26:15Z",
+  "similar": [
+   "HarryPotter4CMD",
+   "wizard2muggle-fast-comm-Concept",
+   "HP-librery"
+  ]
  },
  {
   "name": "dnd-helper",
@@ -2068,7 +2659,12 @@
   "source": "https://github.com/giamat13/dnd-helper",
   "pushed": "2026-07-12T07:29:31Z",
   "created": "2026-07-06T06:09:58Z",
-  "thumb": "thumbs/dnd-helper.png?v=1783841371000-5"
+  "thumb": "thumbs/dnd-helper.png?v=1783841371000-5",
+  "similar": [
+   "flight-sim",
+   "DND-helper",
+   "tHe-worst-game-in-the-world"
+  ]
  },
  {
   "name": "resource-packs-minecraft-manager",
@@ -2084,7 +2680,12 @@
   "source": "https://github.com/giamat13/resource-packs-minecraft-manager",
   "pushed": "2026-07-10T16:46:55Z",
   "created": "2026-07-10T08:40:56Z",
-  "thumb": "thumbs/resource-packs-minecraft-manager.png?v=1783702015000-5"
+  "thumb": "thumbs/resource-packs-minecraft-manager.png?v=1783702015000-5",
+  "similar": [
+   "resource-packs-minecraft-LAVACHICKEN-name",
+   "camman18-golden-dandelion",
+   "realistic-minecraft-xray"
+  ]
  },
  {
   "name": "LandAndCityOnline",
@@ -2101,7 +2702,12 @@
   "pushed": "2026-07-07T18:50:40Z",
   "created": "2026-03-03T15:41:20Z",
   "multiplayer": true,
-  "thumb": "thumbs/LandAndCityOnline.png?v=1783450240000-5"
+  "thumb": "thumbs/LandAndCityOnline.png?v=1783450240000-5",
+  "similar": [
+   "Main-site",
+   "Warp",
+   "Rock-Paper-Scissors"
+  ]
  },
  {
   "name": "deep-research",
@@ -2116,7 +2722,12 @@
   "release": false,
   "source": "https://github.com/giamat13/deep-research",
   "pushed": "2026-07-07T13:46:15Z",
-  "created": "2026-07-07T13:46:10Z"
+  "created": "2026-07-07T13:46:10Z",
+  "similar": [
+   "clone-orchestrator",
+   "chrismestyle-anything",
+   "wrapped-anything-claude"
+  ]
  },
  {
   "name": "ai-model",
@@ -2131,7 +2742,12 @@
   "release": false,
   "source": "https://github.com/giamat13/ai-model",
   "pushed": "2026-07-04T18:07:24Z",
-  "created": "2026-05-18T07:36:23Z"
+  "created": "2026-05-18T07:36:23Z",
+  "similar": [
+   "semantle-word-hunter",
+   "AI-teacher",
+   "mazai"
+  ]
  },
  {
   "name": "Weather-mod-MC",
@@ -2146,7 +2762,12 @@
   "release": false,
   "source": "https://github.com/giamat13/Weather-mod-MC",
   "pushed": "2026-07-01T18:16:11Z",
-  "created": "2026-06-19T17:21:50Z"
+  "created": "2026-06-19T17:21:50Z",
+  "similar": [
+   "blocky13",
+   "minecraft-food-mod",
+   "more-totems"
+  ]
  },
  {
   "name": "Trivia-minecraft",
@@ -2162,7 +2783,12 @@
   "release": false,
   "source": "https://github.com/giamat13/Trivia-minecraft",
   "pushed": "2026-06-29T08:22:46Z",
-  "created": "2026-06-29T08:18:42Z"
+  "created": "2026-06-29T08:18:42Z",
+  "similar": [
+   "turnfall",
+   "the-password-game",
+   "Rock-Paper-Scissors"
+  ]
  },
  {
   "name": "ranking-game",
@@ -2178,7 +2804,12 @@
   "source": "https://github.com/Tsipkat16/ranking-game",
   "pushed": "2026-06-27T05:49:59Z",
   "created": "2026-06-27T05:30:54Z",
-  "thumb": "thumbs/ranking-game.png?v=1782539399000-5"
+  "thumb": "thumbs/ranking-game.png?v=1782539399000-5",
+  "similar": [
+   "Warp",
+   "Main-site",
+   "tetris"
+  ]
  },
  {
   "name": "microbit-shortcuts",
@@ -2193,7 +2824,12 @@
   "release": false,
   "source": "https://github.com/giamat13/microbit-shortcuts",
   "pushed": "2026-06-26T15:43:44Z",
-  "created": "2026-06-26T15:43:40Z"
+  "created": "2026-06-26T15:43:40Z",
+  "similar": [
+   "better-xbox-mode",
+   "PowerNap",
+   "handy"
+  ]
  },
  {
   "name": "gamepad-support-for-chrome",
@@ -2208,7 +2844,12 @@
   "release": false,
   "source": "https://github.com/giamat13/gamepad-support-for-chrome",
   "pushed": "2026-06-22T15:05:54Z",
-  "created": "2026-06-18T10:53:23Z"
+  "created": "2026-06-18T10:53:23Z",
+  "similar": [
+   "removing_bad_trends_and_curses_chrome_extension",
+   "more-easter-eggs4google",
+   "live-price-tracker-chrome-extension"
+  ]
  },
  {
   "name": "stoputer",
@@ -2223,7 +2864,12 @@
   "release": false,
   "source": "https://github.com/giamat13/stoputer",
   "pushed": "2026-06-18T11:34:44Z",
-  "created": "2026-06-17T05:11:24Z"
+  "created": "2026-06-17T05:11:24Z",
+  "similar": [
+   "PowerNap",
+   "handy",
+   "better-xbox-mode"
+  ]
  },
  {
   "name": "Galgochim-MC",
@@ -2244,7 +2890,12 @@
   ],
   "source": "https://github.com/giamat13/Galgochim-MC",
   "pushed": "2026-06-18T05:09:22Z",
-  "created": "2026-06-08T07:06:25Z"
+  "created": "2026-06-08T07:06:25Z",
+  "similar": [
+   "minecraft-food-mod",
+   "blocky13",
+   "more-totems"
+  ]
  },
  {
   "name": "more-totems",
@@ -2259,7 +2910,12 @@
   "release": false,
   "source": "https://github.com/giamat13/more-totems",
   "pushed": "2026-06-17T18:07:06Z",
-  "created": "2026-06-03T17:44:29Z"
+  "created": "2026-06-03T17:44:29Z",
+  "similar": [
+   "blocky13",
+   "Galgochim-MC",
+   "minecraft-food-mod"
+  ]
  },
  {
   "name": "Catch-the-star",
@@ -2275,7 +2931,12 @@
   "source": "https://github.com/giamatamat2013/Catch-the-star",
   "pushed": "2026-06-16T16:09:49Z",
   "created": "2025-10-25T11:51:07Z",
-  "thumb": "thumbs/Catch-the-star.png?v=1781626189000-5"
+  "thumb": "thumbs/Catch-the-star.png?v=1781626189000-5",
+  "similar": [
+   "rush2sunset",
+   "Bee-nest-game",
+   "Catching-a-mouse"
+  ]
  },
  {
   "name": "Catching-a-mouse",
@@ -2291,7 +2952,12 @@
   "source": "https://github.com/giamat13/Catching-a-mouse",
   "pushed": "2026-06-16T14:51:28Z",
   "created": "2026-05-31T11:28:29Z",
-  "thumb": "thumbs/Catching-a-mouse.png?v=1781621488000-5"
+  "thumb": "thumbs/Catching-a-mouse.png?v=1781621488000-5",
+  "similar": [
+   "Catch-the-star",
+   "space-game",
+   "basketball-simulator"
+  ]
  },
  {
   "name": "giamat-travel",
@@ -2306,7 +2972,12 @@
   "release": false,
   "source": "https://github.com/giamat13/giamat-travel",
   "pushed": "2026-06-11T20:12:13Z",
-  "created": "2026-06-06T16:28:50Z"
+  "created": "2026-06-06T16:28:50Z",
+  "similar": [
+   "minecraft-food-mod",
+   "blocky13",
+   "Galgochim-MC"
+  ]
  },
  {
   "name": "datapack-minecraft-makesence",
@@ -2321,7 +2992,12 @@
   "release": false,
   "source": "https://github.com/giamat13/datapack-minecraft-makesence",
   "pushed": "2026-06-07T04:40:02Z",
-  "created": "2026-01-25T05:57:48Z"
+  "created": "2026-01-25T05:57:48Z",
+  "similar": [
+   "Galgochim-MC",
+   "minecraft-food-mod",
+   "camman18-golden-dandelion"
+  ]
  },
  {
   "name": "HarryPotter4CMD",
@@ -2336,7 +3012,12 @@
   "release": false,
   "source": "https://github.com/giamat13/HarryPotter4CMD",
   "pushed": "2026-06-06T08:48:26Z",
-  "created": "2026-06-05T14:58:55Z"
+  "created": "2026-06-05T14:58:55Z",
+  "similar": [
+   "MaraudersMapHP",
+   "wizard2muggle-fast-comm-Concept",
+   "HP-librery"
+  ]
  },
  {
   "name": "Tanakh-Sim",
@@ -2353,7 +3034,12 @@
   "source": "https://github.com/giamat13/Tanakh-Sim",
   "pushed": "2026-06-03T08:06:51Z",
   "created": "2026-04-29T11:24:28Z",
-  "thumb": "thumbs/Tanakh-Sim.png?v=1780474011000-5"
+  "thumb": "thumbs/Tanakh-Sim.png?v=1780474011000-5",
+  "similar": [
+   "towerbridge-sim",
+   "factory-manager",
+   "HP-spells-sim"
+  ]
  },
  {
   "name": "chess-for-garmin",
@@ -2369,7 +3055,13 @@
   "release": false,
   "source": "https://github.com/giamat13/chess-for-garmin",
   "pushed": "2026-06-02T11:45:46Z",
-  "created": "2026-05-17T18:18:46Z"
+  "created": "2026-05-17T18:18:46Z",
+  "broken": true,
+  "similar": [
+   "chess-vs-claude",
+   "chess-PGN-viewer",
+   "the-password-game"
+  ]
  },
  {
   "name": "srl-eraser",
@@ -2384,7 +3076,12 @@
   "release": false,
   "source": "https://github.com/giamat13/srl-eraser",
   "pushed": "2026-05-22T13:08:28Z",
-  "created": "2026-05-22T13:08:24Z"
+  "created": "2026-05-22T13:08:24Z",
+  "similar": [
+   "URL2GLB",
+   "Vortex-spinning-top",
+   "etibox"
+  ]
  },
  {
   "name": "URL2GLB",
@@ -2399,7 +3096,12 @@
   "release": false,
   "source": "https://github.com/giamat13/URL2GLB",
   "pushed": "2026-05-21T15:01:07Z",
-  "created": "2026-05-21T15:01:02Z"
+  "created": "2026-05-21T15:01:02Z",
+  "similar": [
+   "srl-eraser",
+   "Vortex-spinning-top",
+   "etibox"
+  ]
  },
  {
   "name": "3dpaint",
@@ -2415,7 +3117,12 @@
   "source": "https://github.com/giamat13/3dpaint",
   "pushed": "2026-05-21T14:44:06Z",
   "created": "2026-05-21T14:33:53Z",
-  "thumb": "thumbs/3dpaint.png?v=1779374646000-5"
+  "thumb": "thumbs/3dpaint.png?v=1779374646000-5",
+  "similar": [
+   "srl-eraser",
+   "URL2GLB",
+   "etibox"
+  ]
  },
  {
   "name": "big-telegram",
@@ -2430,7 +3137,12 @@
   "release": false,
   "source": "https://github.com/giamat13/big-telegram",
   "pushed": "2026-05-21T13:19:05Z",
-  "created": "2026-05-20T17:43:36Z"
+  "created": "2026-05-20T17:43:36Z",
+  "similar": [
+   "telegram-bot-cmd",
+   "I-PC",
+   "live-server-HTML-creator"
+  ]
  },
  {
   "name": "onshape2unshape",
@@ -2445,7 +3157,12 @@
   "release": false,
   "source": "https://github.com/giamat13/onshape2unshape",
   "pushed": "2026-05-20T15:52:27Z",
-  "created": "2026-05-20T15:44:52Z"
+  "created": "2026-05-20T15:44:52Z",
+  "similar": [
+   "Vortex-spinning-top",
+   "etibox",
+   "srl-eraser"
+  ]
  },
  {
   "name": "the-big-holiday-IL-cooldown",
@@ -2461,7 +3178,12 @@
   "source": "https://github.com/giamat13/the-big-holiday-IL-cooldown",
   "pushed": "2026-05-19T08:47:33Z",
   "created": "2026-05-19T08:40:52Z",
-  "thumb": "thumbs/the-big-holiday-IL-cooldown.png?v=1779180453000-5"
+  "thumb": "thumbs/the-big-holiday-IL-cooldown.png?v=1779180453000-5",
+  "similar": [
+   "mazai",
+   "Kidlearn",
+   "homework-easy-times"
+  ]
  },
  {
   "name": "claude-skill-DeepResearch",
@@ -2476,7 +3198,12 @@
   "release": false,
   "source": "https://github.com/giamatamat2013/claude-skill-DeepResearch",
   "pushed": "2026-05-16T18:27:06Z",
-  "created": "2026-05-16T13:05:28Z"
+  "created": "2026-05-16T13:05:28Z",
+  "similar": [
+   "chrismestyle-anything",
+   "wrapped-anything-claude",
+   "spotify-wrapped-style-stats-claude-skill"
+  ]
  },
  {
   "name": "pi-calc",
@@ -2491,7 +3218,12 @@
   "release": false,
   "source": "https://github.com/giamat13/pi-calc",
   "pushed": "2026-05-14T15:46:48Z",
-  "created": "2026-05-14T11:32:39Z"
+  "created": "2026-05-14T11:32:39Z",
+  "similar": [
+   "food-piramide",
+   "x-explaind",
+   "our-songs-notes"
+  ]
  },
  {
   "name": "bomb-sim",
@@ -2507,7 +3239,12 @@
   "source": "https://github.com/giamat13/bomb-sim",
   "pushed": "2026-05-13T07:02:59Z",
   "created": "2026-05-13T06:58:59Z",
-  "thumb": "thumbs/bomb-sim.png?v=1778655779000-5"
+  "thumb": "thumbs/bomb-sim.png?v=1778655779000-5",
+  "similar": [
+   "drone-game",
+   "towerbridge-sim",
+   "rush2sunset"
+  ]
  },
  {
   "name": "Warp",
@@ -2523,7 +3260,12 @@
   "source": "https://github.com/giamatamat2013/Warp",
   "pushed": "2026-05-12T10:04:38Z",
   "created": "2026-03-11T10:38:28Z",
-  "thumb": "thumbs/Warp.png?v=1778580278000-5"
+  "thumb": "thumbs/Warp.png?v=1778580278000-5",
+  "similar": [
+   "LandAndCityOnline",
+   "Main-site",
+   "Rock-Paper-Scissors"
+  ]
  },
  {
   "name": "Warp-desktop",
@@ -2553,7 +3295,12 @@
   ],
   "source": "https://github.com/giamatamat2013/Warp-desktop",
   "pushed": "2026-05-11T17:42:04Z",
-  "created": "2026-05-08T07:13:51Z"
+  "created": "2026-05-08T07:13:51Z",
+  "similar": [
+   "Warp",
+   "lan-chat-overlay",
+   "runsearch"
+  ]
  },
  {
   "name": "heollama",
@@ -2568,7 +3315,12 @@
   "release": false,
   "source": "https://github.com/giamat13/heollama",
   "pushed": "2026-05-11T11:28:52Z",
-  "created": "2026-05-11T05:31:34Z"
+  "created": "2026-05-11T05:31:34Z",
+  "similar": [
+   "ollama-chat",
+   "AI-teacher",
+   "semantle-word-hunter"
+  ]
  },
  {
   "name": "madkol2.0",
@@ -2583,7 +3335,12 @@
   "release": false,
   "source": "https://github.com/giamatamat2013/madkol2.0",
   "pushed": "2026-05-09T14:16:51Z",
-  "created": "2026-05-09T14:16:48Z"
+  "created": "2026-05-09T14:16:48Z",
+  "similar": [
+   "ATF",
+   "desktop-pet",
+   "steam-deals"
+  ]
  },
  {
   "name": "AI-skill-reservoir",
@@ -2600,7 +3357,12 @@
   "source": "https://github.com/giamat13/AI-skill-reservoir",
   "pushed": "2026-05-09T09:56:00Z",
   "created": "2026-05-07T11:40:56Z",
-  "thumb": "thumbs/AI-skill-reservoir.png?v=1778320560000-5"
+  "thumb": "thumbs/AI-skill-reservoir.png?v=1778320560000-5",
+  "similar": [
+   "0temp_ai-skill",
+   "mind-galaxy",
+   "ai-cost-per-task-charts"
+  ]
  },
  {
   "name": "0temp_ai-skill",
@@ -2616,7 +3378,12 @@
   "release": false,
   "source": "https://github.com/giamat13/0temp_ai-skill",
   "pushed": "2026-05-09T09:51:16Z",
-  "created": "2026-05-09T09:49:16Z"
+  "created": "2026-05-09T09:49:16Z",
+  "similar": [
+   "AI-skill-reservoir",
+   "mind-galaxy",
+   "Better-ai-overview"
+  ]
  },
  {
   "name": "pose-controlled-subway-surfers",
@@ -2631,7 +3398,12 @@
   "release": false,
   "source": "https://github.com/giamat13/pose-controlled-subway-surfers",
   "pushed": "2026-05-08T13:41:41Z",
-  "created": "2026-05-08T12:48:01Z"
+  "created": "2026-05-08T12:48:01Z",
+  "similar": [
+   "turnfall",
+   "DND-helper",
+   "basketball-simulator"
+  ]
  },
  {
   "name": "statsme",
@@ -2647,7 +3419,12 @@
   "source": "https://github.com/giamat13/statsme",
   "pushed": "2026-05-04T14:55:54Z",
   "created": "2026-05-04T14:39:33Z",
-  "thumb": "thumbs/statsme.png?v=1777906554000-5"
+  "thumb": "thumbs/statsme.png?v=1777906554000-5",
+  "similar": [
+   "money-save-stats",
+   "pizza-calc",
+   "football-live-stats"
+  ]
  },
  {
   "name": "Nimrod-9000_Bens-Nephew",
@@ -2663,7 +3440,12 @@
   "source": "https://github.com/giamat13/Nimrod-9000_Bens-Nephew",
   "pushed": "2026-05-01T11:44:52Z",
   "created": "2026-04-30T16:08:26Z",
-  "thumb": "thumbs/Nimrod-9000_Bens-Nephew.png?v=1777635892000-5"
+  "thumb": "thumbs/Nimrod-9000_Bens-Nephew.png?v=1777635892000-5",
+  "similar": [
+   "Warp",
+   "ranking-game",
+   "transcriber"
+  ]
  },
  {
   "name": "OwnFIT",
@@ -2679,7 +3461,12 @@
   "source": "https://github.com/giamat13/OwnFIT",
   "pushed": "2026-04-30T11:59:51Z",
   "created": "2026-04-30T10:30:23Z",
-  "thumb": "thumbs/OwnFIT.png?v=1777550391000-5"
+  "thumb": "thumbs/OwnFIT.png?v=1777550391000-5",
+  "similar": [
+   "snake",
+   "mazai",
+   "calendar"
+  ]
  },
  {
   "name": "the-password-game",
@@ -2695,7 +3482,12 @@
   "source": "https://github.com/giamat13/the-password-game",
   "pushed": "2026-04-24T17:36:20Z",
   "created": "2026-04-24T17:36:08Z",
-  "thumb": "thumbs/the-password-game.png?v=1777052180000-5"
+  "thumb": "thumbs/the-password-game.png?v=1777052180000-5",
+  "similar": [
+   "Rock-Paper-Scissors",
+   "tetris",
+   "2048"
+  ]
  },
  {
   "name": "py2exe",
@@ -2716,7 +3508,12 @@
   ],
   "source": "https://github.com/giamat13/py2exe",
   "pushed": "2026-04-24T07:46:05Z",
-  "created": "2026-04-23T13:14:14Z"
+  "created": "2026-04-23T13:14:14Z",
+  "similar": [
+   "PowerNap",
+   "handy",
+   "better-xbox-mode"
+  ]
  },
  {
   "name": "del100",
@@ -2737,7 +3534,12 @@
   ],
   "source": "https://github.com/giamat13/del100",
   "pushed": "2026-04-23T12:37:56Z",
-  "created": "2026-04-23T12:33:30Z"
+  "created": "2026-04-23T12:33:30Z",
+  "similar": [
+   "PowerNap",
+   "handy",
+   "better-xbox-mode"
+  ]
  },
  {
   "name": "PC-app-priority-manager",
@@ -2758,7 +3560,12 @@
   ],
   "source": "https://github.com/giamat13/PC-app-priority-manager",
   "pushed": "2026-04-21T10:57:40Z",
-  "created": "2026-02-02T18:22:03Z"
+  "created": "2026-02-02T18:22:03Z",
+  "similar": [
+   "I-PC",
+   "PowerNap",
+   "photag"
+  ]
  },
  {
   "name": "Encryption-text",
@@ -2774,7 +3581,12 @@
   "source": "https://github.com/giamatamat2013/Encryption-text",
   "pushed": "2026-04-18T13:58:10Z",
   "created": "2025-09-22T14:08:35Z",
-  "thumb": "thumbs/Encryption-text.png?v=1776520690000-5"
+  "thumb": "thumbs/Encryption-text.png?v=1776520690000-5",
+  "similar": [
+   "transcriber",
+   "money-save-stats",
+   "statsme"
+  ]
  },
  {
   "name": "timelaps-screenshot",
@@ -2790,7 +3602,12 @@
   "source": "https://github.com/giamat13/timelaps-screenshot",
   "pushed": "2026-04-16T18:24:59Z",
   "created": "2026-02-25T14:15:39Z",
-  "thumb": "thumbs/timelaps-screenshot.png?v=1776363899000-5"
+  "thumb": "thumbs/timelaps-screenshot.png?v=1776363899000-5",
+  "similar": [
+   "Computer-turn",
+   "update-all-apps",
+   "fake-virus-chrome-setup"
+  ]
  },
  {
   "name": "qStats",
@@ -2806,7 +3623,12 @@
   "source": "https://github.com/giamat13/qStats",
   "pushed": "2026-04-16T14:36:30Z",
   "created": "2026-04-16T12:30:44Z",
-  "thumb": "thumbs/qStats.png?v=1776350190000-5"
+  "thumb": "thumbs/qStats.png?v=1776350190000-5",
+  "similar": [
+   "pizza-calc",
+   "money-save-stats",
+   "password-crack"
+  ]
  },
  {
   "name": "telegram-bot-cmd",
@@ -2821,7 +3643,12 @@
   "release": false,
   "source": "https://github.com/giamat13/telegram-bot-cmd",
   "pushed": "2026-04-16T11:03:36Z",
-  "created": "2026-04-15T13:56:50Z"
+  "created": "2026-04-15T13:56:50Z",
+  "similar": [
+   "big-telegram",
+   "screen-time-track",
+   "PowerNap"
+  ]
  },
  {
   "name": "calc",
@@ -2837,7 +3664,12 @@
   "source": "https://github.com/giamatamat2013/calc",
   "pushed": "2026-04-15T13:04:21Z",
   "created": "2025-09-22T14:17:23Z",
-  "thumb": "thumbs/calc.png?v=1776258261000-5"
+  "thumb": "thumbs/calc.png?v=1776258261000-5",
+  "similar": [
+   "pizza-calc",
+   "transcriber",
+   "password-crack"
+  ]
  },
  {
   "name": "transcriber",
@@ -2853,7 +3685,12 @@
   "source": "https://github.com/giamat13/transcriber",
   "pushed": "2026-04-12T12:27:49Z",
   "created": "2026-04-11T16:21:30Z",
-  "thumb": "thumbs/transcriber.png?v=1775996869000-5"
+  "thumb": "thumbs/transcriber.png?v=1775996869000-5",
+  "similar": [
+   "Encryption-text",
+   "calc",
+   "password-crack"
+  ]
  },
  {
   "name": "logging-ram-cpu",
@@ -2868,7 +3705,13 @@
   "release": false,
   "source": "https://github.com/giamat13/logging-ram-cpu",
   "pushed": "2026-04-08T05:50:51Z",
-  "created": "2026-02-02T18:20:37Z"
+  "created": "2026-02-02T18:20:37Z",
+  "broken": true,
+  "similar": [
+   "photag",
+   "timelaps-screenshot",
+   "update-all-apps"
+  ]
  },
  {
   "name": "update-all-apps",
@@ -2884,7 +3727,12 @@
   "source": "https://github.com/giamat13/update-all-apps",
   "pushed": "2026-04-06T12:41:34Z",
   "created": "2026-02-02T18:21:32Z",
-  "thumb": "thumbs/update-all-apps.png?v=1775479294000-5"
+  "thumb": "thumbs/update-all-apps.png?v=1775479294000-5",
+  "similar": [
+   "fake-virus-chrome-setup",
+   "live-server-HTML-creator",
+   "Computer-turn"
+  ]
  },
  {
   "name": "removing_bad_trends_and_curses_chrome_extension",
@@ -2905,7 +3753,12 @@
   ],
   "source": "https://github.com/giamat13/removing_bad_trends_and_curses_chrome_extension",
   "pushed": "2026-03-26T13:32:03Z",
-  "created": "2026-02-25T06:27:47Z"
+  "created": "2026-02-25T06:27:47Z",
+  "similar": [
+   "gamepad-support-for-chrome",
+   "more-easter-eggs4google",
+   "live-price-tracker-chrome-extension"
+  ]
  },
  {
   "name": "the-periodic-table",
@@ -2921,7 +3774,12 @@
   "source": "https://github.com/giamat13/the-periodic-table",
   "pushed": "2026-03-24T16:48:11Z",
   "created": "2026-03-24T15:57:20Z",
-  "thumb": "thumbs/the-periodic-table.png?v=1774370891000-5"
+  "thumb": "thumbs/the-periodic-table.png?v=1774370891000-5",
+  "similar": [
+   "x-explaind",
+   "our-songs-notes",
+   "burschool"
+  ]
  },
  {
   "name": "tetris-numbers_chrome-extension",
@@ -2937,7 +3795,13 @@
   "release": false,
   "source": "https://github.com/Tetraism/tetris-numbers_chrome-extension",
   "pushed": "2026-03-23T16:46:40Z",
-  "created": "2026-03-19T08:56:16Z"
+  "created": "2026-03-19T08:56:16Z",
+  "broken": true,
+  "similar": [
+   "tetris",
+   "chess-PGN-viewer",
+   "the-password-game"
+  ]
  },
  {
   "name": "live-price-tracker-chrome-extension",
@@ -2958,7 +3822,12 @@
   ],
   "source": "https://github.com/giamat13/live-price-tracker-chrome-extension",
   "pushed": "2026-03-23T10:11:05Z",
-  "created": "2026-03-02T13:23:20Z"
+  "created": "2026-03-02T13:23:20Z",
+  "similar": [
+   "removing_bad_trends_and_curses_chrome_extension",
+   "more-easter-eggs4google",
+   "gamepad-support-for-chrome"
+  ]
  },
  {
   "name": "pro-english",
@@ -2973,7 +3842,13 @@
   "release": false,
   "source": "https://github.com/giamatamat2013/pro-english",
   "pushed": "2026-03-22T17:00:28Z",
-  "created": "2026-03-22T16:43:21Z"
+  "created": "2026-03-22T16:43:21Z",
+  "broken": true,
+  "similar": [
+   "x-explaind",
+   "our-songs-notes",
+   "burschool"
+  ]
  },
  {
   "name": "model-locel-offline-import-helper",
@@ -2989,7 +3864,12 @@
   "source": "https://github.com/giamat13/model-locel-offline-import-helper",
   "pushed": "2026-03-21T15:18:01Z",
   "created": "2026-03-21T14:00:20Z",
-  "thumb": "thumbs/model-locel-offline-import-helper.png?v=1774106281000-5"
+  "thumb": "thumbs/model-locel-offline-import-helper.png?v=1774106281000-5",
+  "similar": [
+   "Kidlearn",
+   "resource-packs-minecraft-manager",
+   "new-keyborad"
+  ]
  },
  {
   "name": "broken-phone-translate",
@@ -3005,7 +3885,12 @@
   "source": "https://github.com/giamat13/broken-phone-translate",
   "pushed": "2026-03-21T15:06:56Z",
   "created": "2026-03-21T12:04:37Z",
-  "thumb": "thumbs/broken-phone-translate.png?v=1774105616000-5"
+  "thumb": "thumbs/broken-phone-translate.png?v=1774105616000-5",
+  "similar": [
+   "LandAndCityOnline",
+   "Main-site",
+   "Rock-Paper-Scissors"
+  ]
  },
  {
   "name": "decimal-clock-for-garmin",
@@ -3027,7 +3912,12 @@
   "source": "https://github.com/giamat13/decimal-clock-for-garmin",
   "pushed": "2026-03-19T10:36:32Z",
   "created": "2026-02-17T12:12:55Z",
-  "thumb": "thumbs/decimal-clock-for-garmin.png?v=1773916592000-5"
+  "thumb": "thumbs/decimal-clock-for-garmin.png?v=1773916592000-5",
+  "similar": [
+   "Warp-for-garmin",
+   "calc-for-garmin",
+   "info-keeper-for-garmin"
+  ]
  },
  {
   "name": "DND-helper",
@@ -3042,7 +3932,12 @@
   "release": false,
   "source": "https://github.com/giamatamat2013/DND-helper",
   "pushed": "2026-03-12T18:47:37Z",
-  "created": "2026-03-06T06:20:44Z"
+  "created": "2026-03-06T06:20:44Z",
+  "similar": [
+   "dnd-helper",
+   "turnfall",
+   "pose-controlled-subway-surfers"
+  ]
  },
  {
   "name": "drone-game",
@@ -3058,7 +3953,12 @@
   "source": "https://github.com/giamatamat2013/drone-game",
   "pushed": "2026-03-12T11:57:21Z",
   "created": "2026-01-17T12:53:53Z",
-  "thumb": "thumbs/drone-game.png?v=1773316641000-5"
+  "thumb": "thumbs/drone-game.png?v=1773316641000-5",
+  "similar": [
+   "bomb-sim",
+   "towerbridge-sim",
+   "rush2sunset"
+  ]
  },
  {
   "name": "Rock-Paper-Scissors",
@@ -3074,7 +3974,12 @@
   "source": "https://github.com/giamatamat2013/Rock-Paper-Scissors",
   "pushed": "2026-03-12T10:09:10Z",
   "created": "2025-09-22T14:20:55Z",
-  "thumb": "thumbs/Rock-Paper-Scissors.png?v=1773310150000-5"
+  "thumb": "thumbs/Rock-Paper-Scissors.png?v=1773310150000-5",
+  "similar": [
+   "tetris",
+   "2048",
+   "the-password-game"
+  ]
  },
  {
   "name": "snake",
@@ -3090,7 +3995,12 @@
   "source": "https://github.com/giamat13/snake",
   "pushed": "2026-03-11T16:20:33Z",
   "created": "2026-03-11T16:19:04Z",
-  "thumb": "thumbs/snake.png?v=1773246033000-5"
+  "thumb": "thumbs/snake.png?v=1773246033000-5",
+  "similar": [
+   "rush2sunset",
+   "space-game",
+   "bomb-sim"
+  ]
  },
  {
   "name": "tetris",
@@ -3106,7 +4016,12 @@
   "source": "https://github.com/giamat13/tetris",
   "pushed": "2026-03-11T16:14:20Z",
   "created": "2026-03-11T16:12:57Z",
-  "thumb": "thumbs/tetris.png?v=1773245660000-5"
+  "thumb": "thumbs/tetris.png?v=1773245660000-5",
+  "similar": [
+   "2048",
+   "Rock-Paper-Scissors",
+   "the-password-game"
+  ]
  },
  {
   "name": "2048",
@@ -3122,7 +4037,12 @@
   "source": "https://github.com/giamat13/2048",
   "pushed": "2026-03-11T16:00:56Z",
   "created": "2026-03-11T15:59:36Z",
-  "thumb": "thumbs/2048.png?v=1773244856000-5"
+  "thumb": "thumbs/2048.png?v=1773244856000-5",
+  "similar": [
+   "chess-PGN-viewer",
+   "tetris",
+   "Rock-Paper-Scissors"
+  ]
  },
  {
   "name": "money-save-stats",
@@ -3138,7 +4058,12 @@
   "source": "https://github.com/giamat13/money-save-stats",
   "pushed": "2026-03-08T09:46:57Z",
   "created": "2026-03-08T06:40:20Z",
-  "thumb": "thumbs/money-save-stats.png?v=1772963217000-5"
+  "thumb": "thumbs/money-save-stats.png?v=1772963217000-5",
+  "similar": [
+   "statsme",
+   "password-crack",
+   "qStats"
+  ]
  },
  {
   "name": "Main-site",
@@ -3154,7 +4079,12 @@
   "source": "https://github.com/giamatamat2013/Main-site",
   "pushed": "2026-03-06T11:54:53Z",
   "created": "2025-09-24T14:10:24Z",
-  "thumb": "thumbs/Main-site.png?v=1772798093000-5"
+  "thumb": "thumbs/Main-site.png?v=1772798093000-5",
+  "similar": [
+   "LandAndCityOnline",
+   "Rock-Paper-Scissors",
+   "Warp"
+  ]
  },
  {
   "name": "ai-private-bot",
@@ -3170,7 +4100,12 @@
   "source": "https://github.com/giamat13/ai-private-bot",
   "pushed": "2026-03-01T16:19:23Z",
   "created": "2026-02-18T17:49:56Z",
-  "thumb": "thumbs/ai-private-bot.png?v=1772381963000-5"
+  "thumb": "thumbs/ai-private-bot.png?v=1772381963000-5",
+  "similar": [
+   "bestAI",
+   "ollama-chat",
+   "ai-cost-per-task-charts"
+  ]
  },
  {
   "name": "garden-game",
@@ -3186,7 +4121,12 @@
   "source": "https://github.com/giamat13/garden-game",
   "pushed": "2026-02-26T18:00:07Z",
   "created": "2026-02-26T12:34:23Z",
-  "thumb": "thumbs/garden-game.png?v=1772128807000-5"
+  "thumb": "thumbs/garden-game.png?v=1772128807000-5",
+  "similar": [
+   "factory-manager",
+   "dnd-helper",
+   "LandAndCityOnline"
+  ]
  },
  {
   "name": "Bee-nest-game",
@@ -3202,7 +4142,12 @@
   "source": "https://github.com/giamat13/Bee-nest-game",
   "pushed": "2026-02-26T16:16:38Z",
   "created": "2025-12-15T19:00:48Z",
-  "thumb": "thumbs/Bee-nest-game.png?v=1772122598000-5"
+  "thumb": "thumbs/Bee-nest-game.png?v=1772122598000-5",
+  "similar": [
+   "factory-manager",
+   "Catch-the-star",
+   "tetris"
+  ]
  },
  {
   "name": "Computer-turn",
@@ -3218,7 +4163,12 @@
   "source": "https://github.com/giamat13/Computer-turn",
   "pushed": "2026-02-07T10:20:34Z",
   "created": "2025-10-17T16:19:29Z",
-  "thumb": "thumbs/Computer-turn.png?v=1770459634000-5"
+  "thumb": "thumbs/Computer-turn.png?v=1770459634000-5",
+  "similar": [
+   "update-all-apps",
+   "timelaps-screenshot",
+   "I-PC"
+  ]
  },
  {
   "name": "codeing-resources",
@@ -3233,7 +4183,13 @@
   "release": false,
   "source": "https://github.com/giamat13/codeing-resources",
   "pushed": "2026-02-05T15:15:50Z",
-  "created": "2026-01-28T12:40:32Z"
+  "created": "2026-01-28T12:40:32Z",
+  "broken": true,
+  "similar": [
+   "x-explaind",
+   "our-songs-notes",
+   "burschool"
+  ]
  },
  {
   "name": "fake-virus-chrome-setup",
@@ -3249,7 +4205,12 @@
   "source": "https://github.com/giamat13/fake-virus-chrome-setup",
   "pushed": "2026-02-05T13:40:41Z",
   "created": "2026-02-02T16:27:52Z",
-  "thumb": "thumbs/fake-virus-chrome-setup.png?v=1770298841000-5"
+  "thumb": "thumbs/fake-virus-chrome-setup.png?v=1770298841000-5",
+  "similar": [
+   "update-all-apps",
+   "live-server-HTML-creator",
+   "Computer-turn"
+  ]
  },
  {
   "name": "live-server-HTML-creator",
@@ -3264,7 +4225,12 @@
   "release": false,
   "source": "https://github.com/giamat13/live-server-HTML-creator",
   "pushed": "2026-02-03T18:41:48Z",
-  "created": "2026-02-03T18:40:03Z"
+  "created": "2026-02-03T18:40:03Z",
+  "similar": [
+   "Ytdlp-ui",
+   "update-all-apps",
+   "big-telegram"
+  ]
  },
  {
   "name": "Despair-table",
@@ -3280,7 +4246,12 @@
   "source": "https://github.com/giamat13/Despair-table",
   "pushed": "2026-02-02T16:39:52Z",
   "created": "2026-02-02T16:39:04Z",
-  "thumb": "thumbs/Despair-table.png?v=1770050392000-5"
+  "thumb": "thumbs/Despair-table.png?v=1770050392000-5",
+  "similar": [
+   "the-periodic-table",
+   "triplan",
+   "OwnFIT"
+  ]
  },
  {
   "name": "minecraft-resource-packs-unites",
@@ -3295,7 +4266,13 @@
   "release": false,
   "source": "https://github.com/giamat13/minecraft-resource-packs-unites",
   "pushed": "2026-02-02T16:38:06Z",
-  "created": "2026-02-02T16:37:51Z"
+  "created": "2026-02-02T16:37:51Z",
+  "broken": true,
+  "similar": [
+   "resource-packs-minecraft-LAVACHICKEN-name",
+   "camman18-golden-dandelion",
+   "resource-packs-minecraft-manager"
+  ]
  },
  {
   "name": "chess-PGN-viewer",
@@ -3311,6 +4288,11 @@
   "source": "https://github.com/giamat13/chess-PGN-viewer",
   "pushed": "2026-01-27T12:42:25Z",
   "created": "2026-01-27T12:21:43Z",
-  "thumb": "thumbs/chess-PGN-viewer.png?v=1769517745000-5"
+  "thumb": "thumbs/chess-PGN-viewer.png?v=1769517745000-5",
+  "similar": [
+   "2048",
+   "the-password-game",
+   "tetris"
+  ]
  }
 ]

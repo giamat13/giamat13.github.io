@@ -1,7 +1,7 @@
 // Builds projects.json from the GitHub API + names.json. Run: node scripts/build.mjs (needs GITHUB_TOKEN for no rate limit)
 import { readFileSync, writeFileSync } from 'node:fs';
 import { categorize } from './categories.mjs';
-import { addExtras } from './extras.mjs';
+import { addExtras, addSimilar, checkSite, feed } from './extras.mjs';
 const USER = 'GIAMAT13', SITE = 'giamat13.github.io';
 const h = { 'User-Agent': 'projects-site', ...(process.env.GITHUB_TOKEN && { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` }) };
 const api = async (p) => { const r = await fetch(`https://api.github.com/${p}`, { headers: h }); if (!r.ok) return r.status === 404 ? null : Promise.reject(new Error(`${p}: ${r.status}`)); return r.json(); };
@@ -74,11 +74,14 @@ for (const r of repos) {
     download, release: !!assets.length, ...(featured.includes(r.name) && { featured: true }), ...(assets.length && { assets }), source: r.html_url, pushed: r.pushed_at, created: r.created_at,
   });
 }
+const texts = new Map(out.map((p) => [p.name, '']));
 const topicsOf = new Map(repos.map((r) => [r.name, r.topics]));
-for (let i = 0; i < out.length; i += 16) await Promise.all(out.slice(i, i + 16).map((p) => addExtras(p, topicsOf.get(p.name), multiplayer)));
+for (let i = 0; i < out.length; i += 16) await Promise.all(out.slice(i, i + 16).map(async (p) => { texts.set(p.name, await addExtras(p, topicsOf.get(p.name), multiplayer)); }));
 // resolve in parallel batches
 for (let i = 0; i < out.length; i += 16) await Promise.all(out.slice(i, i + 16).map(async (p) => { if (p.site && !p.fromHome) p.site = await resolveSite(p.site); }));
+for (let i = 0; i < out.length; i += 16) await Promise.all(out.slice(i, i + 16).map(async (p) => { texts.set(p.name, `${texts.get(p.name)} ${await checkSite(p)}`); }));
 for (const p of out) delete p.fromHome;
+addSimilar(out, texts);
 out.sort((a, b) => b.pushed.localeCompare(a.pushed));
 writeFileSync('projects.json', JSON.stringify(out, null, 1));
 // keep the count in the static HTML (tab title, share preview, headline before JS runs) in sync
@@ -90,4 +93,5 @@ const html = readFileSync('index.html', 'utf8')
   .replace(/<!--ssr-->[\s\S]*?<!--\/ssr-->|(?<=id="root">)(?=<\/main>)/, ssr);
 writeFileSync('index.html', html);
 writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['', ...out.map((p) => `p/${encodeURIComponent(p.name)}`)].map((u) => `<url><loc>https://giamat13.com/${u}</loc></url>`).join('')}</urlset>\n`);
+writeFileSync('feed.xml', feed(out));
 console.log(`${out.length} projects`);
