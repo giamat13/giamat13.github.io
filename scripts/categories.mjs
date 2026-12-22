@@ -1,5 +1,5 @@
 // Automatic categories from repo topics, name, description and language.
-// Manual fixes go in ../categories.json and replace the automatic result.
+// Manual fixes go in ../categories.json: "add"/"remove" adjust the automatic result, "repos" replaces it.
 const RULES = {
   games: /\bgames?\b|\bsim\b|simulator|puzzle|arcade|trivia|racer|snake|tetris|\b2048\b|pong|chess|parkour|rock paper|\bcatch/,
   garmin: /garmin|connect iq|monkey ?c/,
@@ -14,8 +14,14 @@ const RULES = {
 const WEB = /\bcalc|converter|transcri|generator|builder|planner|translat|encrypt|password|editor|manager|\btools?\b|forecast|\brain\b|deals|stats|tracker|visualizer|recipe/;
 // the GitHub topic that stands for each category; a repo carrying it is always in that category
 export const TOPICS = { games: 'game', garmin: 'garmin', minecraft: 'minecraft', claude: 'claude', ai: 'ai', pc: 'pc-tool', study: 'education', hp: 'harry-potter', '3d': '3d', web: 'web-tool' };
-export function categorize({ name, description = '', language = '', topics = [] }, overrides = {}) {
-  if (overrides[name]) return overrides[name];
+export function categorize(project, overrides = {}, add = {}, remove = {}) {
+  const { name } = project, plus = add[name] || [];
+  let found = (overrides[name] || detect(project)).filter((c) => !remove[name]?.includes(c));
+  found = [...new Set([...found, ...plus])];
+  if (found.length > 1) found = found.filter((c) => c !== 'other' || plus.includes(c));
+  return found.length ? found : ['other'];
+}
+function detect({ name, description = '', language = '', topics = [] }) {
   // "-", "_" and camelCase become spaces so names match word rules
   const words = name.replace(/([a-z])([A-Z])/g, '$1 $2').replace(/[-_]+/g, ' ');
   const text = `${topics.join(' ').replace(/-/g, ' ')} ${name} ${words} ${description} ${language}`.toLowerCase();

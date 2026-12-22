@@ -80,7 +80,8 @@ select{padding:9px 12px;border:2px solid var(--ink);border-radius:999px;backgrou
 .news button[aria-pressed=true]{background:var(--ink);color:#fff}
 .month:has(.rows:empty){display:none}
 .surprise{background:var(--yellow);color:var(--ink);font-family:var(--body);cursor:pointer}
-.tag{display:inline-block;margin-left:8px;padding:0 8px;border-radius:999px;background:var(--pink);color:#fff;font-size:.75rem;font-weight:700;vertical-align:middle}
+
+.tag{display:inline-block;margin-left:8px;padding:0 8px;border-radius:999px;background:var(--pink);color:#fff;font-size:.75rem;font-weight:700;vertical-align:middle}.tag.cat{background:none;border:1px solid var(--ink);color:var(--ink);font-weight:500}
 .name{display:flex;gap:14px;align-items:flex-start;min-width:0}
 .thumb{flex:none;width:160px;height:100px;border:2px solid var(--ink);border-radius:8px;object-fit:cover;background:var(--rule)}
 @media(max-width:560px){.thumb{width:112px;height:70px}}
@@ -216,12 +217,12 @@ footer a{color:var(--ink);text-underline-offset:4px}
 
 <script>
 const $=id=>document.getElementById(id);
-// "new" = created since the previous visit; on a first visit, in the last 14 days
-let since=Date.now()-14*864e5,returning=false,onlyNew=false;
+// "new" = created in the last 14 days, or since the previous visit if that was longer ago
+let since=Date.now()-14*864e5;
 try{
   let prev=sessionStorage.getItem('since'); // a reload keeps the same answer
   if(prev===null){prev=localStorage.getItem('visit')||'';sessionStorage.setItem('since',prev);localStorage.setItem('visit',Date.now())}
-  if(+prev){since=+prev;returning=true}
+  if(+prev)since=Math.min(since,+prev)
 }catch{}
 const isNew=p=>Date.parse(p.created)>since;
 let data=[],live=false,cat='',shownNow=[];
@@ -229,6 +230,9 @@ const seen=()=>{try{return JSON.parse(localStorage.getItem('opened'))||[]}catch{
 // id: [button label, extra words the search box accepts]
 const CATS={games:['Games','משחקים משחק'],garmin:['Garmin','גרמין שעון'],minecraft:['Minecraft','מיינקראפט'],claude:['Claude tools','כלים קלוד'],ai:['AI','בינה מלאכותית'],pc:['PC tools','כלי מחשב'],study:['Study','לימודים'],hp:['Harry Potter','הארי פוטר'],'3d':['3D','תלת מימד הדפסה'],web:['Web tools','כלי ווב אינטרנט'],other:['Other','אחר']};
 const catsOf=p=>p.categories||['other'];
+// tags that are filtered like categories
+const TAGS={new:['New','חדש חדשים',isNew],multiplayer:['Multiplayer','רב משתתפים',p=>p.multiplayer],featured:['Featured','מומלץ',p=>p.featured]};
+const has=(p,id)=>TAGS[id]?!!TAGS[id][2](p):catsOf(p).includes(id);
 // lowercase, without niqqud / accents / punctuation
 const norm=s=>s.normalize('NFD').replace(/[\p{M}'"׳״’]/gu,'').replace(/[-_־]/g,' ').toLowerCase();
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -237,13 +241,13 @@ const day=d=>new Date(d).toLocaleDateString('en-US',{month:'short',day:'numeric'
 const btn=(h,t,main)=>`<a class="btn${main?' main':''}" href="${esc(h)}">${t}</a>`;
 const download=p=>p.assets?.length>1?`<details class="downloads"><summary class="btn${p.site?'':' main'}">Download</summary><div class="download-menu">${p.assets.map(a=>`<a href="${esc(a.url)}">${esc(a.name)}</a>`).join('')}</div></details>`:btn(p.release&&!p.assets?`${p.source}/releases/latest`:p.download,p.release?'Download':'Download ZIP',!p.site);
 const row=p=>`<li class="row${p.site?' live':''}">
-<div class="name">${p.thumb?`<img class="thumb" src="${esc(p.thumb)}" alt="" width="160" height="100">`:''}<div><h3><span>${esc(p.title)}</span>${Date.now()-Date.parse(p.created)<14*864e5?'<b class="tag">New</b>':''}${p.multiplayer?'<b class="tag">Multiplayer</b>':''}</h3>${p.description?`<p>${esc(p.description)}</p>`:''}</div></div>
+<div class="name">${p.thumb?`<img class="thumb" src="${esc(p.thumb)}" alt="" width="160" height="100">`:''}<div><h3><span>${esc(p.title)}</span>${Object.keys(TAGS).filter(t=>has(p,t)).map(t=>`<b class="tag">${TAGS[t][0]}</b>`).join('')}${catsOf(p).filter(c=>c!=='other'&&CATS[c]).map(c=>`<b class="tag cat">${CATS[c][0]}</b>`).join('')}</h3>${p.description?`<p>${esc(p.description)}</p>`:''}</div></div>
 <span class="lang">${esc(p.language||'Other')}</span><time class="when" datetime="${esc(p.pushed)}">${day(p.pushed)}</time>
 <div class="acts">${p.site?btn(p.site,'Open site',1):''}${download(p)}<a class="src" href="${esc(p.source)}">Source</a></div></li>`;
 
 function writeUrl(){
   const u=new URLSearchParams(location.search);
-  for(const [k,v] of [['q',$('q').value.trim()],['cat',cat],['live',live?'1':''],['sort',$('sort').value==='new'?'':$('sort').value],['lang',$('lang').value],['new',onlyNew?'1':'']])v?u.set(k,v):u.delete(k);
+  for(const [k,v] of [['q',$('q').value.trim()],['cat',cat],['live',live?'1':''],['sort',$('sort').value==='new'?'':$('sort').value],['lang',$('lang').value],['new','']])v?u.set(k,v):u.delete(k);
   history.replaceState(null,'',(String(u)?'?'+u:location.pathname)+location.hash);
 }
 
@@ -262,24 +266,25 @@ function render(){
   writeUrl();
   const words=norm($('q').value).split(/\s+/).filter(Boolean),l=$('lang').value,sort=$('sort').value;
   // everything except the category filter, so each button shows what a click would give
-  const base=data.filter(p=>(!live||p.site)&&(!onlyNew||isNew(p))&&(!l||p.language===l)&&words.every(w=>p.hay.includes(w)));
-  $('cats').innerHTML=[['',['All']],...Object.entries(CATS)].map(([id,[label]])=>`<button type="button" data-c="${id}" aria-pressed="${cat===id}">${label} <small>${id?base.filter(p=>catsOf(p).includes(id)).length:base.length}</small></button>`).join('');
-  const shown=base.filter(p=>!cat||catsOf(p).includes(cat));
+  const base=data.filter(p=>(!live||p.site)&&(!l||p.language===l)&&words.every(w=>p.hay.includes(w)));
+  $('cats').innerHTML=[['',['All']],...Object.entries(TAGS),...Object.entries(CATS)].map(([id,[label]])=>`<button type="button" data-c="${id}" aria-pressed="${cat===id}">${label} <small>${id?base.filter(p=>has(p,id)).length:base.length}</small></button>`).join('');
+  const shown=base.filter(p=>!cat||has(p,cat));
+  $('news-btn').setAttribute('aria-pressed',cat==='new');
   if(sort==='old')shown.reverse();
   shownNow=shown;
   $('count').textContent=`${shown.length} of ${data.length} shown`;
   if(!shown.length){paint('<div class="empty"><p>No project matches these filters.</p><button type="button" id="clear">Clear filters</button></div>');return}
   if(sort==='name'){paint(`<section class="month"><ul class="rows">${shown.sort((a,b)=>a.title.localeCompare(b.title,'en',{sensitivity:'base'})).map(row).join('')}</ul></section>`);return}
   // featured block only on the untouched page, so filtered results are never doubled
-  const top=!words.length&&!cat&&!live&&!l&&!onlyNew&&sort==='new'?data.filter(p=>p.featured):[];
-  const recent=!words.length&&!cat&&!live&&!l&&!onlyNew&&sort==='new'?seen().map(n=>data.find(p=>p.name===n)).filter(Boolean):[];
+  const top=!words.length&&!cat&&!live&&!l&&sort==='new'?data.filter(p=>p.featured):[];
+  const recent=!words.length&&!cat&&!live&&!l&&sort==='new'?seen().map(n=>data.find(p=>p.name===n)).filter(Boolean):[];
   const groups=new Map();shown.forEach(p=>{const m=month(p.pushed);groups.has(m)?groups.get(m).push(p):groups.set(m,[p])});
   paint((recent.length?`<section class="month"><h2>Recently opened</h2><ul class="rows">${recent.map(row).join('')}</ul></section>`:'')+(top.length?`<section class="month"><h2>Featured</h2><ul class="rows">${top.map(row).join('')}</ul></section>`:'')+[...groups].map(([m,ps])=>`<section class="month"><h2>${m} <small>${ps.length} ${ps.length>1?'projects':'project'}</small></h2><ul class="rows">${ps.map(row).join('')}</ul></section>`).join(''));
 }
 
 fetch('projects.json').then(r=>r.json()).then(d=>{
   data=d;
-  d.forEach(p=>p.hay=norm(`${p.multiplayer?'multiplayer רב משתתפים ':''}${p.title} ${p.name} ${p.description} ${catsOf(p).map(c=>CATS[c]?.join(' ')).join(' ')}`));
+  d.forEach(p=>p.hay=norm(`${Object.keys(TAGS).filter(t=>has(p,t)).map(t=>TAGS[t].slice(0,2).join(' ')).join(' ')} ${p.title} ${p.name} ${p.description} ${catsOf(p).map(c=>CATS[c]?.join(' ')).join(' ')}`));
   $('h').innerHTML=`${d.length} things<br>I made`;$('h').dataset.text=`${d.length} things\nI made`;
   $('q').placeholder=`Search ${d.length} projects`;
   const cnt={};d.forEach(p=>p.language&&(cnt[p.language]=(cnt[p.language]||0)+1));
@@ -287,11 +292,10 @@ fetch('projects.json').then(r=>r.json()).then(d=>{
   const u=new URLSearchParams(location.search);
   $('q').value=u.get('q')||'';$('lang').value=u.get('lang')||'';$('sort').value=u.get('sort')||'new';
   if(!$('sort').value)$('sort').value='new';
-  onlyNew=u.get('new')==='1';
   const n=data.filter(isNew).length;
-  $('news').hidden=!n&&!onlyNew;$('news-btn').setAttribute('aria-pressed',onlyNew);
-  $('news-text').textContent=`${n} new ${n===1?'project':'projects'} ${returning?'since your last visit':'in the last two weeks'}`;
-  cat=CATS[u.get('cat')]?u.get('cat'):'';setLive(u.get('live')==='1');
+  $('news').hidden=!n;
+  $('news-text').textContent=`${n} new ${n===1?'project':'projects'}`;
+  const c=u.get('new')==='1'?'new':u.get('cat');cat=CATS[c]||TAGS[c]?c:'';setLive(u.get('live')==='1');
   render();
 }).catch(()=>$('root').innerHTML='<div class="empty"><p>Projects could not load. Refresh the page to try again.</p></div>');
 
@@ -310,9 +314,8 @@ $('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)tr
 $('sort').addEventListener('change',()=>track('sort_change',$('sort').value));
 $('lang').addEventListener('change',()=>track('filter_language',$('lang').value||'all'));
 $('surprise').addEventListener('click',()=>track('surprise','click'));
-const setNew=v=>{onlyNew=v;$('news-btn').setAttribute('aria-pressed',v)};
-$('news-btn').onclick=()=>{setNew(!onlyNew);track('filter_new',onlyNew?'on':'off');render()};
-$('root').onclick=e=>{if(e.target.id==='clear'){$('q').value='';$('lang').value='';cat='';setLive(false);setNew(false);render()}};
+$('news-btn').onclick=()=>{cat=cat==='new'?'':'new';track('filter_new',cat?'on':'off');render()};
+$('root').onclick=e=>{if(e.target.id==='clear'){$('q').value='';$('lang').value='';cat='';setLive(false);render()}};
 document.addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){e.preventDefault();$('q').focus()}});
 /* New Year promo: from NY_START (local time) until midnight; ?newyear=1 / ?newyear=0 forces on/off */
 (()=>{

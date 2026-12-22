@@ -8,4 +8,7 @@ assert.deepEqual(categorize({ name: 'zzz' }), ['other']);
 assert.deepEqual(categorize({ name: 'snake' }, { snake: ['pc'] }), ['pc']);
 assert.deepEqual(categorize({ name: 'pizza-calc', language: 'HTML' }), ['web']);
 assert.deepEqual(categorize({ name: 'last-ember', language: 'C#', description: 'survival game' }), ['games']);
+assert.deepEqual(categorize({ name: 'snake' }, {}, { snake: ['pc'] }), ['games', 'pc']);
+assert.deepEqual(categorize({ name: 'zzz' }, {}, { zzz: ['hp'] }), ['hp']);
+assert.deepEqual(categorize({ name: 'snake' }, {}, {}, { snake: ['games'] }), ['other']);
 console.log('ok');

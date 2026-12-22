@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>בדיקת תיוגים</title>
+<style>
+body{max-width:60rem;margin:0 auto;padding:20px;background:#FBFBF8;color:#233B7E;font:16px/1.5 system-ui}
+input,select,button{font:inherit;color:inherit;padding:6px 12px;border:2px solid #233B7E;border-radius:999px;background:#fff}
+button{cursor:pointer}button[aria-pressed=true]{background:#233B7E;color:#fff}
+.bar{position:sticky;top:0;display:flex;flex-wrap:wrap;gap:8px;padding:10px 0;background:#FBFBF8}
+article{border:2px solid #C9D0E6;border-radius:14px;padding:14px;margin:12px 0}
+article.manual{border-color:#2E7D32}
+h2{margin:0;font-size:1.2rem;direction:ltr;text-align:right}p{margin:6px 0;color:#4D5F96}
+.row{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;align-items:center}.row button{font-size:.9rem;padding:3px 10px}
+</style>
+<h1>בדיקת התיוגים האוטומטיים</h1>
+<div class="row"><input id="path" dir="ltr" size="50" placeholder="נתיב לתיקיית האתר (ריק = התיקייה הזו)"><button id="load">טען</button></div>
+<div class="bar"><input id="q" placeholder="חיפוש"><select id="show"><option value="all">הכול</option><option value="manual">ששיניתי</option></select><span id="status"></span></div>
+<main id="list"></main>
+<script>
+const CATS = ['games','garmin','minecraft','claude','ai','pc','study','hp','3d','web','other'];
+const $ = (id) => document.getElementById(id);
+let state;
+const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
+const toggle = (text, on, click) => { const b = el('button', { textContent: text, onclick: click }); b.setAttribute('aria-pressed', !!on); return b; };
+
+async function call(url, change) {
+  const r = await fetch(url, { method: 'POST', headers: { 'X-Review': '1' }, body: JSON.stringify({ path: $('path').value.trim(), change }) });
+  const data = await r.json();
+  if (!r.ok) { $('status').textContent = data.error; return; }
+  state = data;
+  $('path').value = data.root;
+  render();
+}
+const save = (change) => call('/save', change);
+
+const changed = (name) => ['repos', 'add', 'remove'].some((k) => name in (state.config[k] || {}));
+function card(p) {
+  const cats = p.categories || [], manual = changed(p.name);
+  const flip = (c) => save({ name: p.name, category: c });
+  return el('article', { className: manual ? 'manual' : '' },
+    el('h2', {}, p.title),
+    el('p', { dir: 'auto' }, p.description || 'אין תיאור'),
+    el('p', {},
+      ...[['אתר', p.site], ['קוד', p.source], ['דף באתר', `https://giamat13.com/p/${encodeURIComponent(p.name)}`]].filter((x) => x[1]).flatMap(([t, h]) => [el('a', { href: h, target: '_blank', textContent: t }), ' · ']),
+      `${p.language || 'ללא שפה'}${p.broken ? ' · האתר שבור' : ''} · ${manual ? 'שינית ידנית' : 'זוהה אוטומטית'}`),
+    el('p', { dir: 'ltr' }, `More like this: ${(state.similar[p.name] || []).slice(0, 5).join(', ') || '-'}`),
+    el('div', { className: 'row' }, 'קטגוריות:', ...CATS.map((c) => toggle(c, cats.includes(c), () => flip(c))),
+      ...(p.name in (state.config.add || {}) || p.name in (state.config.remove || {}) ? [el('button', { textContent: 'חזור לאוטומטי', onclick: () => save({ name: p.name, auto: true }) })] : [])),
+    el('div', { className: 'row' }, 'תגיות:',
+      toggle('Multiplayer', p.multiplayer, () => save({ name: p.name, multiplayer: !p.multiplayer })),
+      toggle('Featured', p.featured, () => save({ name: p.name, featured: !p.featured }))));
+}
+
+function render() {
+  const q = $('q').value.trim().toLowerCase(), show = $('show').value;
+  const list = state.projects.filter((p) => `${p.name} ${p.title} ${p.description}`.toLowerCase().includes(q) && (show === 'all' || changed(p.name)));
+  $('status').textContent = `${list.length} פרויקטים`;
+  $('list').replaceChildren(...list.slice(0, 40).map(card));
+}
+$('load').onclick = () => call('/load');
+$('q').oninput = $('show').onchange = () => state && render();
+call('/load');
+</script>
+</html>
