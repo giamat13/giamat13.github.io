@@ -1,5 +1,7 @@
 // Builds projects.json from the GitHub API + names.json. Run: node scripts/build.mjs (needs GITHUB_TOKEN for no rate limit)
 import { readFileSync, writeFileSync } from 'node:fs';
+import { categorize } from './categories.mjs';
+import { addExtras } from './extras.mjs';
 const USER = 'GIAMAT13', SITE = 'giamat13.github.io';
 const h = { 'User-Agent': 'projects-site', ...(process.env.GITHUB_TOKEN && { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` }) };
 const api = async (p) => { const r = await fetch(`https://api.github.com/${p}`, { headers: h }); if (!r.ok) return r.status === 404 ? null : Promise.reject(new Error(`${p}: ${r.status}`)); return r.json(); };
@@ -22,6 +24,7 @@ async function resolveSite(url) {
 }
 
 const t = JSON.parse(readFileSync('names.json', 'utf8'));
+const { repos: overrides, featured = [], multiplayer = [] } = JSON.parse(readFileSync('categories.json', 'utf8'));
 
 const ME = [USER.toLowerCase()]; // add more login names here if you commit from other accounts
 const MIN_SHARE = 0.1; // someone else's repo is listed only if my commits are at least this share of all commits
@@ -65,11 +68,14 @@ for (const r of repos) {
   out.push({
     name: r.name, title: t.names?.[r.name] ?? r.name.replace(/[-_]/g, ' '),
     description: r.description ?? '', language: r.language ?? '',
+    categories: categorize({ name: r.name, description: r.description ?? '', language: r.language ?? '', topics: r.topics }, overrides),
     // the repo's About > Website wins; otherwise the GitHub Pages URL (checked for redirects below)
     site: home || (r.has_pages ? `https://${r.owner.login.toLowerCase()}.github.io/${r.name}/` : null), fromHome: !!home && !/\.github\.io(\/|$)/.test(home),
-    download, release: !!assets.length, ...(assets.length && { assets }), source: r.html_url, pushed: r.pushed_at,
+    download, release: !!assets.length, ...(featured.includes(r.name) && { featured: true }), ...(assets.length && { assets }), source: r.html_url, pushed: r.pushed_at, created: r.created_at,
   });
 }
+const topicsOf = new Map(repos.map((r) => [r.name, r.topics]));
+for (let i = 0; i < out.length; i += 16) await Promise.all(out.slice(i, i + 16).map((p) => addExtras(p, topicsOf.get(p.name), multiplayer)));
 // resolve in parallel batches
 for (let i = 0; i < out.length; i += 16) await Promise.all(out.slice(i, i + 16).map(async (p) => { if (p.site && !p.fromHome) p.site = await resolveSite(p.site); }));
 for (const p of out) delete p.fromHome;

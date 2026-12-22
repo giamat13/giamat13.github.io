@@ -4,72 +4,103 @@
   "title": "basketball simulator",
   "description": "Fast-action browser basketball game with country opponents and player upgrades.",
   "language": "JavaScript",
+  "categories": [
+   "games"
+  ],
   "site": "https://basketball.giamat13.com",
   "download": "https://github.com/giamat13/basketball-simulator/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/basketball-simulator",
-  "pushed": "2026-12-22T13:03:11Z"
+  "pushed": "2026-12-22T13:03:11Z",
+  "created": "2026-02-05T12:41:04Z",
+  "thumb": "thumbs/basketball-simulator.png?v=1797944591000-5"
  },
  {
   "name": "new-year",
   "title": "new year",
   "description": "Countdown to midnight with interactive fireworks, fountains and sparks.",
   "language": "JavaScript",
+  "categories": [
+   "other"
+  ],
   "site": "https://newyear.giamat13.com",
   "download": "https://github.com/giamat13/new-year/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/new-year",
-  "pushed": "2026-12-22T13:01:23Z"
+  "pushed": "2026-12-22T13:01:23Z",
+  "created": "2025-12-31T16:23:11Z",
+  "thumb": "thumbs/new-year.png?v=1797944483000-5"
  },
  {
   "name": "rush2sunset",
   "title": "rush2sunset",
   "description": "Endless arcade racer into the sunset: four zones, garage, daily missions and a time sprint.",
   "language": "HTML",
+  "categories": [
+   "games"
+  ],
   "site": "https://rush2sunset.giamat13.com",
   "download": "https://github.com/giamat13/rush2sunset/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/rush2sunset",
-  "pushed": "2026-12-22T12:46:50Z"
+  "pushed": "2026-12-22T12:46:50Z",
+  "created": "2026-12-22T11:47:52Z",
+  "thumb": "thumbs/rush2sunset.png?v=1797943610000-5"
  },
  {
   "name": "satisfaction-things",
   "title": "satisfaction things",
   "description": "14 small interactive visuals to touch, drag and watch: particles, fireworks, black hole, water and more.",
   "language": "HTML",
+  "categories": [
+   "other"
+  ],
   "site": "https://satisfaction.giamat13.com",
   "download": "https://github.com/giamat13/satisfaction-things/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/satisfaction-things",
-  "pushed": "2026-12-22T10:02:02Z"
+  "pushed": "2026-12-22T10:02:02Z",
+  "created": "2026-07-30T19:43:01Z",
+  "thumb": "thumbs/satisfaction-things.png?v=1797933722000-5"
  },
  {
   "name": "power-saver",
   "title": "power saver",
   "description": "PowerNap: automatic power saving for Windows (sleep, hibernate, GPU off, report)",
   "language": "Python",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/power-saver/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/power-saver",
-  "pushed": "2026-12-22T09:44:35Z"
+  "pushed": "2026-12-22T09:44:35Z",
+  "created": "2026-12-21T15:00:33Z"
  },
  {
   "name": "chrismestyle-anything",
   "title": "chrismestyle anything",
   "description": "",
   "language": "",
+  "categories": [
+   "claude"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/chrismestyle-anything/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/chrismestyle-anything",
-  "pushed": "2026-12-21T14:47:32Z"
+  "pushed": "2026-12-21T14:47:32Z",
+  "created": "2026-12-21T14:47:23Z"
  },
  {
   "name": "screen-time-track",
   "title": "screen time track",
   "description": "",
   "language": "JavaScript",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/screen-time-track/releases/download/v1.1.1/ScreenTime-Setup-1.1.1.exe",
   "release": true,
@@ -80,35 +111,49 @@
    }
   ],
   "source": "https://github.com/giamat13/screen-time-track",
-  "pushed": "2026-12-20T13:59:21Z"
+  "pushed": "2026-12-20T13:59:21Z",
+  "created": "2026-06-18T15:59:44Z"
  },
  {
   "name": "tHe-worst-game-in-the-world",
   "title": "tHe worst game in the world",
   "description": "The worst game in the world: a single-file browser game, intentionally terrible.",
   "language": "HTML",
+  "categories": [
+   "games"
+  ],
   "site": "https://wurst-geme-lul.somevirushosing-site.tamat.giamat13.com",
   "download": "https://github.com/giamatamat2013/tHe-worst-game-in-the-world/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamatamat2013/tHe-worst-game-in-the-world",
-  "pushed": "2026-12-20T06:34:58Z"
+  "pushed": "2026-12-20T06:34:58Z",
+  "created": "2025-11-22T14:36:13Z",
+  "thumb": "thumbs/tHe-worst-game-in-the-world.png?v=1797748498000-5"
  },
  {
   "name": "x-explaind",
   "title": "x explaind",
   "description": "16 visual, interactive explainers of how things work: CPU, GPU, memory, networks, GPS, black holes, rainbows and more.",
   "language": "HTML",
+  "categories": [
+   "study"
+  ],
   "site": "https://explain.giamat13.com",
   "download": "https://github.com/giamat13/x-explaind/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/x-explaind",
-  "pushed": "2026-12-19T19:24:42Z"
+  "pushed": "2026-12-19T19:24:42Z",
+  "created": "2026-09-29T16:05:57Z",
+  "thumb": "thumbs/x-explaind.png?v=1797708282000-5"
  },
  {
   "name": "Warp-for-garmin",
   "title": "Warp for garmin",
   "description": "",
   "language": "Monkey C",
+  "categories": [
+   "garmin"
+  ],
   "site": "https://apps.garmin.com/apps/94f228ea-ffbc-4b1c-8e92-7d6d8568280b",
   "download": "https://github.com/giamatamat2013/Warp-for-garmin/releases/download/v13.4/Warp-v13.4-sideload.zip",
   "release": true,
@@ -119,24 +164,34 @@
    }
   ],
   "source": "https://github.com/giamatamat2013/Warp-for-garmin",
-  "pushed": "2026-12-19T15:03:56Z"
+  "pushed": "2026-12-19T15:03:56Z",
+  "created": "2026-09-08T17:46:37Z",
+  "thumb": "thumbs/Warp-for-garmin.png?v=1797692636000-5"
  },
  {
   "name": "our-songs-notes",
   "title": "our songs notes",
   "description": "Hebrew songbook: read, play, transpose and export sheet music (PDF/MIDI) for piano, trumpet and alto sax",
   "language": "HTML",
+  "categories": [
+   "study"
+  ],
   "site": "https://songs.tamat.giamat13.com",
   "download": "https://github.com/giamatamat2013/our-songs-notes/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamatamat2013/our-songs-notes",
-  "pushed": "2026-12-19T13:15:38Z"
+  "pushed": "2026-12-19T13:15:38Z",
+  "created": "2026-12-19T13:08:44Z",
+  "thumb": "thumbs/our-songs-notes.png?v=1797686138000-5"
  },
  {
   "name": "last-ember",
   "title": "last ember",
   "description": "Last Ember - first-person Ice Age survival game (Unity 6 URP, Blender)",
   "language": "C#",
+  "categories": [
+   "games"
+  ],
   "site": "https://lastember.giamat13.com",
   "download": "https://github.com/giamat13/last-ember/releases/download/v0.3.2.1/LastEmber-v0.3.2.1-mac.zip",
   "release": true,
@@ -151,167 +206,250 @@
    }
   ],
   "source": "https://github.com/giamat13/last-ember",
-  "pushed": "2026-12-19T13:15:10Z"
+  "pushed": "2026-12-19T13:15:10Z",
+  "created": "2026-11-27T17:42:20Z",
+  "thumb": "thumbs/last-ember.png?v=1797686110000-5",
+  "multiplayer": true
  },
  {
   "name": "towerbridge-sim",
   "title": "towerbridge sim",
   "description": "Bridge Master: a Tower Bridge simulation game where you keep the steam-hydraulic machinery running (Victorian and modern eras).",
   "language": "HTML",
+  "categories": [
+   "games"
+  ],
   "site": "https://towerbridge.giamat13.com",
   "download": "https://github.com/giamat13/towerbridge-sim/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/towerbridge-sim",
-  "pushed": "2026-12-19T12:58:08Z"
+  "pushed": "2026-12-19T12:58:08Z",
+  "created": "2026-09-26T08:23:22Z",
+  "thumb": "thumbs/towerbridge-sim.png?v=1797685088000-5"
  },
  {
   "name": "HackerTyper2.0",
   "title": "HackerTyper2.0",
   "description": "Fake hacker OS simulator (CYBER NEXUS): cinematic code typing, simulated hacking apps and secret shortcuts. Everything is simulated.",
   "language": "JavaScript",
+  "categories": [
+   "games"
+  ],
   "site": "https://hackertyper.giamat13.com",
   "download": "https://github.com/giamat13/HackerTyper2.0/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/HackerTyper2.0",
-  "pushed": "2026-12-19T12:57:29Z"
+  "pushed": "2026-12-19T12:57:29Z",
+  "featured": true,
+  "created": "2025-12-08T14:44:41Z",
+  "thumb": "thumbs/HackerTyper2.0.png?v=1797685049000-5"
  },
  {
   "name": "triplan",
   "title": "triplan",
   "description": "Collaborative trip planner with live sync, AI-assisted ideas and offline support",
   "language": "HTML",
+  "categories": [
+   "ai",
+   "web"
+  ],
   "site": "https://triplan.giamat13.com",
   "download": "https://github.com/giamat13/triplan/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/triplan",
-  "pushed": "2026-12-19T08:04:10Z"
+  "pushed": "2026-12-19T08:04:10Z",
+  "created": "2026-07-10T20:31:48Z",
+  "thumb": "thumbs/triplan.png?v=1797667450000-5"
  },
  {
   "name": "Kidlearn",
   "title": "Kidlearn",
   "description": "Hebrew learning games for kids: math, letters, memory and more, with cloud-saved progress.",
   "language": "HTML",
+  "categories": [
+   "games",
+   "study"
+  ],
   "site": "https://kidlearn.giamat13.com",
   "download": "https://github.com/giamat13/Kidlearn/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/Kidlearn",
-  "pushed": "2026-12-19T07:43:28Z"
+  "pushed": "2026-12-19T07:43:28Z",
+  "featured": true,
+  "created": "2025-10-30T19:29:16Z",
+  "thumb": "thumbs/Kidlearn.png?v=1797666208000-5"
  },
  {
   "name": "chef-world",
   "title": "chef world",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "other"
+  ],
   "site": "https://chef.giamat13.com",
   "download": "https://github.com/giamat13/chef-world/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/chef-world",
-  "pushed": "2026-12-19T07:38:44Z"
+  "pushed": "2026-12-19T07:38:44Z",
+  "created": "2026-09-09T18:44:06Z",
+  "thumb": "thumbs/chef-world.png?v=1797665924000-5"
  },
  {
   "name": "homework-easy-times",
   "title": "homework easy times",
   "description": "Hebrew homework, tasks and exams manager for students",
   "language": "JavaScript",
+  "categories": [
+   "study",
+   "web"
+  ],
   "site": "https://homework.giamat13.com",
   "download": "https://github.com/giamat13/homework-easy-times/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/homework-easy-times",
-  "pushed": "2026-12-18T19:36:31Z"
+  "pushed": "2026-12-18T19:36:31Z",
+  "featured": true,
+  "created": "2025-10-28T10:55:37Z",
+  "thumb": "thumbs/homework-easy-times.png?v=1797622591000-5"
  },
  {
   "name": "space-game",
   "title": "space game",
   "description": "",
   "language": "JavaScript",
+  "categories": [
+   "games"
+  ],
   "site": "https://spacegame.giamat13.com/",
   "download": "https://github.com/giamat13/space-game/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/space-game",
-  "pushed": "2026-12-18T19:01:59Z"
+  "pushed": "2026-12-18T19:01:59Z",
+  "featured": true,
+  "created": "2026-01-23T07:13:24Z",
+  "thumb": "https://raw.githubusercontent.com/giamat13/space-game/HEAD/assets/thumbnail.png",
+  "art": "https://raw.githubusercontent.com/giamat13/space-game/HEAD/assets/thumbnail.png"
  },
  {
   "name": "flight-sim",
   "title": "flight sim",
   "description": "Browser flight simulator with real-world terrain, buildings and live traffic (Three.js)",
   "language": "HTML",
+  "categories": [
+   "games"
+  ],
   "site": "https://flightsim.giamat13.com",
   "download": "https://github.com/giamat13/flight-sim/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/flight-sim",
-  "pushed": "2026-12-18T18:50:22Z"
+  "pushed": "2026-12-18T18:50:22Z",
+  "created": "2026-06-22T09:04:39Z",
+  "thumb": "thumbs/flight-sim.png?v=1797619822000-5",
+  "multiplayer": true
  },
  {
   "name": "learnote",
   "title": "learnote",
   "description": "Free offline web app for learning to read music notes (bass & treble clef) with Hebrew note names",
   "language": "JavaScript",
+  "categories": [
+   "study"
+  ],
   "site": "https://learnote.giamat13.com",
   "download": "https://github.com/giamat13/learnote/archive/refs/heads/master.zip",
   "release": false,
   "source": "https://github.com/giamat13/learnote",
-  "pushed": "2026-12-18T18:17:37Z"
+  "pushed": "2026-12-18T18:17:37Z",
+  "created": "2026-11-19T17:57:27Z",
+  "thumb": "thumbs/learnote.png?v=1797617857000-5"
  },
  {
   "name": "code-req",
   "title": "code req",
   "description": "",
   "language": "JavaScript",
+  "categories": [
+   "other"
+  ],
   "site": "https://giamat13.github.io/code-req/",
   "download": "https://github.com/giamat13/code-req/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/code-req",
-  "pushed": "2026-12-16T02:45:14Z"
+  "pushed": "2026-12-16T02:45:14Z",
+  "created": "2026-10-21T11:01:13Z",
+  "thumb": "thumbs/code-req.png?v=1797389114000-5"
  },
  {
   "name": "monkeyC-design-skill",
   "title": "monkeyC design skill",
   "description": "",
   "language": "Monkey C",
+  "categories": [
+   "garmin",
+   "claude"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/monkeyC-design-skill/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/monkeyC-design-skill",
-  "pushed": "2026-12-13T13:32:38Z"
+  "pushed": "2026-12-13T13:32:38Z",
+  "created": "2026-12-13T13:16:08Z"
  },
  {
   "name": "gamepad-for-vscode",
   "title": "gamepad for vscode",
   "description": "Use an Xbox gamepad in VS Code: Git, run code, quick messages to Claude Code (Windows)",
   "language": "JavaScript",
+  "categories": [
+   "claude",
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/gamepad-for-vscode/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/gamepad-for-vscode",
-  "pushed": "2026-12-12T18:24:35Z"
+  "pushed": "2026-12-12T18:24:35Z",
+  "created": "2026-12-12T18:22:23Z"
  },
  {
   "name": "wrapped-anything-claude",
   "title": "wrapped anything claude",
   "description": "",
   "language": "",
+  "categories": [
+   "claude"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/wrapped-anything-claude/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/wrapped-anything-claude",
-  "pushed": "2026-12-12T16:49:05Z"
+  "pushed": "2026-12-12T16:49:05Z",
+  "created": "2026-12-12T16:48:13Z"
  },
  {
   "name": "search-in-pi",
   "title": "search in pi",
   "description": "",
   "language": "Python",
+  "categories": [
+   "other"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/search-in-pi/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/search-in-pi",
-  "pushed": "2026-12-12T11:23:45Z"
+  "pushed": "2026-12-12T11:23:45Z",
+  "created": "2026-05-14T13:56:01Z"
  },
  {
   "name": "Vortex-spinning-top",
   "title": "Vortex spinning top",
   "description": "Vortex: a 3D-printable PLA spinning top, shape-optimised with a 6-DOF physics simulation and evolution",
   "language": "Python",
+  "categories": [
+   "3d"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/Vortex-spinning-top/releases/download/V2/Vortex_V2.3mf",
   "release": true,
@@ -358,35 +496,48 @@
    }
   ],
   "source": "https://github.com/giamat13/Vortex-spinning-top",
-  "pushed": "2026-12-11T16:31:43Z"
+  "pushed": "2026-12-11T16:31:43Z",
+  "created": "2026-12-06T19:39:40Z"
  },
  {
   "name": "whanrain",
   "title": "whanrain",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "other"
+  ],
   "site": "https://giamat13.github.io/whanrain/",
   "download": "https://github.com/giamat13/whanrain/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/whanrain",
-  "pushed": "2026-12-06T15:36:50Z"
+  "pushed": "2026-12-06T15:36:50Z",
+  "created": "2026-12-06T11:57:10Z",
+  "thumb": "thumbs/whanrain.png?v=1796571410000-5"
  },
  {
   "name": "etibox",
   "title": "etibox",
   "description": "",
   "language": "Python",
+  "categories": [
+   "3d"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/etibox/archive/refs/heads/master.zip",
   "release": false,
   "source": "https://github.com/giamat13/etibox",
-  "pushed": "2026-12-05T15:08:41Z"
+  "pushed": "2026-12-05T15:08:41Z",
+  "created": "2026-11-19T12:04:34Z"
  },
  {
   "name": "agent-dashboard",
   "title": "agent dashboard",
   "description": "",
   "language": "JavaScript",
+  "categories": [
+   "claude"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/agent-dashboard/releases/download/v0.5.1/agent-dashboard-0.5.1.vsix",
   "release": true,
@@ -401,13 +552,17 @@
    }
   ],
   "source": "https://github.com/giamat13/agent-dashboard",
-  "pushed": "2026-12-03T17:22:04Z"
+  "pushed": "2026-12-03T17:22:04Z",
+  "created": "2026-11-05T18:48:55Z"
  },
  {
   "name": "ATF",
   "title": "ATF",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "other"
+  ],
   "site": null,
   "download": "https://github.com/giamatamat2013/ATF/releases/download/v1.3.0/atf-1.3.0-windows-x64.zip",
   "release": true,
@@ -422,200 +577,280 @@
    }
   ],
   "source": "https://github.com/giamatamat2013/ATF",
-  "pushed": "2026-11-29T08:48:14Z"
+  "pushed": "2026-11-29T08:48:14Z",
+  "created": "2026-10-27T10:32:56Z"
  },
  {
   "name": "realistic-minecraft-xray",
   "title": "realistic minecraft xray",
   "description": "",
   "language": "Python",
+  "categories": [
+   "minecraft"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/realistic-minecraft-xray/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/realistic-minecraft-xray",
-  "pushed": "2026-11-26T21:31:18Z"
+  "pushed": "2026-11-26T21:31:18Z",
+  "created": "2026-11-26T10:45:06Z"
  },
  {
   "name": "chess-set-physics",
   "title": "chess set physics",
   "description": "",
   "language": "Python",
+  "categories": [
+   "games",
+   "3d"
+  ],
   "site": null,
   "download": "https://github.com/giamatamat2013/chess-set-physics/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamatamat2013/chess-set-physics",
-  "pushed": "2026-11-21T07:15:17Z"
+  "pushed": "2026-11-21T07:15:17Z",
+  "created": "2026-11-14T17:23:24Z"
  },
  {
   "name": "commitpush-mod",
   "title": "commitpush mod",
   "description": "",
   "language": "TypeScript",
+  "categories": [
+   "claude"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/commitpush-mod/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/commitpush-mod",
-  "pushed": "2026-11-19T13:23:15Z"
+  "pushed": "2026-11-19T13:23:15Z",
+  "created": "2026-11-19T12:14:29Z"
  },
  {
   "name": "claude-translate-mod",
   "title": "claude translate mod",
   "description": "Claude Code mod: write in Hebrew, prompts are translated to English before reaching Claude",
   "language": "TypeScript",
+  "categories": [
+   "claude"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/claude-translate-mod/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/claude-translate-mod",
-  "pushed": "2026-11-17T14:16:37Z"
+  "pushed": "2026-11-17T14:16:37Z",
+  "created": "2026-11-17T10:50:58Z"
  },
  {
   "name": "preprompt-claude-mod",
   "title": "preprompt claude mod",
   "description": "",
   "language": "TypeScript",
+  "categories": [
+   "claude"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/preprompt-claude-mod/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/preprompt-claude-mod",
-  "pushed": "2026-11-17T06:52:55Z"
+  "pushed": "2026-11-17T06:52:55Z",
+  "created": "2026-11-12T15:30:42Z"
  },
  {
   "name": "spotify-wrapped-style-stats-claude-skill",
   "title": "spotify wrapped style stats claude skill",
   "description": "",
   "language": "",
+  "categories": [
+   "claude"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/spotify-wrapped-style-stats-claude-skill/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/spotify-wrapped-style-stats-claude-skill",
-  "pushed": "2026-11-14T08:20:42Z"
+  "pushed": "2026-11-14T08:20:42Z",
+  "created": "2026-11-14T07:19:23Z"
  },
  {
   "name": "desktop-pet",
   "title": "desktop pet",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/desktop-pet/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/desktop-pet",
-  "pushed": "2026-11-12T20:49:59Z"
+  "pushed": "2026-11-12T20:49:59Z",
+  "created": "2026-07-22T09:53:38Z"
  },
  {
   "name": "steam-deals",
   "title": "steam deals",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "web"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/steam-deals/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/steam-deals",
-  "pushed": "2026-11-12T19:31:43Z"
+  "pushed": "2026-11-12T19:31:43Z",
+  "created": "2026-11-12T19:31:09Z"
  },
  {
   "name": "claude-talk",
   "title": "claude talk",
   "description": "",
   "language": "JavaScript",
+  "categories": [
+   "claude"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/claude-talk/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/claude-talk",
-  "pushed": "2026-11-12T15:58:51Z"
+  "pushed": "2026-11-12T15:58:51Z",
+  "created": "2026-10-11T13:16:46Z"
  },
  {
   "name": "chess-set-ai",
   "title": "chess set ai",
   "description": "",
   "language": "Python",
+  "categories": [
+   "games",
+   "ai",
+   "3d"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/chess-set-ai/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/chess-set-ai",
-  "pushed": "2026-11-11T14:37:02Z"
+  "pushed": "2026-11-11T14:37:02Z",
+  "created": "2026-11-06T21:32:20Z"
  },
  {
   "name": "chess-set-naama",
   "title": "chess set naama",
   "description": "",
   "language": "Python",
+  "categories": [
+   "games",
+   "3d"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/chess-set-naama/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/chess-set-naama",
-  "pushed": "2026-11-10T06:35:20Z"
+  "pushed": "2026-11-10T06:35:20Z",
+  "created": "2026-11-07T07:11:05Z"
  },
  {
   "name": "ai-cost-per-task-charts",
   "title": "ai cost per task charts",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "ai"
+  ],
   "site": "https://giamat13.github.io/ai-cost-per-task-charts/",
   "download": "https://github.com/giamat13/ai-cost-per-task-charts/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/ai-cost-per-task-charts",
-  "pushed": "2026-11-09T20:00:33Z"
+  "pushed": "2026-11-09T20:00:33Z",
+  "created": "2026-11-09T20:00:27Z",
+  "thumb": "thumbs/ai-cost-per-task-charts.png?v=1794254433000-5"
  },
  {
   "name": "bambu-widget",
   "title": "bambu widget",
   "description": "",
   "language": "Python",
+  "categories": [
+   "pc",
+   "3d"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/bambu-widget/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/bambu-widget",
-  "pushed": "2026-11-08T13:36:13Z"
+  "pushed": "2026-11-08T13:36:13Z",
+  "created": "2026-11-08T13:36:08Z"
  },
  {
   "name": "lie-detector4garmin",
   "title": "lie detector4garmin",
   "description": "",
   "language": "Monkey C",
+  "categories": [
+   "garmin"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/lie-detector4garmin/archive/refs/heads/master.zip",
   "release": false,
   "source": "https://github.com/giamat13/lie-detector4garmin",
-  "pushed": "2026-11-07T10:50:39Z"
+  "pushed": "2026-11-07T10:50:39Z",
+  "created": "2026-11-07T10:04:34Z"
  },
  {
   "name": "chess-set-template",
   "title": "chess set template",
   "description": "",
   "language": "Python",
+  "categories": [
+   "games",
+   "3d"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/chess-set-template/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/chess-set-template",
-  "pushed": "2026-11-07T07:10:10Z"
+  "pushed": "2026-11-07T07:10:10Z",
+  "created": "2026-11-07T07:10:04Z"
  },
  {
   "name": "calc-for-garmin",
   "title": "calc for garmin",
   "description": "",
   "language": "Monkey C",
+  "categories": [
+   "garmin"
+  ],
   "site": "https://giamat13.github.io/calc-for-garmin/",
   "download": "https://github.com/giamat13/calc-for-garmin/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/calc-for-garmin",
-  "pushed": "2026-11-06T20:04:39Z"
+  "pushed": "2026-11-06T20:04:39Z",
+  "created": "2026-09-08T12:32:45Z",
+  "thumb": "thumbs/calc-for-garmin.png?v=1793995479000-5"
  },
  {
   "name": "gh-release-skill",
   "title": "gh release skill",
   "description": "",
   "language": "Python",
+  "categories": [
+   "claude"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/gh-release-skill/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/gh-release-skill",
-  "pushed": "2026-11-05T21:31:13Z"
+  "pushed": "2026-11-05T21:31:13Z",
+  "created": "2026-10-27T06:31:45Z"
  },
  {
   "name": "photag",
   "title": "photag",
   "description": "",
   "language": "Python",
+  "categories": [
+   "pc"
+  ],
   "site": "https://giamat13.github.io/photag/",
   "download": "https://github.com/giamat13/photag/releases/download/v26.0.1/photag-26.0.1-linux-x64.tar.gz",
   "release": true,
@@ -658,101 +893,142 @@
    }
   ],
   "source": "https://github.com/giamat13/photag",
-  "pushed": "2026-11-05T19:57:03Z"
+  "pushed": "2026-11-05T19:57:03Z",
+  "created": "2026-05-14T19:34:36Z",
+  "thumb": "thumbs/photag.png?v=1793908623000-5"
  },
  {
   "name": "claude-business-sim",
   "title": "claude business sim",
   "description": "",
   "language": "Python",
+  "categories": [
+   "games",
+   "ai"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/claude-business-sim/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/claude-business-sim",
-  "pushed": "2026-11-05T15:44:17Z"
+  "pushed": "2026-11-05T15:44:17Z",
+  "created": "2026-11-05T14:46:24Z"
  },
  {
   "name": "mind-galaxy",
   "title": "mind galaxy",
   "description": "",
   "language": "JavaScript",
+  "categories": [
+   "claude",
+   "ai"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/mind-galaxy/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/mind-galaxy",
-  "pushed": "2026-11-03T17:46:45Z"
+  "pushed": "2026-11-03T17:46:45Z",
+  "created": "2026-11-03T16:53:33Z"
  },
  {
   "name": "create-connector-skill",
   "title": "create connector skill",
   "description": "",
   "language": "TypeScript",
+  "categories": [
+   "claude"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/create-connector-skill/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/create-connector-skill",
-  "pushed": "2026-11-03T15:59:17Z"
+  "pushed": "2026-11-03T15:59:17Z",
+  "created": "2026-11-03T13:02:07Z"
  },
  {
   "name": "more-easter-eggs4google",
   "title": "more easter eggs4google",
   "description": "",
   "language": "JavaScript",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/more-easter-eggs4google/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/more-easter-eggs4google",
-  "pushed": "2026-11-03T13:19:11Z"
+  "pushed": "2026-11-03T13:19:11Z",
+  "created": "2026-11-03T13:03:24Z"
  },
  {
   "name": "HP-librery",
   "title": "HP librery",
   "description": "",
   "language": "TypeScript",
+  "categories": [
+   "hp",
+   "claude"
+  ],
   "site": "https://giamat13.github.io/HP-librery/",
   "download": "https://github.com/giamat13/HP-librery/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/HP-librery",
-  "pushed": "2026-11-02T14:14:52Z"
+  "pushed": "2026-11-02T14:14:52Z",
+  "created": "2026-09-18T19:49:18Z",
+  "thumb": "thumbs/HP-librery.png?v=1793628892000-5"
  },
  {
   "name": "map2globe2",
   "title": "map2globe2",
   "description": "",
   "language": "JavaScript",
+  "categories": [
+   "3d"
+  ],
   "site": "https://giamatamat2013.github.io/map2globe2/",
   "download": "https://github.com/giamatamat2013/map2globe2/archive/refs/heads/master.zip",
   "release": false,
   "source": "https://github.com/giamatamat2013/map2globe2",
-  "pushed": "2026-10-30T08:02:09Z"
+  "pushed": "2026-10-30T08:02:09Z",
+  "created": "2026-10-30T08:02:03Z"
  },
  {
   "name": "i-am-not-an-iphone",
   "title": "i am not an iphone",
   "description": "",
   "language": "JavaScript",
+  "categories": [
+   "other"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/i-am-not-an-iphone/archive/refs/heads/master.zip",
   "release": false,
   "source": "https://github.com/giamat13/i-am-not-an-iphone",
-  "pushed": "2026-10-29T10:29:50Z"
+  "pushed": "2026-10-29T10:29:50Z",
+  "created": "2026-10-29T10:29:43Z"
  },
  {
   "name": "clone-orchestrator",
   "title": "clone orchestrator",
   "description": "",
   "language": "PowerShell",
+  "categories": [
+   "claude"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/clone-orchestrator/archive/refs/heads/master.zip",
   "release": false,
   "source": "https://github.com/giamat13/clone-orchestrator",
-  "pushed": "2026-10-29T06:31:49Z"
+  "pushed": "2026-10-29T06:31:49Z",
+  "created": "2026-10-28T13:07:30Z"
  },
  {
   "name": "handy",
   "title": "handy",
   "description": "",
   "language": "Python",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/handy/releases/download/v2.6.0/Handy2-2.6.0-linux-nuitka.tar.gz",
   "release": true,
@@ -791,13 +1067,17 @@
    }
   ],
   "source": "https://github.com/giamat13/handy",
-  "pushed": "2026-10-27T12:13:42Z"
+  "pushed": "2026-10-27T12:13:42Z",
+  "created": "2026-04-23T15:59:37Z"
  },
  {
   "name": "runsearch",
   "title": "runsearch",
   "description": "",
   "language": "JavaScript",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/runsearch/releases/download/v1.0.0/latest.yml",
   "release": true,
@@ -820,13 +1100,17 @@
    }
   ],
   "source": "https://github.com/giamat13/runsearch",
-  "pushed": "2026-10-27T09:00:42Z"
+  "pushed": "2026-10-27T09:00:42Z",
+  "created": "2026-10-26T13:50:36Z"
  },
  {
   "name": "better-xbox-mode",
   "title": "better xbox mode",
   "description": "",
   "language": "Python",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/better-xbox-mode/releases/download/v1.0.0/latest.yml",
   "release": true,
@@ -849,178 +1133,248 @@
    }
   ],
   "source": "https://github.com/giamat13/better-xbox-mode",
-  "pushed": "2026-10-27T07:09:55Z"
+  "pushed": "2026-10-27T07:09:55Z",
+  "created": "2026-10-22T17:34:52Z"
  },
  {
   "name": "wait-rest",
   "title": "wait rest",
   "description": "",
   "language": "TypeScript",
+  "categories": [
+   "claude"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/wait-rest/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/wait-rest",
-  "pushed": "2026-10-25T05:15:45Z"
+  "pushed": "2026-10-25T05:15:45Z",
+  "created": "2026-10-25T05:15:40Z"
  },
  {
   "name": "context-dashboard-claude",
   "title": "context dashboard claude",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "claude"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/context-dashboard-claude/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/context-dashboard-claude",
-  "pushed": "2026-10-24T17:07:08Z"
+  "pushed": "2026-10-24T17:07:08Z",
+  "created": "2026-10-24T17:06:26Z"
  },
  {
   "name": "turnfall",
   "title": "turnfall",
   "description": "",
   "language": "Kotlin",
+  "categories": [
+   "games"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/turnfall/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/turnfall",
-  "pushed": "2026-10-22T04:45:48Z"
+  "pushed": "2026-10-22T04:45:48Z",
+  "created": "2026-10-20T17:55:43Z"
  },
  {
   "name": "Automatic-perfect-circle",
   "title": "Automatic perfect circle",
   "description": "",
   "language": "Python",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/Automatic-perfect-circle/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/Automatic-perfect-circle",
-  "pushed": "2026-10-20T16:58:12Z"
+  "pushed": "2026-10-20T16:58:12Z",
+  "created": "2026-10-20T16:58:06Z"
  },
  {
   "name": "bg-cmd-for-claude",
   "title": "bg cmd for claude",
   "description": "",
   "language": "",
+  "categories": [
+   "claude",
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/bg-cmd-for-claude/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/bg-cmd-for-claude",
-  "pushed": "2026-10-17T14:41:41Z"
+  "pushed": "2026-10-17T14:41:41Z",
+  "created": "2026-10-08T16:16:52Z"
  },
  {
   "name": "Ytdlp-ui",
   "title": "Ytdlp ui",
   "description": "",
   "language": "Python",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/Ytdlp-ui/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/Ytdlp-ui",
-  "pushed": "2026-10-15T11:50:43Z"
+  "pushed": "2026-10-15T11:50:43Z",
+  "created": "2026-10-15T11:50:37Z"
  },
  {
   "name": "semantle-word-hunter",
   "title": "semantle word hunter",
   "description": "",
   "language": "Python",
+  "categories": [
+   "ai"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/semantle-word-hunter/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/semantle-word-hunter",
-  "pushed": "2026-10-13T15:49:51Z"
+  "pushed": "2026-10-13T15:49:51Z",
+  "created": "2026-10-04T05:19:03Z"
  },
  {
   "name": "ollama-chat",
   "title": "ollama chat",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "ai"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/ollama-chat/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/ollama-chat",
-  "pushed": "2026-10-13T14:49:29Z"
+  "pushed": "2026-10-13T14:49:29Z",
+  "created": "2026-10-13T14:49:22Z"
  },
  {
   "name": "giamat13ai",
   "title": "giamat13ai",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "other"
+  ],
   "site": "https://www.youtube.com/channel/UCivTlOWrNTFCjgcFIKXkLKA/",
   "download": "https://github.com/giamat13/giamat13ai/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/giamat13ai",
-  "pushed": "2026-10-12T17:45:45Z"
+  "pushed": "2026-10-12T17:45:45Z",
+  "created": "2026-09-30T18:25:07Z",
+  "thumb": "thumbs/giamat13ai.png?v=1791827145000-5"
  },
  {
   "name": "quantum-alarm",
   "title": "quantum alarm",
   "description": "",
   "language": "Monkey C",
+  "categories": [
+   "garmin"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/quantum-alarm/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/quantum-alarm",
-  "pushed": "2026-10-11T12:18:14Z"
+  "pushed": "2026-10-11T12:18:14Z",
+  "created": "2026-10-11T11:59:50Z"
  },
  {
   "name": "blocky13",
   "title": "blocky13",
   "description": "",
   "language": "Java",
+  "categories": [
+   "minecraft"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/blocky13/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/blocky13",
-  "pushed": "2026-09-30T15:32:15Z"
+  "pushed": "2026-09-30T15:32:15Z",
+  "created": "2026-06-05T11:40:33Z"
  },
  {
   "name": "camman18-scripter",
   "title": "camman18 scripter",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "other"
+  ],
   "site": "https://giamat13.github.io/camman18-scripter/",
   "download": "https://github.com/giamat13/camman18-scripter/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/camman18-scripter",
-  "pushed": "2026-09-22T10:59:15Z"
+  "pushed": "2026-09-22T10:59:15Z",
+  "created": "2026-09-22T10:58:53Z",
+  "thumb": "thumbs/camman18-scripter.png?v=1790074755000-5"
  },
  {
   "name": "HP-spells-sim",
   "title": "HP spells sim",
   "description": "",
   "language": "JavaScript",
+  "categories": [
+   "games",
+   "hp"
+  ],
   "site": "https://giamat13.github.io/HP-spells-sim/",
   "download": "https://github.com/giamat13/HP-spells-sim/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/HP-spells-sim",
-  "pushed": "2026-09-19T11:11:03Z"
+  "pushed": "2026-09-19T11:11:03Z",
+  "created": "2026-07-16T18:27:15Z",
+  "thumb": "thumbs/HP-spells-sim.png?v=1789816263000-5"
  },
  {
   "name": "info-keeper-for-garmin",
   "title": "info keeper for garmin",
   "description": "",
   "language": "Monkey C",
+  "categories": [
+   "garmin"
+  ],
   "site": "https://giamat13.github.io/info-keeper-for-garmin/",
   "download": "https://github.com/giamat13/info-keeper-for-garmin/archive/refs/heads/master.zip",
   "release": false,
   "source": "https://github.com/giamat13/info-keeper-for-garmin",
-  "pushed": "2026-09-18T16:51:54Z"
+  "pushed": "2026-09-18T16:51:54Z",
+  "created": "2026-09-08T16:24:00Z",
+  "thumb": "thumbs/info-keeper-for-garmin.png?v=1789750314000-5"
  },
  {
   "name": "Charging-screen",
   "title": "Charging screen",
   "description": "",
   "language": "Monkey C",
+  "categories": [
+   "garmin"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/Charging-screen/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/Charging-screen",
-  "pushed": "2026-09-18T13:24:19Z"
+  "pushed": "2026-09-18T13:24:19Z",
+  "created": "2026-09-07T17:28:27Z"
  },
  {
   "name": "I-PC",
   "title": "I PC",
   "description": "",
   "language": "Python",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/I-PC/releases/download/v0.1/tofeset-machshev.exe",
   "release": true,
@@ -1031,123 +1385,172 @@
    }
   ],
   "source": "https://github.com/giamat13/I-PC",
-  "pushed": "2026-09-17T18:14:26Z"
+  "pushed": "2026-09-17T18:14:26Z",
+  "created": "2026-04-16T07:53:19Z"
  },
  {
   "name": "Weather-for-garmin",
   "title": "Weather for garmin",
   "description": "",
   "language": "Monkey C",
+  "categories": [
+   "garmin"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/Weather-for-garmin/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/Weather-for-garmin",
-  "pushed": "2026-09-16T19:02:41Z"
+  "pushed": "2026-09-16T19:02:41Z",
+  "created": "2026-09-13T15:24:38Z"
  },
  {
   "name": "Giamat13-claude-skill",
   "title": "Giamat13 claude skill",
   "description": "",
   "language": "JavaScript",
+  "categories": [
+   "claude"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/Giamat13-claude-skill/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/Giamat13-claude-skill",
-  "pushed": "2026-09-15T16:34:52Z"
+  "pushed": "2026-09-15T16:34:52Z",
+  "created": "2026-07-26T19:26:13Z"
  },
  {
   "name": "100RAMoptimal",
   "title": "100RAMoptimal",
   "description": "",
   "language": "Python",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/100RAMoptimal/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/100RAMoptimal",
-  "pushed": "2026-09-15T13:01:00Z"
+  "pushed": "2026-09-15T13:01:00Z",
+  "created": "2026-07-19T10:12:51Z"
  },
  {
   "name": "School-timetable",
   "title": "School timetable",
   "description": "",
   "language": "Monkey C",
+  "categories": [
+   "garmin",
+   "study"
+  ],
   "site": "https://giamat13.github.io/School-timetable/",
   "download": "https://github.com/giamat13/School-timetable/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/School-timetable",
-  "pushed": "2026-09-13T18:52:06Z"
+  "pushed": "2026-09-13T18:52:06Z",
+  "created": "2026-09-07T19:40:23Z",
+  "thumb": "thumbs/School-timetable.png?v=1789325526000-5"
  },
  {
   "name": "Minerva",
   "title": "Minerva",
   "description": "",
   "language": "Python",
+  "categories": [
+   "ai"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/Minerva/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/Minerva",
-  "pushed": "2026-09-11T21:23:11Z"
+  "pushed": "2026-09-11T21:23:11Z",
+  "created": "2026-08-17T07:00:10Z"
  },
  {
   "name": "lucid-dream-generator",
   "title": "lucid dream generator",
   "description": "",
   "language": "Monkey C",
+  "categories": [
+   "garmin"
+  ],
   "site": null,
   "download": "https://github.com/giamatamat2013/lucid-dream-generator/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamatamat2013/lucid-dream-generator",
-  "pushed": "2026-09-11T13:15:16Z"
+  "pushed": "2026-09-11T13:15:16Z",
+  "created": "2026-09-06T17:46:31Z"
  },
  {
   "name": "Parkour",
   "title": "Parkour",
   "description": "",
   "language": "Monkey C",
+  "categories": [
+   "games",
+   "garmin"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/Parkour/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/Parkour",
-  "pushed": "2026-09-08T18:21:57Z"
+  "pushed": "2026-09-08T18:21:57Z",
+  "created": "2026-09-05T13:59:29Z"
  },
  {
   "name": "stair-challenge-garmin",
   "title": "stair challenge garmin",
   "description": "",
   "language": "Monkey C",
+  "categories": [
+   "garmin"
+  ],
   "site": null,
   "download": "https://github.com/giamatamat2013/stair-challenge-garmin/archive/refs/heads/master.zip",
   "release": false,
   "source": "https://github.com/giamatamat2013/stair-challenge-garmin",
-  "pushed": "2026-09-08T18:19:06Z"
+  "pushed": "2026-09-08T18:19:06Z",
+  "created": "2026-08-28T15:29:11Z"
  },
  {
   "name": "pong-for-garmin",
   "title": "pong for garmin",
   "description": "",
   "language": "Monkey C",
+  "categories": [
+   "games",
+   "garmin"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/pong-for-garmin/archive/refs/heads/master.zip",
   "release": false,
   "source": "https://github.com/giamat13/pong-for-garmin",
-  "pushed": "2026-09-08T17:22:17Z"
+  "pushed": "2026-09-08T17:22:17Z",
+  "created": "2026-09-08T17:22:13Z"
  },
  {
   "name": "town",
   "title": "town",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "games"
+  ],
   "site": "https://giamat13.github.io/town/",
   "download": "https://github.com/giamat13/town/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/town",
-  "pushed": "2026-09-06T12:17:56Z"
+  "pushed": "2026-09-06T12:17:56Z",
+  "created": "2026-09-06T05:16:15Z",
+  "thumb": "thumbs/town.png?v=1788697076000-5"
  },
  {
   "name": "steps-reminder-for-garmin",
   "title": "steps reminder for garmin",
   "description": "",
   "language": "Monkey C",
+  "categories": [
+   "garmin"
+  ],
   "site": "https://apps.garmin.com/he-IL/apps/4314798e-5330-46d2-82e5-888d27d18a8c",
   "download": "https://github.com/giamat13/steps-reminder-for-garmin/releases/download/v1.5.0/stepsreminder.iq",
   "release": true,
@@ -1158,222 +1561,314 @@
    }
   ],
   "source": "https://github.com/giamat13/steps-reminder-for-garmin",
-  "pushed": "2026-09-05T15:40:41Z"
+  "pushed": "2026-09-05T15:40:41Z",
+  "created": "2026-02-15T14:01:16Z",
+  "thumb": "thumbs/steps-reminder-for-garmin.png?v=1788622841000-5"
  },
  {
   "name": "food-piramide",
   "title": "food piramide",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "study"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/food-piramide/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/food-piramide",
-  "pushed": "2026-09-04T18:10:03Z"
+  "pushed": "2026-09-04T18:10:03Z",
+  "created": "2026-09-04T17:51:47Z"
  },
  {
   "name": "life-sim",
   "title": "life sim",
   "description": "",
   "language": "TypeScript",
+  "categories": [
+   "games"
+  ],
   "site": "https://giamat13.github.io/life-sim/",
   "download": "https://github.com/giamat13/life-sim/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/life-sim",
-  "pushed": "2026-09-04T09:58:42Z"
+  "pushed": "2026-09-04T09:58:42Z",
+  "created": "2026-09-04T08:08:22Z",
+  "thumb": "thumbs/life-sim.png?v=1788515922000-5"
  },
  {
   "name": "echosysim",
   "title": "echosysim",
   "description": "",
   "language": "JavaScript",
+  "categories": [
+   "games",
+   "study"
+  ],
   "site": "https://giamatamat2013.github.io/echosysim/",
   "download": "https://github.com/giamatamat2013/echosysim/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamatamat2013/echosysim",
-  "pushed": "2026-08-31T16:53:58Z"
+  "pushed": "2026-08-31T16:53:58Z",
+  "created": "2026-07-02T12:33:06Z",
+  "thumb": "thumbs/echosysim.png?v=1788195238000-5"
  },
  {
   "name": "num-choose",
   "title": "num choose",
   "description": "",
   "language": "Python",
+  "categories": [
+   "other"
+  ],
   "site": null,
   "download": "https://github.com/giamatamat2013/num-choose/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamatamat2013/num-choose",
-  "pushed": "2026-08-31T15:15:38Z"
+  "pushed": "2026-08-31T15:15:38Z",
+  "created": "2026-05-09T13:04:38Z"
  },
  {
   "name": "lie-detector",
   "title": "lie detector",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "other"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/lie-detector/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/lie-detector",
-  "pushed": "2026-08-31T11:57:05Z"
+  "pushed": "2026-08-31T11:57:05Z",
+  "created": "2026-08-30T18:46:38Z"
  },
  {
   "name": "thought-machine",
   "title": "thought machine",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "other"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/thought-machine/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/thought-machine",
-  "pushed": "2026-08-30T18:10:30Z"
+  "pushed": "2026-08-30T18:10:30Z",
+  "created": "2026-08-30T18:10:25Z"
  },
  {
   "name": "burschool",
   "title": "burschool",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "study"
+  ],
   "site": "https://giamat13.github.io/burschool/",
   "download": "https://github.com/giamat13/burschool/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/burschool",
-  "pushed": "2026-08-29T11:41:19Z"
+  "pushed": "2026-08-29T11:41:19Z",
+  "created": "2026-08-29T10:54:12Z",
+  "thumb": "thumbs/burschool.png?v=1788003679000-5"
  },
  {
   "name": "factory-manager",
   "title": "factory manager",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "games"
+  ],
   "site": "https://giamat13.github.io/factory-manager/",
   "download": "https://github.com/giamat13/factory-manager/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/factory-manager",
-  "pushed": "2026-08-29T06:39:09Z"
+  "pushed": "2026-08-29T06:39:09Z",
+  "created": "2026-08-27T16:01:59Z"
  },
  {
   "name": "mazai",
   "title": "mazai",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "games",
+   "ai"
+  ],
   "site": "https://giamat13.github.io/mazai/",
   "download": "https://github.com/giamat13/mazai/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/mazai",
-  "pushed": "2026-08-27T08:17:45Z"
+  "pushed": "2026-08-27T08:17:45Z",
+  "created": "2026-08-26T09:09:45Z",
+  "thumb": "thumbs/mazai.png?v=1787818665000-5"
  },
  {
   "name": "Better-ai-overview",
   "title": "Better ai overview",
   "description": "",
   "language": "JavaScript",
+  "categories": [
+   "ai"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/Better-ai-overview/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/Better-ai-overview",
-  "pushed": "2026-08-21T08:16:48Z"
+  "pushed": "2026-08-21T08:16:48Z",
+  "created": "2026-08-21T05:56:40Z"
  },
  {
   "name": "lan-chat-overlay",
   "title": "lan chat overlay",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/lan-chat-overlay/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/lan-chat-overlay",
-  "pushed": "2026-08-11T17:58:23Z"
+  "pushed": "2026-08-11T17:58:23Z",
+  "created": "2026-08-11T17:00:07Z"
  },
  {
   "name": "chess-vs-claude",
   "title": "chess vs claude",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "games",
+   "ai"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/chess-vs-claude/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/chess-vs-claude",
-  "pushed": "2026-08-05T19:55:59Z"
+  "pushed": "2026-08-05T19:55:59Z",
+  "created": "2026-08-05T19:55:54Z"
  },
  {
   "name": "giamap",
   "title": "giamap",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "other"
+  ],
   "site": "https://giamat13.github.io/giamap/",
   "download": "https://github.com/giamat13/giamap/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/giamap",
-  "pushed": "2026-08-04T16:57:48Z"
+  "pushed": "2026-08-04T16:57:48Z",
+  "created": "2026-08-04T10:08:14Z",
+  "thumb": "thumbs/giamap.png?v=1785862668000-5"
  },
  {
   "name": "password-crack",
   "title": "password crack",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "web"
+  ],
   "site": "https://giamat13.github.io/password-crack/",
   "download": "https://github.com/giamat13/password-crack/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/password-crack",
-  "pushed": "2026-08-03T10:44:39Z"
+  "pushed": "2026-08-03T10:44:39Z",
+  "created": "2026-08-03T10:02:11Z",
+  "thumb": "thumbs/password-crack.png?v=1785753879000-5"
  },
  {
   "name": "youtube2-concept",
   "title": "youtube2 concept",
   "description": "",
   "language": "JavaScript",
+  "categories": [
+   "other"
+  ],
   "site": "https://giamat13.github.io/youtube2-concept/",
   "download": "https://github.com/giamat13/youtube2-concept/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/youtube2-concept",
-  "pushed": "2026-08-01T09:20:40Z"
+  "pushed": "2026-08-01T09:20:40Z",
+  "created": "2026-07-30T10:52:08Z",
+  "thumb": "thumbs/youtube2-concept.png?v=1785576040000-5"
  },
  {
   "name": "minecraft-alone-pull",
   "title": "minecraft alone pull",
   "description": "",
   "language": "Python",
+  "categories": [
+   "minecraft"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/minecraft-alone-pull/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/minecraft-alone-pull",
-  "pushed": "2026-07-30T09:25:39Z"
+  "pushed": "2026-07-30T09:25:39Z",
+  "created": "2026-07-30T09:25:35Z"
  },
  {
   "name": "minecraft-food-mod",
   "title": "minecraft food mod",
   "description": "",
   "language": "Java",
+  "categories": [
+   "minecraft"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/minecraft-food-mod/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/minecraft-food-mod",
-  "pushed": "2026-07-24T18:11:54Z"
+  "pushed": "2026-07-24T18:11:54Z",
+  "created": "2026-06-01T18:13:16Z"
  },
  {
   "name": "pizza-calc",
   "title": "pizza calc",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "web"
+  ],
   "site": "https://giamat13.github.io/pizza-calc/",
   "download": "https://github.com/giamat13/pizza-calc/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/pizza-calc",
-  "pushed": "2026-07-24T14:47:10Z"
+  "pushed": "2026-07-24T14:47:10Z",
+  "created": "2025-12-30T07:09:10Z",
+  "thumb": "thumbs/pizza-calc.png?v=1784904430000-5"
  },
  {
   "name": "camman18-golden-dandelion",
   "title": "camman18 golden dandelion",
   "description": "",
   "language": "",
+  "categories": [
+   "minecraft"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/camman18-golden-dandelion/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/camman18-golden-dandelion",
-  "pushed": "2026-07-22T17:02:29Z"
+  "pushed": "2026-07-22T17:02:29Z",
+  "created": "2026-07-22T16:50:58Z"
  },
  {
   "name": "clonerURL",
   "title": "clonerURL",
   "description": "",
   "language": "Python",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/clonerURL/releases/download/v1.1.0/cloneurl.exe",
   "release": true,
@@ -1384,189 +1879,266 @@
    }
   ],
   "source": "https://github.com/giamat13/clonerURL",
-  "pushed": "2026-07-18T18:52:54Z"
+  "pushed": "2026-07-18T18:52:54Z",
+  "created": "2026-07-18T09:12:55Z"
  },
  {
   "name": "bestAI",
   "title": "bestAI",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "ai"
+  ],
   "site": "https://giamat13.github.io/bestAI/",
   "download": "https://github.com/giamat13/bestAI/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/bestAI",
-  "pushed": "2026-07-17T20:00:29Z"
+  "pushed": "2026-07-17T20:00:29Z",
+  "created": "2026-06-15T19:38:21Z",
+  "thumb": "thumbs/bestAI.png?v=1784318429000-5"
  },
  {
   "name": "wizard2muggle-fast-comm-Concept",
   "title": "wizard2muggle fast comm Concept",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "hp"
+  ],
   "site": "https://giamatamat2013.github.io/wizard2muggle-fast-comm-Concept/",
   "download": "https://github.com/giamatamat2013/wizard2muggle-fast-comm-Concept/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamatamat2013/wizard2muggle-fast-comm-Concept",
-  "pushed": "2026-07-16T13:56:02Z"
+  "pushed": "2026-07-16T13:56:02Z",
+  "created": "2026-07-15T13:22:03Z",
+  "thumb": "thumbs/wizard2muggle-fast-comm-Concept.png?v=1784210162000-5"
  },
  {
   "name": "football-live-stats",
   "title": "football live stats",
   "description": "",
   "language": "JavaScript",
+  "categories": [
+   "web"
+  ],
   "site": "https://giamat13.github.io/football-live-stats/",
   "download": "https://github.com/giamat13/football-live-stats/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/football-live-stats",
-  "pushed": "2026-07-16T06:22:58Z"
+  "pushed": "2026-07-16T06:22:58Z",
+  "created": "2026-06-12T20:37:23Z",
+  "thumb": "thumbs/football-live-stats.png?v=1784182978000-5"
  },
  {
   "name": "resource-packs-minecraft-LAVACHICKEN-name",
   "title": "resource packs minecraft LAVACHICKEN name",
   "description": "",
   "language": "",
+  "categories": [
+   "minecraft"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/resource-packs-minecraft-LAVACHICKEN-name/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/resource-packs-minecraft-LAVACHICKEN-name",
-  "pushed": "2026-07-13T12:36:43Z"
+  "pushed": "2026-07-13T12:36:43Z",
+  "created": "2026-07-13T12:05:29Z"
  },
  {
   "name": "Solar-system-model",
   "title": "Solar system model",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "study"
+  ],
   "site": "https://giamat13.github.io/Solar-system-model/",
   "download": "https://github.com/giamat13/Solar-system-model/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/Solar-system-model",
-  "pushed": "2026-07-12T14:57:02Z"
+  "pushed": "2026-07-12T14:57:02Z",
+  "created": "2025-09-07T16:53:44Z",
+  "thumb": "thumbs/Solar-system-model.png?v=1783868222000-5"
  },
  {
   "name": "MaraudersMapHP",
   "title": "MaraudersMapHP",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "hp"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/MaraudersMapHP/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/MaraudersMapHP",
-  "pushed": "2026-07-12T09:33:43Z"
+  "pushed": "2026-07-12T09:33:43Z",
+  "created": "2026-07-07T07:26:15Z"
  },
  {
   "name": "dnd-helper",
   "title": "dnd helper",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "games"
+  ],
   "site": "https://giamat13.github.io/dnd-helper/",
   "download": "https://github.com/giamat13/dnd-helper/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/dnd-helper",
-  "pushed": "2026-07-12T07:29:31Z"
+  "pushed": "2026-07-12T07:29:31Z",
+  "created": "2026-07-06T06:09:58Z",
+  "thumb": "thumbs/dnd-helper.png?v=1783841371000-5"
  },
  {
   "name": "resource-packs-minecraft-manager",
   "title": "resource packs minecraft manager",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "minecraft"
+  ],
   "site": "https://giamat13.github.io/resource-packs-minecraft-manager/",
   "download": "https://github.com/giamat13/resource-packs-minecraft-manager/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/resource-packs-minecraft-manager",
-  "pushed": "2026-07-10T16:46:55Z"
+  "pushed": "2026-07-10T16:46:55Z",
+  "created": "2026-07-10T08:40:56Z",
+  "thumb": "thumbs/resource-packs-minecraft-manager.png?v=1783702015000-5"
  },
  {
   "name": "LandAndCityOnline",
   "title": "LandAndCityOnline",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "games"
+  ],
   "site": "https://giamat13.github.io/LandAndCityOnline/",
   "download": "https://github.com/giamat13/LandAndCityOnline/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/LandAndCityOnline",
-  "pushed": "2026-07-07T18:50:40Z"
+  "pushed": "2026-07-07T18:50:40Z",
+  "created": "2026-03-03T15:41:20Z",
+  "thumb": "thumbs/LandAndCityOnline.png?v=1783450240000-5",
+  "multiplayer": true
  },
  {
   "name": "deep-research",
   "title": "deep research",
   "description": "",
   "language": "",
+  "categories": [
+   "claude"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/deep-research/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/deep-research",
-  "pushed": "2026-07-07T13:46:15Z"
+  "pushed": "2026-07-07T13:46:15Z",
+  "created": "2026-07-07T13:46:10Z"
  },
  {
   "name": "ai-model",
   "title": "ai model",
   "description": "",
   "language": "Python",
+  "categories": [
+   "ai"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/ai-model/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/ai-model",
-  "pushed": "2026-07-04T18:07:24Z"
+  "pushed": "2026-07-04T18:07:24Z",
+  "created": "2026-05-18T07:36:23Z"
  },
  {
   "name": "Weather-mod-MC",
   "title": "Weather mod MC",
   "description": "",
   "language": "Java",
+  "categories": [
+   "minecraft"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/Weather-mod-MC/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/Weather-mod-MC",
-  "pushed": "2026-07-01T18:16:11Z"
+  "pushed": "2026-07-01T18:16:11Z",
+  "created": "2026-06-19T17:21:50Z"
  },
  {
   "name": "Trivia-minecraft",
   "title": "Trivia minecraft",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "games",
+   "minecraft"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/Trivia-minecraft/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/Trivia-minecraft",
-  "pushed": "2026-06-29T08:22:46Z"
+  "pushed": "2026-06-29T08:22:46Z",
+  "created": "2026-06-29T08:18:42Z"
  },
  {
   "name": "microbit-shortcuts",
   "title": "microbit shortcuts",
   "description": "",
   "language": "Python",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/microbit-shortcuts/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/microbit-shortcuts",
-  "pushed": "2026-06-26T15:43:44Z"
+  "pushed": "2026-06-26T15:43:44Z",
+  "created": "2026-06-26T15:43:40Z"
  },
  {
   "name": "gamepad-support-for-chrome",
   "title": "gamepad support for chrome",
   "description": "",
   "language": "JavaScript",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/gamepad-support-for-chrome/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/gamepad-support-for-chrome",
-  "pushed": "2026-06-22T15:05:54Z"
+  "pushed": "2026-06-22T15:05:54Z",
+  "created": "2026-06-18T10:53:23Z"
  },
  {
   "name": "stoputer",
   "title": "stoputer",
   "description": "",
   "language": "Python",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/stoputer/archive/refs/heads/master.zip",
   "release": false,
   "source": "https://github.com/giamat13/stoputer",
-  "pushed": "2026-06-18T11:34:44Z"
+  "pushed": "2026-06-18T11:34:44Z",
+  "created": "2026-06-17T05:11:24Z"
  },
  {
   "name": "Galgochim-MC",
   "title": "Galgochim MC",
   "description": "",
   "language": "Java",
+  "categories": [
+   "minecraft"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/Galgochim-MC/releases/download/v1.0.0/galgochim-1.0.0.jar",
   "release": true,
@@ -1577,211 +2149,297 @@
    }
   ],
   "source": "https://github.com/giamat13/Galgochim-MC",
-  "pushed": "2026-06-18T05:09:22Z"
+  "pushed": "2026-06-18T05:09:22Z",
+  "created": "2026-06-08T07:06:25Z"
  },
  {
   "name": "more-totems",
   "title": "more totems",
   "description": "",
   "language": "Java",
+  "categories": [
+   "minecraft"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/more-totems/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/more-totems",
-  "pushed": "2026-06-17T18:07:06Z"
+  "pushed": "2026-06-17T18:07:06Z",
+  "created": "2026-06-03T17:44:29Z"
  },
  {
   "name": "Catch-the-star",
   "title": "Catch the star",
   "description": "",
   "language": "JavaScript",
+  "categories": [
+   "games"
+  ],
   "site": "https://giamatamat2013.github.io/Catch-the-star/",
   "download": "https://github.com/giamatamat2013/Catch-the-star/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamatamat2013/Catch-the-star",
-  "pushed": "2026-06-16T16:09:49Z"
+  "pushed": "2026-06-16T16:09:49Z",
+  "created": "2025-10-25T11:51:07Z",
+  "thumb": "thumbs/Catch-the-star.png?v=1781626189000-5"
  },
  {
   "name": "Catching-a-mouse",
   "title": "Catching a mouse",
   "description": "",
   "language": "JavaScript",
+  "categories": [
+   "games"
+  ],
   "site": "https://giamat13.github.io/Catching-a-mouse/",
   "download": "https://github.com/giamat13/Catching-a-mouse/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/Catching-a-mouse",
-  "pushed": "2026-06-16T14:51:28Z"
+  "pushed": "2026-06-16T14:51:28Z",
+  "created": "2026-05-31T11:28:29Z",
+  "thumb": "thumbs/Catching-a-mouse.png?v=1781621488000-5"
  },
  {
   "name": "giamat-travel",
   "title": "giamat travel",
   "description": "",
   "language": "Java",
+  "categories": [
+   "minecraft"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/giamat-travel/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/giamat-travel",
-  "pushed": "2026-06-11T20:12:13Z"
+  "pushed": "2026-06-11T20:12:13Z",
+  "created": "2026-06-06T16:28:50Z"
  },
  {
   "name": "datapack-minecraft-makesence",
   "title": "datapack minecraft makesence",
   "description": "",
   "language": "mcfunction",
+  "categories": [
+   "minecraft"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/datapack-minecraft-makesence/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/datapack-minecraft-makesence",
-  "pushed": "2026-06-07T04:40:02Z"
+  "pushed": "2026-06-07T04:40:02Z",
+  "created": "2026-01-25T05:57:48Z"
  },
  {
   "name": "HarryPotter4CMD",
   "title": "HarryPotter4CMD",
   "description": "",
   "language": "Python",
+  "categories": [
+   "hp"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/HarryPotter4CMD/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/HarryPotter4CMD",
-  "pushed": "2026-06-06T08:48:26Z"
+  "pushed": "2026-06-06T08:48:26Z",
+  "created": "2026-06-05T14:58:55Z"
  },
  {
   "name": "Tanakh-Sim",
   "title": "Tanakh Sim",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "games",
+   "study"
+  ],
   "site": "https://giamat13.github.io/Tanakh-Sim/",
   "download": "https://github.com/giamat13/Tanakh-Sim/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/Tanakh-Sim",
-  "pushed": "2026-06-03T08:06:51Z"
+  "pushed": "2026-06-03T08:06:51Z",
+  "created": "2026-04-29T11:24:28Z",
+  "thumb": "thumbs/Tanakh-Sim.png?v=1780474011000-5"
  },
  {
   "name": "chess-for-garmin",
   "title": "chess for garmin",
   "description": "",
   "language": "Monkey C",
+  "categories": [
+   "games",
+   "garmin"
+  ],
   "site": "https://apps.garmin.com/apps/8c053e83-bb27-4a7e-b406-69f3504970d1",
   "download": "https://github.com/giamat13/chess-for-garmin/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/chess-for-garmin",
-  "pushed": "2026-06-02T11:45:46Z"
+  "pushed": "2026-06-02T11:45:46Z",
+  "created": "2026-05-17T18:18:46Z"
  },
  {
   "name": "srl-eraser",
   "title": "srl eraser",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "3d"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/srl-eraser/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/srl-eraser",
-  "pushed": "2026-05-22T13:08:28Z"
+  "pushed": "2026-05-22T13:08:28Z",
+  "created": "2026-05-22T13:08:24Z"
  },
  {
   "name": "URL2GLB",
   "title": "URL2GLB",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "3d"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/URL2GLB/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/URL2GLB",
-  "pushed": "2026-05-21T15:01:07Z"
+  "pushed": "2026-05-21T15:01:07Z",
+  "created": "2026-05-21T15:01:02Z"
  },
  {
   "name": "3dpaint",
   "title": "3dpaint",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "3d"
+  ],
   "site": "https://giamat13.github.io/3dpaint/",
   "download": "https://github.com/giamat13/3dpaint/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/3dpaint",
-  "pushed": "2026-05-21T14:44:06Z"
+  "pushed": "2026-05-21T14:44:06Z",
+  "created": "2026-05-21T14:33:53Z",
+  "thumb": "thumbs/3dpaint.png?v=1779374646000-5"
  },
  {
   "name": "big-telegram",
   "title": "big telegram",
   "description": "",
   "language": "Python",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/big-telegram/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/big-telegram",
-  "pushed": "2026-05-21T13:19:05Z"
+  "pushed": "2026-05-21T13:19:05Z",
+  "created": "2026-05-20T17:43:36Z"
  },
  {
   "name": "onshape2unshape",
   "title": "onshape2unshape",
   "description": "",
   "language": "JavaScript",
+  "categories": [
+   "3d"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/onshape2unshape/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/onshape2unshape",
-  "pushed": "2026-05-20T15:52:27Z"
+  "pushed": "2026-05-20T15:52:27Z",
+  "created": "2026-05-20T15:44:52Z"
  },
  {
   "name": "the-big-holiday-IL-cooldown",
   "title": "the big holiday IL cooldown",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "other"
+  ],
   "site": "https://giamat13.github.io/the-big-holiday-IL-cooldown/",
   "download": "https://github.com/giamat13/the-big-holiday-IL-cooldown/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/the-big-holiday-IL-cooldown",
-  "pushed": "2026-05-19T08:47:33Z"
+  "pushed": "2026-05-19T08:47:33Z",
+  "created": "2026-05-19T08:40:52Z",
+  "thumb": "thumbs/the-big-holiday-IL-cooldown.png?v=1779180453000-5"
  },
  {
   "name": "claude-skill-DeepResearch",
   "title": "claude skill DeepResearch",
   "description": "",
   "language": "",
+  "categories": [
+   "claude"
+  ],
   "site": null,
   "download": "https://github.com/giamatamat2013/claude-skill-DeepResearch/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamatamat2013/claude-skill-DeepResearch",
-  "pushed": "2026-05-16T18:27:06Z"
+  "pushed": "2026-05-16T18:27:06Z",
+  "created": "2026-05-16T13:05:28Z"
  },
  {
   "name": "pi-calc",
   "title": "pi calc",
   "description": "",
   "language": "Python",
+  "categories": [
+   "study"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/pi-calc/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/pi-calc",
-  "pushed": "2026-05-14T15:46:48Z"
+  "pushed": "2026-05-14T15:46:48Z",
+  "created": "2026-05-14T11:32:39Z"
  },
  {
   "name": "bomb-sim",
   "title": "bomb sim",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "games"
+  ],
   "site": "https://giamat13.github.io/bomb-sim/",
   "download": "https://github.com/giamat13/bomb-sim/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/bomb-sim",
-  "pushed": "2026-05-13T07:02:59Z"
+  "pushed": "2026-05-13T07:02:59Z",
+  "created": "2026-05-13T06:58:59Z",
+  "thumb": "thumbs/bomb-sim.png?v=1778655779000-5"
  },
  {
   "name": "Warp",
   "title": "Warp",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "games"
+  ],
   "site": "https://giamatamat2013.github.io/Warp/",
   "download": "https://github.com/giamatamat2013/Warp/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamatamat2013/Warp",
-  "pushed": "2026-05-12T10:04:38Z"
+  "pushed": "2026-05-12T10:04:38Z",
+  "created": "2026-03-11T10:38:28Z",
+  "thumb": "thumbs/Warp.png?v=1778580278000-5"
  },
  {
   "name": "Warp-desktop",
   "title": "Warp desktop",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "games",
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamatamat2013/Warp-desktop/releases/download/v0.0.0/WARP-Portable-0.0.0.exe",
   "release": true,
@@ -1800,112 +2458,159 @@
    }
   ],
   "source": "https://github.com/giamatamat2013/Warp-desktop",
-  "pushed": "2026-05-11T17:42:04Z"
+  "pushed": "2026-05-11T17:42:04Z",
+  "created": "2026-05-08T07:13:51Z"
  },
  {
   "name": "heollama",
   "title": "heollama",
   "description": "",
   "language": "Python",
+  "categories": [
+   "ai"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/heollama/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/heollama",
-  "pushed": "2026-05-11T11:28:52Z"
+  "pushed": "2026-05-11T11:28:52Z",
+  "created": "2026-05-11T05:31:34Z"
  },
  {
   "name": "madkol2.0",
   "title": "madkol2.0",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "other"
+  ],
   "site": null,
   "download": "https://github.com/giamatamat2013/madkol2.0/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamatamat2013/madkol2.0",
-  "pushed": "2026-05-09T14:16:51Z"
+  "pushed": "2026-05-09T14:16:51Z",
+  "created": "2026-05-09T14:16:48Z"
  },
  {
   "name": "AI-skill-reservoir",
   "title": "AI skill reservoir",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "claude",
+   "ai"
+  ],
   "site": "https://giamat13.github.io/AI-skill-reservoir/",
   "download": "https://github.com/giamat13/AI-skill-reservoir/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/AI-skill-reservoir",
-  "pushed": "2026-05-09T09:56:00Z"
+  "pushed": "2026-05-09T09:56:00Z",
+  "created": "2026-05-07T11:40:56Z",
+  "thumb": "thumbs/AI-skill-reservoir.png?v=1778320560000-5"
  },
  {
   "name": "0temp_ai-skill",
   "title": "0temp ai skill",
   "description": "",
   "language": "",
+  "categories": [
+   "claude",
+   "ai"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/0temp_ai-skill/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/0temp_ai-skill",
-  "pushed": "2026-05-09T09:51:16Z"
+  "pushed": "2026-05-09T09:51:16Z",
+  "created": "2026-05-09T09:49:16Z"
  },
  {
   "name": "pose-controlled-subway-surfers",
   "title": "pose controlled subway surfers",
   "description": "",
   "language": "Python",
+  "categories": [
+   "games"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/pose-controlled-subway-surfers/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/pose-controlled-subway-surfers",
-  "pushed": "2026-05-08T13:41:41Z"
+  "pushed": "2026-05-08T13:41:41Z",
+  "created": "2026-05-08T12:48:01Z"
  },
  {
   "name": "statsme",
   "title": "statsme",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "web"
+  ],
   "site": "https://giamat13.github.io/statsme/",
   "download": "https://github.com/giamat13/statsme/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/statsme",
-  "pushed": "2026-05-04T14:55:54Z"
+  "pushed": "2026-05-04T14:55:54Z",
+  "created": "2026-05-04T14:39:33Z",
+  "thumb": "thumbs/statsme.png?v=1777906554000-5"
  },
  {
   "name": "Nimrod-9000_Bens-Nephew",
   "title": "Nimrod 9000 Bens Nephew",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "other"
+  ],
   "site": "https://giamat13.github.io/Nimrod-9000_Bens-Nephew/",
   "download": "https://github.com/giamat13/Nimrod-9000_Bens-Nephew/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/Nimrod-9000_Bens-Nephew",
-  "pushed": "2026-05-01T11:44:52Z"
+  "pushed": "2026-05-01T11:44:52Z",
+  "created": "2026-04-30T16:08:26Z",
+  "thumb": "thumbs/Nimrod-9000_Bens-Nephew.png?v=1777635892000-5"
  },
  {
   "name": "OwnFIT",
   "title": "OwnFIT",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "other"
+  ],
   "site": "https://giamat13.github.io/OwnFIT/",
   "download": "https://github.com/giamat13/OwnFIT/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/OwnFIT",
-  "pushed": "2026-04-30T11:59:51Z"
+  "pushed": "2026-04-30T11:59:51Z",
+  "created": "2026-04-30T10:30:23Z",
+  "thumb": "thumbs/OwnFIT.png?v=1777550391000-5"
  },
  {
   "name": "the-password-game",
   "title": "the password game",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "games"
+  ],
   "site": "https://giamat13.github.io/the-password-game/",
   "download": "https://github.com/giamat13/the-password-game/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/the-password-game",
-  "pushed": "2026-04-24T17:36:20Z"
+  "pushed": "2026-04-24T17:36:20Z",
+  "created": "2026-04-24T17:36:08Z",
+  "thumb": "thumbs/the-password-game.png?v=1777052180000-5"
  },
  {
   "name": "py2exe",
   "title": "py2exe",
   "description": "",
   "language": "Python",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/py2exe/releases/download/v0.1.0/py2exe.exe",
   "release": true,
@@ -1916,13 +2621,17 @@
    }
   ],
   "source": "https://github.com/giamat13/py2exe",
-  "pushed": "2026-04-24T07:46:05Z"
+  "pushed": "2026-04-24T07:46:05Z",
+  "created": "2026-04-23T13:14:14Z"
  },
  {
   "name": "del100",
   "title": "del100",
   "description": "",
   "language": "Python",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/del100/releases/download/v0.0.0/del100.exe",
   "release": true,
@@ -1933,13 +2642,17 @@
    }
   ],
   "source": "https://github.com/giamat13/del100",
-  "pushed": "2026-04-23T12:37:56Z"
+  "pushed": "2026-04-23T12:37:56Z",
+  "created": "2026-04-23T12:33:30Z"
  },
  {
   "name": "PC-app-priority-manager",
   "title": "PC app priority manager",
   "description": "",
   "language": "Python",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/PC-app-priority-manager/releases/download/v0.0.0/priority.exe",
   "release": true,
@@ -1950,101 +2663,143 @@
    }
   ],
   "source": "https://github.com/giamat13/PC-app-priority-manager",
-  "pushed": "2026-04-21T10:57:40Z"
+  "pushed": "2026-04-21T10:57:40Z",
+  "created": "2026-02-02T18:22:03Z"
  },
  {
   "name": "Encryption-text",
   "title": "Encryption text",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "web"
+  ],
   "site": "https://giamatamat2013.github.io/Encryption-text/",
   "download": "https://github.com/giamatamat2013/Encryption-text/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamatamat2013/Encryption-text",
-  "pushed": "2026-04-18T13:58:10Z"
+  "pushed": "2026-04-18T13:58:10Z",
+  "created": "2025-09-22T14:08:35Z",
+  "thumb": "thumbs/Encryption-text.png?v=1776520690000-5"
  },
  {
   "name": "timelaps-screenshot",
   "title": "timelaps screenshot",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "pc"
+  ],
   "site": "https://giamat13.github.io/timelaps-screenshot/",
   "download": "https://github.com/giamat13/timelaps-screenshot/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/timelaps-screenshot",
-  "pushed": "2026-04-16T18:24:59Z"
+  "pushed": "2026-04-16T18:24:59Z",
+  "created": "2026-02-25T14:15:39Z",
+  "thumb": "thumbs/timelaps-screenshot.png?v=1776363899000-5"
  },
  {
   "name": "qStats",
   "title": "qStats",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "web"
+  ],
   "site": "https://giamat13.github.io/qStats/",
   "download": "https://github.com/giamat13/qStats/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/qStats",
-  "pushed": "2026-04-16T14:36:30Z"
+  "pushed": "2026-04-16T14:36:30Z",
+  "created": "2026-04-16T12:30:44Z",
+  "thumb": "thumbs/qStats.png?v=1776350190000-5"
  },
  {
   "name": "telegram-bot-cmd",
   "title": "telegram bot cmd",
   "description": "",
   "language": "Python",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/telegram-bot-cmd/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/telegram-bot-cmd",
-  "pushed": "2026-04-16T11:03:36Z"
+  "pushed": "2026-04-16T11:03:36Z",
+  "created": "2026-04-15T13:56:50Z"
  },
  {
   "name": "calc",
   "title": "calc",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "web"
+  ],
   "site": "https://giamatamat2013.github.io/calc/",
   "download": "https://github.com/giamatamat2013/calc/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamatamat2013/calc",
-  "pushed": "2026-04-15T13:04:21Z"
+  "pushed": "2026-04-15T13:04:21Z",
+  "created": "2025-09-22T14:17:23Z",
+  "thumb": "thumbs/calc.png?v=1776258261000-5"
  },
  {
   "name": "transcriber",
   "title": "transcriber",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "web"
+  ],
   "site": "https://giamat13.github.io/transcriber/",
   "download": "https://github.com/giamat13/transcriber/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/transcriber",
-  "pushed": "2026-04-12T12:27:49Z"
+  "pushed": "2026-04-12T12:27:49Z",
+  "created": "2026-04-11T16:21:30Z",
+  "thumb": "thumbs/transcriber.png?v=1775996869000-5"
  },
  {
   "name": "logging-ram-cpu",
   "title": "logging ram cpu",
   "description": "",
   "language": "VBScript",
+  "categories": [
+   "pc"
+  ],
   "site": "https://giamat13.github.io/logging-ram-cpu/",
   "download": "https://github.com/giamat13/logging-ram-cpu/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/logging-ram-cpu",
-  "pushed": "2026-04-08T05:50:51Z"
+  "pushed": "2026-04-08T05:50:51Z",
+  "created": "2026-02-02T18:20:37Z"
  },
  {
   "name": "update-all-apps",
   "title": "update all apps",
   "description": "",
   "language": "Batchfile",
+  "categories": [
+   "pc"
+  ],
   "site": "https://giamat13.github.io/update-all-apps/",
   "download": "https://github.com/giamat13/update-all-apps/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/update-all-apps",
-  "pushed": "2026-04-06T12:41:34Z"
+  "pushed": "2026-04-06T12:41:34Z",
+  "created": "2026-02-02T18:21:32Z",
+  "thumb": "thumbs/update-all-apps.png?v=1775479294000-5"
  },
  {
   "name": "removing_bad_trends_and_curses_chrome_extension",
   "title": "removing bad trends and curses chrome extension",
   "description": "",
   "language": "JavaScript",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/removing_bad_trends_and_curses_chrome_extension/releases/download/v1.2.1/removing_bad_trends_and_curses_chrome_extension.crx",
   "release": true,
@@ -2055,24 +2810,33 @@
    }
   ],
   "source": "https://github.com/giamat13/removing_bad_trends_and_curses_chrome_extension",
-  "pushed": "2026-03-26T13:32:03Z"
+  "pushed": "2026-03-26T13:32:03Z",
+  "created": "2026-02-25T06:27:47Z"
  },
  {
   "name": "the-periodic-table",
   "title": "the periodic table",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "study"
+  ],
   "site": "https://giamat13.github.io/the-periodic-table/",
   "download": "https://github.com/giamat13/the-periodic-table/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/the-periodic-table",
-  "pushed": "2026-03-24T16:48:11Z"
+  "pushed": "2026-03-24T16:48:11Z",
+  "created": "2026-03-24T15:57:20Z",
+  "thumb": "thumbs/the-periodic-table.png?v=1774370891000-5"
  },
  {
   "name": "live-price-tracker-chrome-extension",
   "title": "live price tracker chrome extension",
   "description": "",
   "language": "JavaScript",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/live-price-tracker-chrome-extension/releases/download/v1.1.0/removing_bad_trends_and_curses_chrome_extension.crx",
   "release": true,
@@ -2083,46 +2847,64 @@
    }
   ],
   "source": "https://github.com/giamat13/live-price-tracker-chrome-extension",
-  "pushed": "2026-03-23T10:11:05Z"
+  "pushed": "2026-03-23T10:11:05Z",
+  "created": "2026-03-02T13:23:20Z"
  },
  {
   "name": "pro-english",
   "title": "pro english",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "study"
+  ],
   "site": "https://giamatamat2013.github.io/pro-english/",
   "download": "https://github.com/giamatamat2013/pro-english/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamatamat2013/pro-english",
-  "pushed": "2026-03-22T17:00:28Z"
+  "pushed": "2026-03-22T17:00:28Z",
+  "created": "2026-03-22T16:43:21Z"
  },
  {
   "name": "model-locel-offline-import-helper",
   "title": "model locel offline import helper",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "other"
+  ],
   "site": "https://giamat13.github.io/model-locel-offline-import-helper/",
   "download": "https://github.com/giamat13/model-locel-offline-import-helper/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/model-locel-offline-import-helper",
-  "pushed": "2026-03-21T15:18:01Z"
+  "pushed": "2026-03-21T15:18:01Z",
+  "created": "2026-03-21T14:00:20Z",
+  "thumb": "thumbs/model-locel-offline-import-helper.png?v=1774106281000-5"
  },
  {
   "name": "broken-phone-translate",
   "title": "broken phone translate",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "games"
+  ],
   "site": "https://giamat13.github.io/broken-phone-translate/",
   "download": "https://github.com/giamat13/broken-phone-translate/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/broken-phone-translate",
-  "pushed": "2026-03-21T15:06:56Z"
+  "pushed": "2026-03-21T15:06:56Z",
+  "created": "2026-03-21T12:04:37Z",
+  "thumb": "thumbs/broken-phone-translate.png?v=1774105616000-5"
  },
  {
   "name": "decimal-clock-for-garmin",
   "title": "decimal clock for garmin",
   "description": "",
   "language": "Monkey C",
+  "categories": [
+   "garmin"
+  ],
   "site": "https://apps.garmin.com/he-IL/apps/92ac79a0-c7e4-454d-ba00-5dd33a94b60d",
   "download": "https://github.com/giamat13/decimal-clock-for-garmin/releases/download/v1.1.0/stepsreminder.iq",
   "release": true,
@@ -2133,204 +2915,292 @@
    }
   ],
   "source": "https://github.com/giamat13/decimal-clock-for-garmin",
-  "pushed": "2026-03-19T10:36:32Z"
+  "pushed": "2026-03-19T10:36:32Z",
+  "created": "2026-02-17T12:12:55Z",
+  "thumb": "thumbs/decimal-clock-for-garmin.png?v=1773916592000-5"
  },
  {
   "name": "DND-helper",
   "title": "DND helper",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "games"
+  ],
   "site": null,
   "download": "https://github.com/giamatamat2013/DND-helper/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamatamat2013/DND-helper",
-  "pushed": "2026-03-12T18:47:37Z"
+  "pushed": "2026-03-12T18:47:37Z",
+  "created": "2026-03-06T06:20:44Z"
  },
  {
   "name": "drone-game",
   "title": "drone game",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "games"
+  ],
   "site": "https://giamatamat2013.github.io/drone-game/",
   "download": "https://github.com/giamatamat2013/drone-game/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamatamat2013/drone-game",
-  "pushed": "2026-03-12T11:57:21Z"
+  "pushed": "2026-03-12T11:57:21Z",
+  "created": "2026-01-17T12:53:53Z",
+  "thumb": "thumbs/drone-game.png?v=1773316641000-5"
  },
  {
   "name": "Rock-Paper-Scissors",
   "title": "Rock Paper Scissors",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "games"
+  ],
   "site": "https://giamatamat2013.github.io/Rock-Paper-Scissors/",
   "download": "https://github.com/giamatamat2013/Rock-Paper-Scissors/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamatamat2013/Rock-Paper-Scissors",
-  "pushed": "2026-03-12T10:09:10Z"
+  "pushed": "2026-03-12T10:09:10Z",
+  "created": "2025-09-22T14:20:55Z",
+  "thumb": "thumbs/Rock-Paper-Scissors.png?v=1773310150000-5"
  },
  {
   "name": "snake",
   "title": "snake",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "games"
+  ],
   "site": "https://giamat13.github.io/snake/",
   "download": "https://github.com/giamat13/snake/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/snake",
-  "pushed": "2026-03-11T16:20:33Z"
+  "pushed": "2026-03-11T16:20:33Z",
+  "created": "2026-03-11T16:19:04Z",
+  "thumb": "thumbs/snake.png?v=1773246033000-5"
  },
  {
   "name": "tetris",
   "title": "tetris",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "games"
+  ],
   "site": "https://giamat13.github.io/tetris/",
   "download": "https://github.com/giamat13/tetris/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/tetris",
-  "pushed": "2026-03-11T16:14:20Z"
+  "pushed": "2026-03-11T16:14:20Z",
+  "created": "2026-03-11T16:12:57Z",
+  "thumb": "thumbs/tetris.png?v=1773245660000-5"
  },
  {
   "name": "2048",
   "title": "2048",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "games"
+  ],
   "site": "https://giamat13.github.io/2048/",
   "download": "https://github.com/giamat13/2048/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/2048",
-  "pushed": "2026-03-11T16:00:56Z"
+  "pushed": "2026-03-11T16:00:56Z",
+  "created": "2026-03-11T15:59:36Z",
+  "thumb": "thumbs/2048.png?v=1773244856000-5"
  },
  {
   "name": "money-save-stats",
   "title": "money save stats",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "web"
+  ],
   "site": "https://giamat13.github.io/money-save-stats/",
   "download": "https://github.com/giamat13/money-save-stats/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/money-save-stats",
-  "pushed": "2026-03-08T09:46:57Z"
+  "pushed": "2026-03-08T09:46:57Z",
+  "created": "2026-03-08T06:40:20Z",
+  "thumb": "thumbs/money-save-stats.png?v=1772963217000-5"
  },
  {
   "name": "Main-site",
   "title": "Main site",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "games"
+  ],
   "site": "https://giamatamat2013.github.io/Main-site/",
   "download": "https://github.com/giamatamat2013/Main-site/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamatamat2013/Main-site",
-  "pushed": "2026-03-06T11:54:53Z"
+  "pushed": "2026-03-06T11:54:53Z",
+  "created": "2025-09-24T14:10:24Z",
+  "thumb": "thumbs/Main-site.png?v=1772798093000-5"
  },
  {
   "name": "ai-private-bot",
   "title": "ai private bot",
   "description": "",
   "language": "Python",
+  "categories": [
+   "ai"
+  ],
   "site": "https://giamat13.github.io/ai-private-bot/web",
   "download": "https://github.com/giamat13/ai-private-bot/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/ai-private-bot",
-  "pushed": "2026-03-01T16:19:23Z"
+  "pushed": "2026-03-01T16:19:23Z",
+  "created": "2026-02-18T17:49:56Z",
+  "thumb": "thumbs/ai-private-bot.png?v=1772381963000-5"
  },
  {
   "name": "garden-game",
   "title": "garden game",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "games"
+  ],
   "site": "https://giamat13.github.io/garden-game/",
   "download": "https://github.com/giamat13/garden-game/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/garden-game",
-  "pushed": "2026-02-26T18:00:07Z"
+  "pushed": "2026-02-26T18:00:07Z",
+  "created": "2026-02-26T12:34:23Z",
+  "thumb": "thumbs/garden-game.png?v=1772128807000-5"
  },
  {
   "name": "Bee-nest-game",
   "title": "Bee nest game",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "games"
+  ],
   "site": "https://giamat13.github.io/Bee-nest-game/",
   "download": "https://github.com/giamat13/Bee-nest-game/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/Bee-nest-game",
-  "pushed": "2026-02-26T16:16:38Z"
+  "pushed": "2026-02-26T16:16:38Z",
+  "created": "2025-12-15T19:00:48Z",
+  "thumb": "thumbs/Bee-nest-game.png?v=1772122598000-5"
  },
  {
   "name": "Computer-turn",
   "title": "Computer turn",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "pc"
+  ],
   "site": "https://computer-turn.vercel.app",
   "download": "https://github.com/giamat13/Computer-turn/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/Computer-turn",
-  "pushed": "2026-02-07T10:20:34Z"
+  "pushed": "2026-02-07T10:20:34Z",
+  "created": "2025-10-17T16:19:29Z",
+  "thumb": "thumbs/Computer-turn.png?v=1770459634000-5"
  },
  {
   "name": "codeing-resources",
   "title": "codeing resources",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "study"
+  ],
   "site": "https://giamat13.github.io/codeing-resources/",
   "download": "https://github.com/giamat13/codeing-resources/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/codeing-resources",
-  "pushed": "2026-02-05T15:15:50Z"
+  "pushed": "2026-02-05T15:15:50Z",
+  "created": "2026-01-28T12:40:32Z"
  },
  {
   "name": "fake-virus-chrome-setup",
   "title": "fake virus chrome setup",
   "description": "",
   "language": "Batchfile",
+  "categories": [
+   "pc"
+  ],
   "site": "https://giamat13.github.io/fake-virus-chrome-setup/chrome setup.cmd",
   "download": "https://github.com/giamat13/fake-virus-chrome-setup/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/fake-virus-chrome-setup",
-  "pushed": "2026-02-05T13:40:41Z"
+  "pushed": "2026-02-05T13:40:41Z",
+  "created": "2026-02-02T16:27:52Z",
+  "thumb": "thumbs/fake-virus-chrome-setup.png?v=1770298841000-5"
  },
  {
   "name": "live-server-HTML-creator",
   "title": "live server HTML creator",
   "description": "",
   "language": "Batchfile",
+  "categories": [
+   "pc"
+  ],
   "site": null,
   "download": "https://github.com/giamat13/live-server-HTML-creator/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/live-server-HTML-creator",
-  "pushed": "2026-02-03T18:41:48Z"
+  "pushed": "2026-02-03T18:41:48Z",
+  "created": "2026-02-03T18:40:03Z"
  },
  {
   "name": "Despair-table",
   "title": "Despair table",
   "description": "",
   "language": "HTML",
+  "categories": [
+   "other"
+  ],
   "site": "https://giamat13.github.io/Despair-table/",
   "download": "https://github.com/giamat13/Despair-table/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/Despair-table",
-  "pushed": "2026-02-02T16:39:52Z"
+  "pushed": "2026-02-02T16:39:52Z",
+  "created": "2026-02-02T16:39:04Z",
+  "thumb": "thumbs/Despair-table.png?v=1770050392000-5"
  },
  {
   "name": "minecraft-resource-packs-unites",
   "title": "minecraft resource packs unites",
   "description": "",
   "language": "Python",
+  "categories": [
+   "minecraft"
+  ],
   "site": "https://giamat13.github.io/minecraft-resource-packs-unites/",
   "download": "https://github.com/giamat13/minecraft-resource-packs-unites/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/minecraft-resource-packs-unites",
-  "pushed": "2026-02-02T16:38:06Z"
+  "pushed": "2026-02-02T16:38:06Z",
+  "created": "2026-02-02T16:37:51Z"
  },
  {
   "name": "chess-PGN-viewer",
   "title": "chess PGN viewer",
   "description": "",
   "language": "JavaScript",
+  "categories": [
+   "games"
+  ],
   "site": "https://giamat13.github.io/chess-PGN-viewer/",
   "download": "https://github.com/giamat13/chess-PGN-viewer/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/chess-PGN-viewer",
-  "pushed": "2026-01-27T12:42:25Z"
+  "pushed": "2026-01-27T12:42:25Z",
+  "created": "2026-01-27T12:21:43Z",
+  "thumb": "thumbs/chess-PGN-viewer.png?v=1769517745000-5"
  }
 ]

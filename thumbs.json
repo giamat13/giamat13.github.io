@@ -1,0 +1,6 @@
+{
+  "_note": "Optional screenshot exceptions: \"repo-name\": { \"wait\": seconds to wait after loading (default 5), \"image\": \"path to your own picture instead of a screenshot\" }",
+  "repos": {
+    "basketball-simulator": { "wait": 5 }
+  }
+}

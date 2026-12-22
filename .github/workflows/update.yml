@@ -14,8 +14,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
       - run: node scripts/build.mjs
         env: { GITHUB_TOKEN: '${{ secrets.GITHUB_TOKEN }}' }
+      - name: thumbnails
+        continue-on-error: true
+        run: node scripts/thumbs.mjs
       # Redraw og.png only when the count, or the og template, changed (or on a manual run),
       # so runs do not commit a byte-different but identical image.
       # If Chrome fails, the old og.png stays and the site still deploys.
@@ -38,6 +43,7 @@ jobs:
           git config user.name github-actions
           git config user.email github-actions@users.noreply.github.com
           git add projects.json index.html og.png sitemap.xml
+          [ -d thumbs ] && git add -A thumbs
           git diff --cached --quiet || (git commit -m "update projects" && git pull --rebase && git push)
       # IndexNow: one ping tells Bing, Yandex, Naver and Seznam the page changed (free)
       - name: IndexNow
