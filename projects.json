@@ -1,14 +1,25 @@
 [
  {
-  "name": "power-saver",
-  "title": "power saver",
-  "description": "PowerNap: automatic power saving for Windows (sleep, hibernate, GPU off, report)",
-  "language": "Python",
-  "site": null,
-  "download": "https://github.com/giamat13/power-saver/archive/refs/heads/main.zip",
+  "name": "basketball-simulator",
+  "title": "basketball simulator",
+  "description": "Fast-action browser basketball game with country opponents and player upgrades.",
+  "language": "HTML",
+  "site": "https://basketball.giamat13.com",
+  "download": "https://github.com/giamat13/basketball-simulator/archive/refs/heads/main.zip",
   "release": false,
-  "source": "https://github.com/giamat13/power-saver",
-  "pushed": "2026-12-22T09:44:35Z"
+  "source": "https://github.com/giamat13/basketball-simulator",
+  "pushed": "2026-12-22T12:57:11Z"
+ },
+ {
+  "name": "rush2sunset",
+  "title": "rush2sunset",
+  "description": "Endless arcade racer into the sunset: four zones, garage, daily missions and a time sprint.",
+  "language": "HTML",
+  "site": "https://rush2sunset.giamat13.com",
+  "download": "https://github.com/giamat13/rush2sunset/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/rush2sunset",
+  "pushed": "2026-12-22T12:46:50Z"
  },
  {
   "name": "new-year",
@@ -19,7 +30,29 @@
   "download": "https://github.com/giamat13/new-year/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/new-year",
-  "pushed": "2026-12-21T15:47:40Z"
+  "pushed": "2026-12-22T12:43:39Z"
+ },
+ {
+  "name": "satisfaction-things",
+  "title": "satisfaction things",
+  "description": "14 small interactive visuals to touch, drag and watch: particles, fireworks, black hole, water and more.",
+  "language": "HTML",
+  "site": "https://satisfaction.giamat13.com",
+  "download": "https://github.com/giamat13/satisfaction-things/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/satisfaction-things",
+  "pushed": "2026-12-22T10:02:02Z"
+ },
+ {
+  "name": "power-saver",
+  "title": "power saver",
+  "description": "PowerNap: automatic power saving for Windows (sleep, hibernate, GPU off, report)",
+  "language": "Python",
+  "site": null,
+  "download": "https://github.com/giamat13/power-saver/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/power-saver",
+  "pushed": "2026-12-22T09:44:35Z"
  },
  {
   "name": "chrismestyle-anything",
@@ -70,17 +103,6 @@
   "release": false,
   "source": "https://github.com/giamat13/x-explaind",
   "pushed": "2026-12-19T19:24:42Z"
- },
- {
-  "name": "satisfaction-things",
-  "title": "satisfaction things",
-  "description": "14 small interactive visuals to touch, drag and watch: particles, fireworks, black hole, water and more.",
-  "language": "HTML",
-  "site": "https://satisfaction.giamat13.com",
-  "download": "https://github.com/giamat13/satisfaction-things/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/satisfaction-things",
-  "pushed": "2026-12-19T19:14:48Z"
  },
  {
   "name": "Warp-for-garmin",
@@ -359,17 +381,6 @@
   "release": false,
   "source": "https://github.com/giamat13/etibox",
   "pushed": "2026-12-05T15:08:41Z"
- },
- {
-  "name": "dictionary-tetra",
-  "title": "dictionary tetra",
-  "description": "",
-  "language": "HTML",
-  "site": "https://tetraism.github.io/dictionary-tetra/",
-  "download": "https://github.com/Tetraism/dictionary-tetra/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/Tetraism/dictionary-tetra",
-  "pushed": "2026-12-04T19:14:00Z"
  },
  {
   "name": "agent-dashboard",
@@ -1089,28 +1100,6 @@
   "pushed": "2026-09-11T13:15:16Z"
  },
  {
-  "name": "tetraism-calendar-for-garmin",
-  "title": "tetraism calendar for garmin",
-  "description": "",
-  "language": "Monkey C",
-  "site": null,
-  "download": "https://github.com/Tetraism/tetraism-calendar-for-garmin/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/Tetraism/tetraism-calendar-for-garmin",
-  "pushed": "2026-09-11T11:39:53Z"
- },
- {
-  "name": "calendar",
-  "title": "calendar",
-  "description": "",
-  "language": "HTML",
-  "site": "https://tetraism.github.io/calendar/",
-  "download": "https://github.com/Tetraism/calendar/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/Tetraism/calendar",
-  "pushed": "2026-09-11T08:50:16Z"
- },
- {
   "name": "Parkour",
   "title": "Parkour",
   "description": "",
@@ -1293,17 +1282,6 @@
   "pushed": "2026-08-11T17:58:23Z"
  },
  {
-  "name": "new-keyborad",
-  "title": "new keyborad",
-  "description": "",
-  "language": "HTML",
-  "site": "https://tetraism.github.io/new-keyborad/",
-  "download": "https://github.com/Tetraism/new-keyborad/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/Tetraism/new-keyborad",
-  "pushed": "2026-08-08T14:46:14Z"
- },
- {
   "name": "chess-vs-claude",
   "title": "chess vs claude",
   "description": "",
@@ -1346,17 +1324,6 @@
   "release": false,
   "source": "https://github.com/giamat13/youtube2-concept",
   "pushed": "2026-08-01T09:20:40Z"
- },
- {
-  "name": "AI-teacher",
-  "title": "AI teacher",
-  "description": "",
-  "language": "JavaScript",
-  "site": null,
-  "download": "https://github.com/Tetraism/AI-teacher/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/Tetraism/AI-teacher",
-  "pushed": "2026-07-30T11:59:05Z"
  },
  {
   "name": "minecraft-alone-pull",
@@ -2113,17 +2080,6 @@
   "pushed": "2026-03-24T16:48:11Z"
  },
  {
-  "name": "tetris-numbers_chrome-extension",
-  "title": "tetris numbers chrome extension",
-  "description": "",
-  "language": "JavaScript",
-  "site": "https://tetraism.github.io/tetris-numbers_chrome-extension/",
-  "download": "https://github.com/Tetraism/tetris-numbers_chrome-extension/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/Tetraism/tetris-numbers_chrome-extension",
-  "pushed": "2026-03-23T16:46:40Z"
- },
- {
   "name": "live-price-tracker-chrome-extension",
   "title": "live price tracker chrome extension",
   "description": "",
@@ -2310,17 +2266,6 @@
   "release": false,
   "source": "https://github.com/giamat13/Bee-nest-game",
   "pushed": "2026-02-26T16:16:38Z"
- },
- {
-  "name": "basketball-simulator",
-  "title": "basketball simulator",
-  "description": "",
-  "language": "HTML",
-  "site": "https://basketball.giamat13.com/",
-  "download": "https://github.com/giamat13/basketball-simulator/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/basketball-simulator",
-  "pushed": "2026-02-14T10:24:16Z"
  },
  {
   "name": "Computer-turn",
