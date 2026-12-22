@@ -75,7 +75,7 @@ for (const r of repos) {
     categories: categorize({ name: r.name, description: r.description ?? '', language: r.language ?? '', topics: ownTopics(r) }, overrides, add, remove),
     // the repo's About > Website wins; otherwise the GitHub Pages URL (checked for redirects below)
     site: home || (r.has_pages ? `https://${r.owner.login.toLowerCase()}.github.io/${r.name}/` : null), fromHome: !!home && !/\.github\.io(\/|$)/.test(home),
-    download, release: !!assets.length, ...(featured.includes(r.name) && { featured: true }), ...(assets.length && { assets }), source: r.html_url, pushed: r.pushed_at, created: r.created_at,
+    download, release: !!assets.length, ...((featured.includes(r.name) || ownTopics(r).includes('featured')) && { featured: true }), ...(assets.length && { assets }), source: r.html_url, pushed: r.pushed_at, created: r.created_at,
   });
 }
 const texts = new Map(out.map((p) => [p.name, '']));
