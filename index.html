@@ -95,6 +95,7 @@ select{padding:9px 12px;border:2px solid var(--ink);border-radius:999px;backgrou
 .rows{margin:0;padding:0;list-style:none;border-top:2px solid var(--ink)}
 .row{display:grid;grid-template-columns:minmax(0,1fr) 7rem 4rem 19.5rem;align-items:center;gap:6px 20px;padding:14px 10px;border-bottom:1px solid var(--rule)}
 .row:hover{background:var(--yellow)}
+.name h3 a{color:inherit;text-decoration:none}.name h3 a:hover{text-decoration:underline}
 .name h3{margin:0;font-size:1.2rem;font-weight:700;line-height:1.3;overflow-wrap:anywhere}
 .live .name h3 span{background:linear-gradient(transparent 50%,var(--pink-wash) 50%)}
 .name p{margin:4px 0 0;color:var(--ink-soft);font-size:1rem;max-width:65ch}
@@ -242,7 +243,7 @@ const day=d=>new Date(d).toLocaleDateString('en-US',{month:'short',day:'numeric'
 const btn=(h,t,main)=>`<a class="btn${main?' main':''}" href="${esc(h)}">${t}</a>`;
 const download=p=>p.assets?.length>1?`<details class="downloads"><summary class="btn${p.site?'':' main'}">Download</summary><div class="download-menu">${p.assets.map(a=>`<a href="${esc(a.url)}">${esc(a.name)}</a>`).join('')}</div></details>`:btn(p.release&&!p.assets?`${p.source}/releases/latest`:p.download,p.release?'Download':'Download ZIP',!p.site);
 const row=p=>`<li class="row${p.site?' live':''}">
-<div class="name">${p.thumb?`<img class="thumb" src="${esc(p.thumb)}" alt="" width="160" height="100">`:''}<div><h3><span>${esc(p.title)}</span>${Object.keys(TAGS).filter(t=>has(p,t)).map(t=>`<b class="tag t-${t}">${TAGS[t][0]}</b>`).join('')}${catsOf(p).filter(c=>c!=='other'&&CATS[c]).map(c=>`<b class="tag t-${c}">${CATS[c][0]}</b>`).join('')}</h3>${p.description?`<p>${esc(p.description)}</p>`:''}</div></div>
+<div class="name">${p.thumb?`<img class="thumb" src="${esc(p.thumb)}" alt="" width="160" height="100">`:''}<div><h3><a href="/p/${encodeURIComponent(p.name)}"><span>${esc(p.title)}</span></a>${Object.keys(TAGS).filter(t=>has(p,t)).map(t=>`<b class="tag t-${t}">${TAGS[t][0]}</b>`).join('')}${catsOf(p).filter(c=>c!=='other'&&CATS[c]).map(c=>`<b class="tag t-${c}">${CATS[c][0]}</b>`).join('')}</h3>${p.description?`<p>${esc(p.description)}</p>`:''}</div></div>
 <span class="lang">${esc(p.language||'Other')}</span><time class="when" datetime="${esc(p.pushed)}">${day(p.pushed)}</time>
 <div class="acts">${p.site?btn(p.site,'Open site',1):''}${download(p)}<a class="src" href="${esc(p.source)}">Source</a></div></li>`;
 
