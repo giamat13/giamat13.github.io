@@ -3,12 +3,23 @@
   "name": "basketball-simulator",
   "title": "basketball simulator",
   "description": "Fast-action browser basketball game with country opponents and player upgrades.",
-  "language": "HTML",
+  "language": "JavaScript",
   "site": "https://basketball.giamat13.com",
   "download": "https://github.com/giamat13/basketball-simulator/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/basketball-simulator",
-  "pushed": "2026-12-22T12:57:11Z"
+  "pushed": "2026-12-22T13:03:11Z"
+ },
+ {
+  "name": "new-year",
+  "title": "new year",
+  "description": "Countdown to midnight with interactive fireworks, fountains and sparks.",
+  "language": "JavaScript",
+  "site": "https://newyear.giamat13.com",
+  "download": "https://github.com/giamat13/new-year/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/new-year",
+  "pushed": "2026-12-22T13:01:23Z"
  },
  {
   "name": "rush2sunset",
@@ -20,17 +31,6 @@
   "release": false,
   "source": "https://github.com/giamat13/rush2sunset",
   "pushed": "2026-12-22T12:46:50Z"
- },
- {
-  "name": "new-year",
-  "title": "new year",
-  "description": "Countdown to midnight with interactive fireworks, fountains and sparks.",
-  "language": "JavaScript",
-  "site": "https://newyear.giamat13.com",
-  "download": "https://github.com/giamat13/new-year/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/new-year",
-  "pushed": "2026-12-22T12:43:39Z"
  },
  {
   "name": "satisfaction-things",
@@ -1528,17 +1528,6 @@
   "release": false,
   "source": "https://github.com/giamat13/Trivia-minecraft",
   "pushed": "2026-06-29T08:22:46Z"
- },
- {
-  "name": "ranking-game",
-  "title": "ranking game",
-  "description": "",
-  "language": "HTML",
-  "site": "https://tsipkat16.github.io/ranking-game/",
-  "download": "https://github.com/Tsipkat16/ranking-game/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/Tsipkat16/ranking-game",
-  "pushed": "2026-06-27T05:49:59Z"
  },
  {
   "name": "microbit-shortcuts",
