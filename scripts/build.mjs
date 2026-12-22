@@ -1,6 +1,7 @@
 // Builds projects.json from the GitHub API + names.json. Run: node scripts/build.mjs (needs GITHUB_TOKEN for no rate limit)
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { categorize } from './categories.mjs';
+import { syncTopics } from './topics.mjs';
 import { addExtras, addSimilar, checkSite, feed } from './extras.mjs';
 const USER = 'GIAMAT13', SITE = 'giamat13.github.io';
 const h = { 'User-Agent': 'projects-site', ...(process.env.GITHUB_TOKEN && { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` }) };
@@ -59,6 +60,9 @@ for (const full of cand) {
   if (mine / con.reduce((n, c) => n + c.contributions, 0) >= MIN_SHARE) repos.push(r);
 }
 
+const topicState = existsSync('topics.json') ? JSON.parse(readFileSync('topics.json', 'utf8')) : {};
+const ownTopics = (r) => (r.topics ?? []).filter((t) => !topicState[r.name]?.includes(t)); // without the ones the script added
+
 const out = [];
 for (const r of repos) {
   const rel = await api(`repos/${r.full_name}/releases/latest`);
@@ -68,14 +72,14 @@ for (const r of repos) {
   out.push({
     name: r.name, title: t.names?.[r.name] ?? r.name.replace(/[-_]/g, ' '),
     description: r.description ?? '', language: r.language ?? '',
-    categories: categorize({ name: r.name, description: r.description ?? '', language: r.language ?? '', topics: r.topics }, overrides, add, remove),
+    categories: categorize({ name: r.name, description: r.description ?? '', language: r.language ?? '', topics: ownTopics(r) }, overrides, add, remove),
     // the repo's About > Website wins; otherwise the GitHub Pages URL (checked for redirects below)
     site: home || (r.has_pages ? `https://${r.owner.login.toLowerCase()}.github.io/${r.name}/` : null), fromHome: !!home && !/\.github\.io(\/|$)/.test(home),
     download, release: !!assets.length, ...(featured.includes(r.name) && { featured: true }), ...(assets.length && { assets }), source: r.html_url, pushed: r.pushed_at, created: r.created_at,
   });
 }
 const texts = new Map(out.map((p) => [p.name, '']));
-const topicsOf = new Map(repos.map((r) => [r.name, r.topics]));
+const topicsOf = new Map(repos.map((r) => [r.name, ownTopics(r)]));
 for (let i = 0; i < out.length; i += 16) await Promise.all(out.slice(i, i + 16).map(async (p) => { texts.set(p.name, await addExtras(p, topicsOf.get(p.name), multiplayer, notMultiplayer)); }));
 // resolve in parallel batches
 for (let i = 0; i < out.length; i += 16) await Promise.all(out.slice(i, i + 16).map(async (p) => { if (p.site && !p.fromHome) p.site = await resolveSite(p.site); }));
@@ -83,6 +87,7 @@ for (let i = 0; i < out.length; i += 16) await Promise.all(out.slice(i, i + 16).
 for (const p of out) delete p.fromHome;
 // its own file: the home page does not need it
 writeFileSync('similar.json', JSON.stringify(addSimilar(out, texts)));
+if (process.env.TOPICS_TOKEN) writeFileSync('topics.json', JSON.stringify(await syncTopics(out, repos, topicState, USER, process.env.TOPICS_TOKEN), null, 1));
 out.sort((a, b) => b.pushed.localeCompare(a.pushed));
 writeFileSync('projects.json', JSON.stringify(out, null, 1));
 // keep the count in the static HTML (tab title, share preview, headline before JS runs) in sync

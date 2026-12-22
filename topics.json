@@ -1,0 +1,468 @@
+{
+ "2048": [
+  "game"
+ ],
+ "space-game": [
+  "game"
+ ],
+ "basketball-simulator": [
+  "game"
+ ],
+ "rush2sunset": [
+  "game"
+ ],
+ "PowerNap": [
+  "pc-tool"
+ ],
+ "chrismestyle-anything": [
+  "claude"
+ ],
+ "screen-time-track": [
+  "pc-tool"
+ ],
+ "x-explaind": [
+  "education"
+ ],
+ "last-ember": [
+  "game"
+ ],
+ "towerbridge-sim": [
+  "game"
+ ],
+ "HackerTyper2.0": [
+  "game"
+ ],
+ "triplan": [
+  "ai",
+  "web-tool"
+ ],
+ "Kidlearn": [
+  "education",
+  "game"
+ ],
+ "homework-easy-times": [
+  "education",
+  "web-tool"
+ ],
+ "flight-sim": [
+  "game"
+ ],
+ "learnote": [
+  "education"
+ ],
+ "monkeyC-design-skill": [
+  "claude",
+  "garmin"
+ ],
+ "gamepad-for-vscode": [
+  "claude",
+  "pc-tool"
+ ],
+ "wrapped-anything-claude": [
+  "claude"
+ ],
+ "Vortex-spinning-top": [
+  "3d"
+ ],
+ "etibox": [
+  "3d"
+ ],
+ "agent-dashboard": [
+  "claude"
+ ],
+ "realistic-minecraft-xray": [
+  "minecraft"
+ ],
+ "commitpush-mod": [
+  "claude"
+ ],
+ "claude-translate-mod": [
+  "claude"
+ ],
+ "preprompt-claude-mod": [
+  "claude"
+ ],
+ "spotify-wrapped-style-stats-claude-skill": [
+  "claude"
+ ],
+ "desktop-pet": [
+  "pc-tool"
+ ],
+ "steam-deals": [
+  "web-tool"
+ ],
+ "claude-talk": [
+  "claude"
+ ],
+ "chess-set-ai": [
+  "3d",
+  "ai",
+  "game"
+ ],
+ "chess-set-naama": [
+  "3d",
+  "game"
+ ],
+ "ai-cost-per-task-charts": [
+  "ai"
+ ],
+ "bambu-widget": [
+  "3d",
+  "pc-tool"
+ ],
+ "lie-detector4garmin": [
+  "garmin"
+ ],
+ "chess-set-template": [
+  "3d",
+  "game"
+ ],
+ "calc-for-garmin": [
+  "garmin"
+ ],
+ "gh-release-skill": [
+  "claude"
+ ],
+ "photag": [
+  "pc-tool"
+ ],
+ "claude-business-sim": [
+  "ai",
+  "game"
+ ],
+ "mind-galaxy": [
+  "ai",
+  "claude"
+ ],
+ "create-connector-skill": [
+  "claude"
+ ],
+ "more-easter-eggs4google": [
+  "pc-tool"
+ ],
+ "HP-librery": [
+  "claude",
+  "harry-potter"
+ ],
+ "clone-orchestrator": [
+  "claude"
+ ],
+ "handy": [
+  "pc-tool"
+ ],
+ "runsearch": [
+  "pc-tool"
+ ],
+ "better-xbox-mode": [
+  "pc-tool"
+ ],
+ "wait-rest": [
+  "claude"
+ ],
+ "context-dashboard-claude": [
+  "claude"
+ ],
+ "turnfall": [
+  "game"
+ ],
+ "Automatic-perfect-circle": [
+  "pc-tool"
+ ],
+ "bg-cmd-for-claude": [
+  "claude",
+  "pc-tool"
+ ],
+ "Ytdlp-ui": [
+  "pc-tool"
+ ],
+ "semantle-word-hunter": [
+  "ai"
+ ],
+ "ollama-chat": [
+  "ai"
+ ],
+ "quantum-alarm": [
+  "garmin"
+ ],
+ "blocky13": [
+  "minecraft"
+ ],
+ "HP-spells-sim": [
+  "game",
+  "harry-potter"
+ ],
+ "info-keeper-for-garmin": [
+  "garmin"
+ ],
+ "Charging-screen": [
+  "garmin"
+ ],
+ "I-PC": [
+  "pc-tool"
+ ],
+ "Weather-for-garmin": [
+  "garmin"
+ ],
+ "Giamat13-claude-skill": [
+  "claude"
+ ],
+ "100RAMoptimal": [
+  "pc-tool"
+ ],
+ "School-timetable": [
+  "education",
+  "garmin"
+ ],
+ "Minerva": [
+  "ai"
+ ],
+ "Parkour": [
+  "game",
+  "garmin"
+ ],
+ "pong-for-garmin": [
+  "game",
+  "garmin"
+ ],
+ "town": [
+  "game"
+ ],
+ "steps-reminder-for-garmin": [
+  "garmin"
+ ],
+ "food-piramide": [
+  "education"
+ ],
+ "life-sim": [
+  "game"
+ ],
+ "burschool": [
+  "education"
+ ],
+ "factory-manager": [
+  "game"
+ ],
+ "mazai": [
+  "ai",
+  "game"
+ ],
+ "Better-ai-overview": [
+  "ai"
+ ],
+ "lan-chat-overlay": [
+  "pc-tool"
+ ],
+ "chess-vs-claude": [
+  "ai",
+  "game"
+ ],
+ "password-crack": [
+  "web-tool"
+ ],
+ "minecraft-alone-pull": [
+  "minecraft"
+ ],
+ "minecraft-food-mod": [
+  "minecraft"
+ ],
+ "pizza-calc": [
+  "web-tool"
+ ],
+ "camman18-golden-dandelion": [
+  "minecraft"
+ ],
+ "clonerURL": [
+  "pc-tool"
+ ],
+ "bestAI": [
+  "ai"
+ ],
+ "football-live-stats": [
+  "web-tool"
+ ],
+ "resource-packs-minecraft-LAVACHICKEN-name": [
+  "minecraft"
+ ],
+ "Solar-system-model": [
+  "education"
+ ],
+ "MaraudersMapHP": [
+  "harry-potter"
+ ],
+ "dnd-helper": [
+  "game"
+ ],
+ "resource-packs-minecraft-manager": [
+  "minecraft"
+ ],
+ "LandAndCityOnline": [
+  "game"
+ ],
+ "deep-research": [
+  "claude"
+ ],
+ "ai-model": [
+  "ai"
+ ],
+ "Weather-mod-MC": [
+  "minecraft"
+ ],
+ "Trivia-minecraft": [
+  "game",
+  "minecraft"
+ ],
+ "microbit-shortcuts": [
+  "pc-tool"
+ ],
+ "gamepad-support-for-chrome": [
+  "pc-tool"
+ ],
+ "stoputer": [
+  "pc-tool"
+ ],
+ "Galgochim-MC": [
+  "minecraft"
+ ],
+ "more-totems": [
+  "minecraft"
+ ],
+ "Catching-a-mouse": [
+  "game"
+ ],
+ "giamat-travel": [
+  "minecraft"
+ ],
+ "datapack-minecraft-makesence": [
+  "minecraft"
+ ],
+ "HarryPotter4CMD": [
+  "harry-potter"
+ ],
+ "Tanakh-Sim": [
+  "education",
+  "game"
+ ],
+ "chess-for-garmin": [
+  "game",
+  "garmin"
+ ],
+ "srl-eraser": [
+  "3d"
+ ],
+ "URL2GLB": [
+  "3d"
+ ],
+ "3dpaint": [
+  "3d"
+ ],
+ "big-telegram": [
+  "pc-tool"
+ ],
+ "onshape2unshape": [
+  "3d"
+ ],
+ "pi-calc": [
+  "education"
+ ],
+ "bomb-sim": [
+  "game"
+ ],
+ "heollama": [
+  "ai"
+ ],
+ "AI-skill-reservoir": [
+  "ai",
+  "claude"
+ ],
+ "0temp_ai-skill": [
+  "ai",
+  "claude"
+ ],
+ "pose-controlled-subway-surfers": [
+  "game"
+ ],
+ "statsme": [
+  "web-tool"
+ ],
+ "the-password-game": [
+  "game"
+ ],
+ "py2exe": [
+  "pc-tool"
+ ],
+ "del100": [
+  "pc-tool"
+ ],
+ "PC-app-priority-manager": [
+  "pc-tool"
+ ],
+ "timelaps-screenshot": [
+  "pc-tool"
+ ],
+ "qStats": [
+  "web-tool"
+ ],
+ "telegram-bot-cmd": [
+  "pc-tool"
+ ],
+ "transcriber": [
+  "web-tool"
+ ],
+ "logging-ram-cpu": [
+  "pc-tool"
+ ],
+ "update-all-apps": [
+  "pc-tool"
+ ],
+ "removing_bad_trends_and_curses_chrome_extension": [
+  "pc-tool"
+ ],
+ "the-periodic-table": [
+  "education"
+ ],
+ "live-price-tracker-chrome-extension": [
+  "pc-tool"
+ ],
+ "broken-phone-translate": [
+  "game"
+ ],
+ "decimal-clock-for-garmin": [
+  "garmin"
+ ],
+ "snake": [
+  "game"
+ ],
+ "tetris": [
+  "game"
+ ],
+ "money-save-stats": [
+  "web-tool"
+ ],
+ "ai-private-bot": [
+  "ai"
+ ],
+ "garden-game": [
+  "game"
+ ],
+ "Bee-nest-game": [
+  "game"
+ ],
+ "Computer-turn": [
+  "pc-tool"
+ ],
+ "codeing-resources": [
+  "education"
+ ],
+ "fake-virus-chrome-setup": [
+  "pc-tool"
+ ],
+ "live-server-HTML-creator": [
+  "pc-tool"
+ ],
+ "minecraft-resource-packs-unites": [
+  "minecraft"
+ ],
+ "chess-PGN-viewer": [
+  "game"
+ ]
+}

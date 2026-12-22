@@ -1,55 +1,172 @@
 {
   "_note": "Manual category fixes: \"repo-name\": [\"games\", \"pc\"]. Replaces the automatic result. Ids: games, garmin, minecraft, claude, pc, study, hp, 3d, web, other. featured = repos shown at the top of the page; multiplayer = games the automatic check misses.",
-  "featured": ["space-game", "Kidlearn", "HackerTyper2.0", "homework-easy-times"],
-  "multiplayer": ["LandAndCityOnline", "last-ember"],
+  "featured": [
+    "space-game",
+    "Kidlearn",
+    "HackerTyper2.0",
+    "homework-easy-times"
+  ],
+  "multiplayer": [
+    "LandAndCityOnline",
+    "last-ember"
+  ],
   "repos": {
-    "town": ["games"],
-    "factory-manager": ["games"],
-    "LandAndCityOnline": ["games"],
-    "Main-site": ["games"],
-    "broken-phone-translate": ["games"],
-    "pose-controlled-subway-surfers": ["games"],
-    "dnd-helper": ["games"],
-    "DND-helper": ["games"],
-    "mazai": ["games"],
-    "echosysim": ["games", "study"],
-    "food-piramide": ["study"],
-    "srl-eraser": ["3d"],
-    "stoputer": ["pc"],
-    "big-telegram": ["pc"],
-    "clonerURL": ["pc"],
-    "del100": ["pc"],
-    "more-easter-eggs4google": ["pc"],
-    "chrismestyle-anything": ["claude"],
-    "commitpush-mod": ["claude"],
-    "agent-dashboard": ["claude"],
-    "wait-rest": ["claude"],
-    "clone-orchestrator": ["claude"],
-    "deep-research": ["claude"],
-    "claude-translate-mod": ["claude"],
-    "mind-galaxy": ["claude"],
-    "HP-librery": ["hp", "claude"],
-    "chess-vs-claude": ["games"],
-    "claude-business-sim": ["games"],
-    "turnfall": ["games"],
-    "Warp": ["games"],
-    "Warp-desktop": ["games", "pc"],
-    "blocky13": ["minecraft"],
-    "giamat-travel": ["minecraft"],
-    "camman18-golden-dandelion": ["minecraft"],
-    "photag": ["pc"],
-    "handy": ["pc"],
-    "runsearch": ["pc"],
-    "100RAMoptimal": ["pc"],
-    "lan-chat-overlay": ["pc"],
-    "Computer-turn": ["pc"],
-    "update-all-apps": ["pc"],
-    "live-server-HTML-creator": ["pc"],
-    "Automatic-perfect-circle": ["pc"],
-    "microbit-shortcuts": ["pc"],
-    "bambu-widget": ["pc", "3d"],
-    "etibox": ["3d"],
-    "our-songs-notes": ["study"],
-    "codeing-resources": ["study"]
-  }
+    "town": [
+      "games"
+    ],
+    "factory-manager": [
+      "games"
+    ],
+    "LandAndCityOnline": [
+      "games"
+    ],
+    "Main-site": [
+      "games"
+    ],
+    "broken-phone-translate": [
+      "games"
+    ],
+    "pose-controlled-subway-surfers": [
+      "games"
+    ],
+    "dnd-helper": [
+      "games"
+    ],
+    "DND-helper": [
+      "games"
+    ],
+    "mazai": [
+      "games"
+    ],
+    "echosysim": [
+      "games",
+      "study"
+    ],
+    "food-piramide": [
+      "study"
+    ],
+    "srl-eraser": [
+      "3d"
+    ],
+    "stoputer": [
+      "pc"
+    ],
+    "big-telegram": [
+      "pc"
+    ],
+    "clonerURL": [
+      "pc"
+    ],
+    "del100": [
+      "pc"
+    ],
+    "more-easter-eggs4google": [
+      "pc"
+    ],
+    "chrismestyle-anything": [
+      "claude"
+    ],
+    "commitpush-mod": [
+      "claude"
+    ],
+    "agent-dashboard": [
+      "claude"
+    ],
+    "wait-rest": [
+      "claude"
+    ],
+    "clone-orchestrator": [
+      "claude"
+    ],
+    "deep-research": [
+      "claude"
+    ],
+    "claude-translate-mod": [
+      "claude"
+    ],
+    "mind-galaxy": [
+      "claude"
+    ],
+    "HP-librery": [
+      "hp",
+      "claude"
+    ],
+    "chess-vs-claude": [
+      "games"
+    ],
+    "claude-business-sim": [
+      "games"
+    ],
+    "turnfall": [
+      "games"
+    ],
+    "Warp": [
+      "games"
+    ],
+    "Warp-desktop": [
+      "games",
+      "pc"
+    ],
+    "blocky13": [
+      "minecraft"
+    ],
+    "giamat-travel": [
+      "minecraft"
+    ],
+    "camman18-golden-dandelion": [
+      "minecraft"
+    ],
+    "photag": [
+      "pc"
+    ],
+    "handy": [
+      "pc"
+    ],
+    "runsearch": [
+      "pc"
+    ],
+    "100RAMoptimal": [
+      "pc"
+    ],
+    "lan-chat-overlay": [
+      "pc"
+    ],
+    "Computer-turn": [
+      "pc"
+    ],
+    "update-all-apps": [
+      "pc"
+    ],
+    "live-server-HTML-creator": [
+      "pc"
+    ],
+    "Automatic-perfect-circle": [
+      "pc"
+    ],
+    "microbit-shortcuts": [
+      "pc"
+    ],
+    "bambu-widget": [
+      "pc",
+      "3d"
+    ],
+    "etibox": [
+      "3d"
+    ],
+    "our-songs-notes": [
+      "study"
+    ],
+    "codeing-resources": [
+      "study"
+    ]
+  },
+  "add": {
+    "space-game": [
+      "web"
+    ],
+    "new-year": [
+      "web"
+    ]
+  },
+  "remove": {}
 }

@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node scripts/build.mjs
-        env: { GITHUB_TOKEN: '${{ secrets.GITHUB_TOKEN }}' }
+        env: { GITHUB_TOKEN: '${{ secrets.GITHUB_TOKEN }}', TOPICS_TOKEN: '${{ secrets.TOPICS_TOKEN }}' }
       - name: thumbnails
         continue-on-error: true
         run: node scripts/thumbs.mjs
@@ -43,6 +43,7 @@ jobs:
           git config user.name github-actions
           git config user.email github-actions@users.noreply.github.com
           git add projects.json index.html og.png sitemap.xml feed.xml similar.json
+          [ -f topics.json ] && git add topics.json
           [ -d thumbs ] && git add -A thumbs
           git diff --cached --quiet || (git commit -m "update projects" && git pull --rebase && git push)
       # IndexNow: one ping tells Bing, Yandex, Naver and Seznam the page changed (free)
