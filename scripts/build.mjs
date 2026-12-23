@@ -37,13 +37,8 @@ for (let p = 1; ; p++) {
   if (page.length < 100) break;
 }
 
-// forks: the list endpoint has no origin, and an untouched fork is not my work, so keep only forks with commits of their own
-for (let i = repos.length - 1; i >= 0; i--) {
-  if (!repos[i].fork) continue;
-  const r = await api(`repos/${repos[i].full_name}`);
-  const cmp = r?.parent && await api(`repos/${r.parent.full_name}/compare/${r.parent.default_branch}...${r.owner.login}:${r.default_branch}`);
-  if (cmp?.ahead_by) repos[i] = r; else repos.splice(i, 1);
-}
+// the list endpoint does not say what a fork was forked from
+for (const [i, r] of repos.entries()) if (r.fork) repos[i] = (await api(`repos/${r.full_name}`)) ?? r;
 
 // repos of other people / organisations where I committed (public ones; the search API returns at most 1000 commits per account)
 const seen = new Set(repos.map((r) => r.full_name.toLowerCase()));
