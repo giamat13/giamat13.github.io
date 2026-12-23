@@ -447,5 +447,18 @@
  ],
  "thread-in-the-dark": [
   "game"
+ ],
+ "baritone": [
+  "game"
+ ],
+ "bikenyc-offline": [
+  "game",
+  "pc-tool"
+ ],
+ "The-Powder-Toy": [
+  "pc-tool"
+ ],
+ "usage-limit-reducer": [
+  "claude"
  ]
 }

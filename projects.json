@@ -1,5 +1,23 @@
 [
  {
+  "name": "bikenyc-offline",
+  "title": "bikenyc offline",
+  "description": "Complete offline mirror (~92 MB, 499 files) of bikenyc.netlify.app — Ride a bike through New York, a 3D Manhattan cycling game built from open map data. Includes screenshots.",
+  "language": "",
+  "categories": [
+   "games",
+   "pc"
+  ],
+  "site": "https://bikenyc.giamat13.com",
+  "download": "https://github.com/giamat13/bikenyc-offline/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/bikenyc-offline",
+  "fork": "https://github.com/markldn/bikenyc-offline",
+  "pushed": "2026-12-23T15:36:10Z",
+  "created": "2026-12-23T15:22:25Z",
+  "thumb": "thumbs/bikenyc-offline.png?v=1798040170000-5"
+ },
+ {
   "name": "thread-in-the-dark",
   "title": "thread in the dark",
   "description": "A Thread in the Dark / חוט בחושך: a first-person echolocation stealth game in the Minotaur's labyrinth. Single HTML file, WebGL.",
@@ -1849,6 +1867,22 @@
   "created": "2026-07-30T09:25:35Z"
  },
  {
+  "name": "baritone",
+  "title": "baritone",
+  "description": "google maps for block game",
+  "language": "Java",
+  "categories": [
+   "games"
+  ],
+  "site": null,
+  "download": "https://github.com/giamat13/baritone/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/baritone",
+  "fork": "https://github.com/cabaletta/baritone",
+  "pushed": "2026-07-29T14:31:16Z",
+  "created": "2026-07-26T19:27:15Z"
+ },
+ {
   "name": "minecraft-food-mod",
   "title": "minecraft food mod",
   "description": "",
@@ -1914,6 +1948,22 @@
   "source": "https://github.com/giamat13/clonerURL",
   "pushed": "2026-07-18T18:52:54Z",
   "created": "2026-07-18T09:12:55Z"
+ },
+ {
+  "name": "The-Powder-Toy",
+  "title": "The Powder Toy",
+  "description": "Written in C++ and using SDL, The Powder Toy is a desktop version of the classic 'falling sand' physics sandbox, it simulates air pressure and velocity as well as heat.",
+  "language": "C++",
+  "categories": [
+   "pc"
+  ],
+  "site": null,
+  "download": "https://github.com/giamat13/The-Powder-Toy/archive/refs/heads/master.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/The-Powder-Toy",
+  "fork": "https://github.com/The-Powder-Toy/The-Powder-Toy",
+  "pushed": "2026-07-18T17:24:36Z",
+  "created": "2026-07-14T17:01:19Z"
  },
  {
   "name": "bestAI",
@@ -2342,6 +2392,23 @@
   "created": "2026-05-22T13:08:24Z"
  },
  {
+  "name": "win12-demo",
+  "title": "win12 demo",
+  "description": "",
+  "language": "JavaScript",
+  "categories": [
+   "other"
+  ],
+  "site": "https://giamat13.github.io/win12-demo/",
+  "download": "https://github.com/giamat13/win12-demo/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/win12-demo",
+  "fork": "https://github.com/lttthedev/lttthedev.github.io",
+  "pushed": "2026-05-22T05:54:39Z",
+  "created": "2026-05-22T04:48:52Z",
+  "thumb": "thumbs/win12-demo.png?v=1779429279000-5"
+ },
+ {
   "name": "URL2GLB",
   "title": "URL2GLB",
   "description": "",
@@ -2539,6 +2606,23 @@
   "source": "https://github.com/giamatamat2013/madkol2.0",
   "pushed": "2026-05-09T14:16:51Z",
   "created": "2026-05-09T14:16:48Z"
+ },
+ {
+  "name": "usage-limit-reducer",
+  "title": "usage limit reducer",
+  "description": "A Claude Code skill that stops you from burning through your usage limit.",
+  "language": "Python",
+  "categories": [
+   "claude"
+  ],
+  "site": "https://www.youtube.com/@Dubibubii",
+  "download": "https://github.com/giamat13/usage-limit-reducer/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/usage-limit-reducer",
+  "fork": "https://github.com/Dubibubii/usage-limit-reducer",
+  "pushed": "2026-05-09T10:05:05Z",
+  "created": "2026-05-09T09:58:26Z",
+  "broken": true
  },
  {
   "name": "AI-skill-reservoir",
