@@ -14,7 +14,7 @@ document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest
 const XMAS_START=[11,1],XMAS_END=[11,26];/* [monthIndex, day] */
 function isChristmas(d=new Date()){const p=new URLSearchParams(location.search).get('christmas');if(p!==null)return p==='1';const t=d.getMonth()*100+d.getDate();return t>=XMAS_START[0]*100+XMAS_START[1]&&t<=XMAS_END[0]*100+XMAS_END[1]}
 // falling snow that piles up on the buttons; the pointer digs out only what it touches, undercut snow breaks into lumps that tumble, slide and spill,
-// and a sideways sweep rolls the snow into a ball that grows, can be pushed, and drops off the edge
+// and a sideways sweep rolls the snow into a ball that grows, can be pushed, and drops off the edge; the mouse can also pick a ball up, hold it in the air and throw it
 // debug, in the console: snow() piles up 15px (and turns the overlay on), snow(99) fills, snow(-99) clears
 let snowExtra=0,snowOn=false;
 function startSnow(){
@@ -24,7 +24,7 @@ function startSnow(){
   const COL=2,MAX=28,BALL=24,RATE=.15,DIG=11,TARGETS='.btn,.seg,.cats button,.search input,.bar select,.ny-cta';/* px; RATE: px per second; DIG: pointer radius; BALL: biggest ball radius */
   const cv=document.createElement('canvas'),g=cv.getContext('2d'),born=performance.now(),cats={},rnd=(a,b)=>a+Math.random()*(b-a);
   cv.className='xmas-snow';cv.setAttribute('aria-hidden','true');document.body.append(cv);
-  let W,H,last=born,path=[],px=null,py,pt,bits=[],balls=[],lumps=[];
+  let W,H,last=born,path=[],px=null,py,pt,bits=[],balls=[],lumps=[],held=null,dragged=false;
   const size=()=>{const d=devicePixelRatio||1;W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0)};
   size();addEventListener('resize',size);
 
@@ -185,13 +185,21 @@ function startSnow(){
     loosen(b.area,b.x,()=>b.y+rnd(-b.r,b.r),b.vx*.5,-60,null);for(const o of lumps.slice(-60))if(!o.age){o.x+=rnd(-b.r,b.r)*.7;o.vx+=rnd(-130,130);o.vy-=rnd(0,140)}
     for(let i=0;i<b.r&&bits.length<500;i++){const t=rnd(0,6.3),d=rnd(0,b.r);bits.push({x:b.x+Math.cos(t)*d,y:b.y+Math.sin(t)*d,vx:b.vx*.4+Math.cos(t)*rnd(20,170),vy:-rnd(20,220),r:1+Math.random()**2*5,a:1,img:clumps[Math.random()*10|0],rot:t,spin:rnd(-5,5)})}
   }
+  const ballAt=(x,y)=>balls.find(b=>Math.hypot(b.x-x,b.y-y)<b.r+6);
   function stepBall(b,ps,dt){
     b.area=Math.min(b.area,Math.PI*BALL*BALL);b.r+=(radius(b)-b.r)*Math.min(1,dt*14);
+    if(b===held){// floats after the pointer; the speed it has on release is the throw
+      const lim=v=>Math.max(-900,Math.min(900,v));
+      b.on=null;b.age=0;b.vx=lim((px-b.x)*18);b.vy=lim((py-b.y)*18);
+      b.x+=b.vx*dt;b.y+=b.vy*dt;b.rot+=b.vx*dt/Math.max(3,b.r)*.3;
+      return true;
+    }
     if(b.on&&!ps.includes(b.on))b.on=null;
     if(b.on){b.x+=b.on.dx;b.y+=b.on.dy}
     for(const s of path){
       const dx=b.x-s.x;
       if(Math.hypot(dx,b.y-s.y)>b.r+8)continue;
+      if(Math.hypot(s.vx,s.vy)<150){b.vx*=.8;b.age=0;continue}// a slow pointer calms the ball, so it can be grabbed
       if(s.vx*dx>0)b.vx+=(s.vx-b.vx)*.5;
       b.x+=Math.sign(dx||s.vx)*Math.min(4,b.r+8-Math.abs(dx));
       if(s.vy<-250){b.vy=s.vy*.45;b.on=null}
@@ -293,6 +301,14 @@ function startSnow(){
     px=e.clientX;py=e.clientY;pt=now;
   };
   addEventListener('pointermove',move,{passive:true});addEventListener('pointerdown',move,{passive:true});
+  // picking a ball up; a press without a drag still clicks the button under the ball
+  let gx,gy;
+  const drop=()=>{held=null};
+  addEventListener('pointerdown',e=>{dragged=false;if(e.pointerType==='mouse'&&e.button===0&&(held=ballAt(e.clientX,e.clientY)||null)){gx=e.clientX;gy=e.clientY}});
+  addEventListener('pointermove',e=>{if(!held)return;if(!(e.buttons&1))drop();else if(Math.hypot(e.clientX-gx,e.clientY-gy)>4)dragged=true});
+  addEventListener('pointerup',drop);addEventListener('pointercancel',drop);addEventListener('blur',drop);
+  addEventListener('mousedown',e=>{if(held)e.preventDefault()},true);// no text selection or link dragging
+  addEventListener('click',e=>{if(dragged&&e.detail){e.preventDefault();e.stopPropagation()}dragged=false},true);
 
   requestAnimationFrame(function frame(now){
     const dt=Math.max(0,Math.min(.05,(now-last)/1000));last=now;
@@ -313,9 +329,11 @@ function startSnow(){
     balls=balls.filter(b=>stepBall(b,ps,dt));
     balls=balls.filter(b=>{// touching balls join into the bigger one
       const o=balls.find(o=>o!==b&&o.area>b.area&&Math.hypot(o.x-b.x,o.y-b.y)<(o.r+b.r)*.8);
-      if(o)o.area+=b.area;return !o;
+      if(o){o.area+=b.area;if(b===held)held=o}return !o;
     });
     path=[];
+    const hand=held?'held':px!==null&&ballAt(px,py)?'over':'',root=document.documentElement;
+    if((root.dataset.ball||'')!==hand)root.dataset.ball=hand;
     g.clearRect(0,0,W,H);
     for(const p of ps){
       g.save();
@@ -471,6 +489,8 @@ footer a{color:var(--ink);text-underline-offset:4px}
 [data-season=christmas] .bar:after{content:"";position:absolute;left:0;right:0;top:100%;height:14px;pointer-events:none;animation:xmas-blink 1.6s ease-in-out infinite alternate;
   background:radial-gradient(circle at 12px 8px,#C62828 4px,transparent 5px) 0 0/96px 14px,radial-gradient(circle at 36px 8px,#F9A825 4px,transparent 5px) 0 0/96px 14px,radial-gradient(circle at 60px 8px,#2E7D32 4px,transparent 5px) 0 0/96px 14px,radial-gradient(circle at 84px 8px,#fff 4px,transparent 5px) 0 0/96px 14px,linear-gradient(#2E7D32,#2E7D32) 0 0/100% 2px no-repeat}
 [data-season=christmas] .xmas-snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9999}
+[data-ball=over] *{cursor:grab!important}
+[data-ball=held] *{cursor:grabbing!important}
 @keyframes xmas-blink{from{opacity:.55}}
 @media(prefers-reduced-motion:reduce){[data-season=christmas] .xmas-snow{display:none}[data-season=christmas] .bar:after{opacity:1}}
 
