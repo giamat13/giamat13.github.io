@@ -460,5 +460,8 @@
  ],
  "usage-limit-reducer": [
   "claude"
+ ],
+ "WinSDK---Native-Windows-SDK": [
+  "pc-tool"
  ]
 }
