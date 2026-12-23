@@ -13,55 +13,98 @@ document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest
 // Christmas overlay: window below (local time); ?christmas=1 / ?christmas=0 forces on/off
 const XMAS_START=[11,1],XMAS_END=[11,26];/* [monthIndex, day] */
 function isChristmas(d=new Date()){const p=new URLSearchParams(location.search).get('christmas');if(p!==null)return p==='1';const t=d.getMonth()*100+d.getDate();return t>=XMAS_START[0]*100+XMAS_START[1]&&t<=XMAS_END[0]*100+XMAS_END[1]}
-// falling snow that piles up on the buttons; the pointer knocks off only the part it passes over
-// debug, in the console: snow() piles up 5px (and turns the overlay on), snow(20) fills, snow(-20) clears
+// falling snow that piles up on the buttons; the pointer digs out only what it touches, and snow left hanging above falls
+// debug, in the console: snow() piles up 15px (and turns the overlay on), snow(99) fills, snow(-99) clears
 let snowExtra=0,snowOn=false;
 function startSnow(){
   document.documentElement.dataset.season='christmas';
   if(snowOn||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
   snowOn=true;
-  const COL=2,MAX=10,RATE=.06,TARGETS='.btn,.seg,.cats button,.search input,.bar select,.ny-cta';/* RATE: px per second */
+  const COL=2,MAX=48,RATE=.15,DIG=11,TARGETS='.btn,.seg,.cats button,.search input,.bar select,.ny-cta';/* px; RATE: px per second; DIG: pointer radius */
   const cv=document.createElement('canvas'),g=cv.getContext('2d'),born=performance.now(),cats={},rnd=(a,b)=>a+Math.random()*(b-a);
   cv.className='xmas-snow';cv.setAttribute('aria-hidden','true');document.body.append(cv);
   let W,H,last=born,path=[],px=null,py,pt,bits=[];
   const size=()=>{const d=devicePixelRatio||1;W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0)};
   size();addEventListener('resize',size);
-  const flake=y=>({x:rnd(0,W),y,vx:0,vy:rnd(45,100),r:rnd(2,4),ph:rnd(0,6)});
-  const flakes=Array.from({length:Math.min(60,Math.max(24,W/22|0))},()=>flake(rnd(-H,H)));
 
+  const sheet=(s,draw)=>{const c=document.createElement('canvas');c.width=c.height=s;draw(c.getContext('2d'));return c};
+  const soft=sheet(32,c=>{const r=c.createRadialGradient(14,13,1,16,16,16);r.addColorStop(0,'#fff');r.addColorStop(.4,'#F0F5FC');r.addColorStop(.7,'rgba(176,201,231,.6)');r.addColorStop(1,'rgba(150,182,220,0)');c.fillStyle=r;c.fillRect(0,0,32,32)});
+  const grain=g.createPattern(sheet(128,c=>{for(let i=0;i<900;i++){c.fillStyle=i%3?`rgba(110,146,192,${rnd(.05,.2)})`:`rgba(255,255,255,${rnd(.5,1)})`;const s=rnd(.6,1.9);c.fillRect(rnd(0,127),rnd(0,127),s,s)}}),'repeat');
+  const shade=g.createLinearGradient(0,-MAX,0,16);shade.addColorStop(0,'#FBFDFF');shade.addColorStop(.6,'#E6EFF9');shade.addColorStop(1,'#BDD1E9');
+
+  // z is depth: near flakes are bigger, faster and clearer
+  const flake=y=>{const z=Math.random()**2;return{x:rnd(-20,W+20),y,vy:35+z*75+rnd(0,15),r:1.6+z*3.4,a:.5+z*.5,ph:rnd(0,6),sw:rnd(8,26)}};
+  const flakes=Array.from({length:Math.min(90,Math.max(30,W/14|0))},()=>flake(rnd(-H,H)));
+
+  // a column is settled snow h, plus at most one loose chunk of height up, hanging gap above it and falling at v
   // the category buttons are rebuilt on every filter change, so their snow is kept by category
   function pile(el,r){
     const c=el.dataset.c,n=Math.ceil(r.width/COL);
     let p=c===undefined?el._snow:cats[c];
     if(!p||p.n!==n){
-      const old=p,rad=Math.min(parseFloat(getComputedStyle(el).borderTopLeftRadius)||0,r.height/2),h=new Float32Array(n),base=new Float32Array(n),cap=new Float32Array(n);
+      const old=p,rad=Math.min(parseFloat(getComputedStyle(el).borderTopLeftRadius)||0,r.height/2),f=()=>new Float32Array(n),seed=old?old.seed:rnd(0,99),max=Math.min(MAX,r.width*.45);
+      p={n,max,seed,k:1,h:f(),up:f(),gap:f(),v:f(),base:f(),cap:f(),t:old?old.t:born,extra:old?old.extra:0};
       for(let i=0;i<n;i++){
-        const d=Math.min(i+.5,n-i-.5)*COL,k=Math.max(0,rad-d);
-        base[i]=rad-Math.sqrt(Math.max(0,rad*rad-k*k));// follows the rounded corner
-        cap[i]=MAX*Math.min(1,Math.sqrt(d/14));
-        if(old)h[i]=old.h[i*old.n/n|0];
+        const d=Math.min(i+.5,n-i-.5)*COL,e=Math.max(0,rad-d),q=1-Math.min(1,d/max);
+        p.base[i]=rad-Math.sqrt(Math.max(0,rad*rad-e*e));// follows the rounded corner
+        p.cap[i]=max*Math.sqrt(1-q*q)*(.86+.09*Math.sin(i*.09+seed)+.05*Math.sin(i*.23+seed*2));
+        if(old)p.h[i]=old.h[i*old.n/n|0];
       }
-      p={n,h,base,cap,t:old?old.t:born,extra:old?old.extra:0,seed:rnd(0,99)};
       if(c===undefined)el._snow=p;else cats[c]=p;
     }
-    p.x=r.left;p.y=r.top;p.b=r.bottom;
+    p.x=r.left;p.y=r.top;p.b=r.bottom;p.r=r.right;
     return p;
   }
-  function bump(p,i,v){for(let k=-2;k<=2;k++){const j=i+k;if(j>=0&&j<p.n)p.h[j]=Math.min(p.cap[j],p.h[j]+v*(3-Math.abs(k))/3)}}
-  function grow(p,now){
-    const gap=(now-p.t)/1000,add=(gap>1?gap*RATE:0)+snowExtra-p.extra;
-    if(add)for(let i=0;i<p.n;i++)p.h[i]=Math.max(0,Math.min(p.cap[i],p.h[i]+add*(.8+.2*Math.sin(i*.23+p.seed)+.1*Math.sin(i*.71))));
-    if(gap<=1&&Math.random()<p.n*RATE*gap/1.5)bump(p,Math.random()*p.n|0,.5);
-    p.t=now;p.extra=snowExtra;
-    for(let i=1;i<p.n;i++){const d=p.h[i]-p.h[i-1];if(Math.abs(d)>2){const m=(d-Math.sign(d)*2)*.2;p.h[i]-=m;p.h[i-1]+=m}}// steep edges slide
+  const top=(p,i)=>p.up[i]?p.h[i]+p.gap[i]+p.up[i]:p.h[i];
+  function bump(p,i,v){
+    for(let k=-3;k<=3;k++){
+      const j=i+k;if(j<0||j>=p.n)continue;
+      const a=p.up[j]?p.up:p.h;a[j]+=Math.max(0,Math.min(p.cap[j]*p.k-p.h[j]-p.up[j],v*(4-Math.abs(k))/4));
+    }
   }
-  function wipe(p){
+  function grow(p,now,dt){
+    const {n,h,up,gap,v}=p,wait=(now-p.t)/1000,add=(wait>1?wait*RATE:0)+snowExtra-p.extra;
+    if(add)for(let i=0;i<n;i++){
+      h[i]=Math.max(0,h[i]+add*(.85+.15*Math.sin(i*.17+p.seed)));
+      if(add<0)up[i]=Math.max(0,up[i]+add);
+    }
+    if(wait<=1&&Math.random()<n*RATE*wait/2)bump(p,Math.random()*n|0,.5);
+    p.t=now;p.extra=snowExtra;
+    for(let i=0;i<n;i++){
+      h[i]=Math.min(h[i],p.cap[i]*p.k);
+      if(!up[i])continue;
+      v[i]+=700*dt;gap[i]-=v[i]*dt;
+      if(gap[i]<=0){
+        if(v[i]>50&&Math.random()<.25)puff(p,i,h[i],rnd(-70,70),-rnd(20,90));
+        h[i]+=up[i];up[i]=gap[i]=v[i]=0;
+      }
+    }
+    for(let i=1;i<n;i++){// banks that are too steep slide
+      if(up[i]||up[i-1])continue;
+      const d=h[i]-h[i-1];
+      if(Math.abs(d)>4){const m=(d-Math.sign(d)*4)*.2;h[i]-=m;h[i-1]+=m}
+    }
+  }
+  function puff(p,i,z,vx,vy){if(bits.length<500)bits.push({x:p.x+i*COL,y:p.y+p.base[i]-z,vx,vy,r:1.2+Math.random()**2*3.6,from:p})}
+  function dig(p){
+    const {h,up,gap,v}=p,clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
     for(const s of path){
-      if(s.y<p.y-MAX||s.y>p.b||s.x<p.x-8||s.x>p.x+p.n*COL+8)continue;
-      const a=Math.max(0,(s.x-p.x-8)/COL|0),b=Math.min(p.n-1,(s.x-p.x+8)/COL|0);
-      for(let i=a;i<=b;i++){
-        if(p.h[i]>.8&&bits.length<400)bits.push({x:p.x+i*COL,y:p.y+p.base[i]-rnd(0,p.h[i]),vx:s.vx*rnd(.15,.45)+rnd(-50,50),vy:s.vy*.2-rnd(30,150),r:rnd(1,2.4),from:p});
-        p.h[i]=0;
+      if(s.y<p.y-MAX*2-DIG||s.y>p.b||s.x<p.x-DIG||s.x>p.r+DIG)continue;
+      for(let i=Math.max(0,Math.ceil((s.x-p.x-DIG)/COL));i<p.n&&p.x+i*COL<s.x+DIG;i++){
+        const dx=p.x+i*COL-s.x,c=Math.sqrt(Math.max(0,DIG*DIG-dx*dx)),z=p.y+p.base[i]-s.y,z0=z-c,z1=z+c;
+        let cut=0;
+        if(up[i]){
+          const lo=h[i]+gap[i],hi=lo+up[i],a=clamp(z0,lo,hi),b=clamp(z1,lo,hi);
+          cut=b-a;up[i]-=cut;if(a===lo)gap[i]+=cut;
+          if(up[i]<.5)up[i]=gap[i]=v[i]=0;
+        }
+        const a=clamp(z0,0,h[i]),b=clamp(z1,0,h[i]),above=h[i]-b;
+        if(b>a){
+          cut+=b-a;
+          if(above>.5){up[i]+=above;gap[i]=b-a}else if(up[i])gap[i]+=h[i]-a;
+          h[i]=a;
+        }
+        for(let q=cut/5;q>Math.random();q--)puff(p,i,rnd(Math.max(0,z0),Math.max(0,z1)),s.vx*rnd(.1,.45)+rnd(-50,50),s.vy*.25-rnd(10,130));
       }
     }
   }
@@ -69,14 +112,30 @@ function startSnow(){
     for(const p of ps){
       const i=(o.x-p.x)/COL|0;
       if(o.x<p.x||i>=p.n||o.from===p||p.y<p.min)continue;
-      const y=p.y+p.base[i]-p.h[i];
+      const y=p.y+p.base[i]-top(p,i);
       if(oy<=y&&o.y>=y){bump(p,i,v);return true}
+    }
+  }
+  // one filled shape per run of columns that has snow between lo(i) and hi(i)
+  function strip(p,lo,hi){
+    for(let i=0;i<p.n;i++){
+      if(hi(i)-lo(i)<.5)continue;
+      const a=i;while(i<p.n&&hi(i)-lo(i)>=.5)i++;
+      const X=j=>(j+.5)*COL,Y=j=>p.base[j]-(hi(Math.max(a,j-1))+hi(j)*2+hi(Math.min(i-1,j+1)))/4;
+      g.beginPath();g.moveTo(X(a)-1,p.base[a]-lo(a)+1);
+      for(let j=a;j<i;j++)g.lineTo(X(j),Y(j));
+      g.lineTo(X(i-1)+1,p.base[i-1]-lo(i-1)+1);
+      for(let j=i-1;j>=a;j--)g.lineTo(X(j),p.base[j]-lo(j)+1);
+      g.closePath();
+      g.strokeStyle='rgba(120,156,202,.28)';g.lineWidth=3;g.stroke();// soft rim, so white snow shows on the white page
+      g.strokeStyle='rgba(120,156,202,.6)';g.lineWidth=1;g.stroke();
+      g.fillStyle=shade;g.fill();g.fillStyle=grain;g.fill();
     }
   }
   const move=e=>{
     const now=performance.now();
     if(px===null||now-pt>200||e.type==='pointerdown'){px=e.clientX;py=e.clientY;pt=now-16}
-    const dx=e.clientX-px,dy=e.clientY-py,dt=Math.max(8,now-pt)/1000,n=Math.ceil(Math.hypot(dx,dy)/6)||1,lim=v=>Math.max(-900,Math.min(900,v/dt));
+    const dx=e.clientX-px,dy=e.clientY-py,dt=Math.max(8,now-pt)/1000,n=Math.ceil(Math.hypot(dx,dy)/5)||1,lim=v=>Math.max(-900,Math.min(900,v/dt));
     for(let i=1;i<=n;i++)path.push({x:px+dx*i/n,y:py+dy*i/n,vx:lim(dx),vy:lim(dy)});
     px=e.clientX;py=e.clientY;pt=now;
   };
@@ -90,40 +149,39 @@ function startSnow(){
       if(!r.width||r.bottom<0||r.top>H+MAX)continue;
       const list=el.closest('#root');
       if(list&&(r.bottom<bar||menus.some(m=>r.left<m.right&&r.right>m.left&&r.top>m.top&&r.top<m.bottom)))continue;
-      const p=pile(el,r);p.min=list?bar:-1e9;// list rows scroll under the sticky bar
-      grow(p,now);wipe(p);ps.push(p);
+      const p=pile(el,r);p.min=list?bar:-1e9;ps.push(p);// list rows scroll under the sticky bar
+    }
+    for(const p of ps){
+      p.k=1;// a button right above leaves less room, so its label stays readable
+      for(const q of ps)if(q.min===p.min&&q.b<=p.y+1&&q.x<p.r&&q.r>p.x)p.k=Math.min(p.k,(p.y-q.b+5)/p.max);
+      dig(p);grow(p,now,dt);
     }
     path=[];
-    g.clearRect(0,0,W,H);g.fillStyle='#EAF2FB';g.strokeStyle='#86A8CF';g.lineWidth=1;
+    g.clearRect(0,0,W,H);
     for(const p of ps){
       g.save();
       if(p.min>0){g.beginPath();g.rect(0,p.min,W,H);g.clip()}
-      for(let i=0;i<p.n;i++){
-        if(p.h[i]<.4)continue;
-        const a=i;while(i<p.n&&p.h[i]>=.4)i++;
-        const X=j=>p.x+(j+.5)*COL;
-        g.beginPath();g.moveTo(X(a)-1,p.y+p.base[a]+1);
-        for(let j=a;j<i;j++)g.lineTo(X(j),p.y+p.base[j]-p.h[j]);
-        g.lineTo(X(i-1)+1,p.y+p.base[i-1]+1);g.stroke();
-        for(let j=i-1;j>=a;j--)g.lineTo(X(j),p.y+p.base[j]+1);
-        g.fill();
-      }
+      g.translate(p.x,p.y);
+      strip(p,()=>0,i=>p.h[i]);
+      strip(p,i=>p.h[i]+p.gap[i],i=>p.h[i]+p.gap[i]+p.up[i]);
       g.restore();
     }
-    const dot=o=>{g.beginPath();g.arc(o.x,o.y,o.r,0,7);g.stroke();g.fill()};
+    const dot=o=>g.drawImage(soft,o.x-o.r*1.3,o.y-o.r*1.3,o.r*2.6,o.r*2.6);
     for(const f of flakes){
-      const oy=f.y;f.y+=f.vy*dt;f.x+=Math.sin(now/900+f.ph)*14*dt;
-      if(f.y>H+5||land(f,oy,ps,1.2))Object.assign(f,flake(-6));else dot(f);
+      const oy=f.y;f.y+=f.vy*dt;f.x+=(Math.sin(now/1100+f.ph)*f.sw+Math.sin(now/7000)*12)*dt;
+      if(f.y>H+6||land(f,oy,ps,f.r*.5))Object.assign(f,flake(-8));else{g.globalAlpha=f.a;dot(f)}
     }
+    g.globalAlpha=1;
     bits=bits.filter(b=>{
-      const oy=b.y;b.vy+=900*dt;b.vx*=1-1.5*dt;b.x+=b.vx*dt;b.y+=b.vy*dt;
-      if(b.y>H+5||land(b,oy,ps,.4))return false;
+      const oy=b.y,drag=1-(4/b.r)*dt;// powder slows down faster than clumps
+      b.vy=(b.vy+800*dt)*drag;b.vx*=drag;b.x+=b.vx*dt;b.y+=b.vy*dt;
+      if(b.y>H+6||land(b,oy,ps,b.r*.3))return false;
       dot(b);return true;
     });
     requestAnimationFrame(frame);
   });
 }
-function snow(px=5){startSnow();snowExtra+=px;return snowOn?`${px>0?'+':''}${px}px of snow`:'Snow is off: the system asks for reduced motion'}
+function snow(px=15){startSnow();snowExtra+=px;return snowOn?`${px>0?'+':''}${px}px of snow`:'Snow is off: the system asks for reduced motion'}
 if(isChristmas()){document.documentElement.dataset.season='christmas';addEventListener('DOMContentLoaded',startSnow)}
 </script>
 <meta charset="utf-8">
