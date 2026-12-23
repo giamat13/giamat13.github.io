@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>GIAMAT13 - new projects</title><link>https://giamat13.com/</link><description>New projects by GIAMAT13</description>
+<item><title>thread in the dark</title><link>https://giamat13.com/p/thread-in-the-dark</link><guid>https://giamat13.com/p/thread-in-the-dark</guid><pubDate>Wed, 23 Dec 2026 14:49:21 GMT</pubDate><description>A Thread in the Dark / חוט בחושך: a first-person echolocation stealth game in the Minotaur's labyrinth. Single HTML file, WebGL.</description></item>
+<item><title>out of character</title><link>https://giamat13.com/p/out-of-character</link><guid>https://giamat13.com/p/out-of-character</guid><pubDate>Wed, 23 Dec 2026 12:31:28 GMT</pubDate><description>A 3D puppet-theatre game against a real neural network that learns your habits as you play.</description></item>
 <item><title>rush2sunset</title><link>https://giamat13.com/p/rush2sunset</link><guid>https://giamat13.com/p/rush2sunset</guid><pubDate>Tue, 22 Dec 2026 11:47:52 GMT</pubDate><description>Endless arcade racer into the sunset: four zones, garage, daily missions and a time sprint.</description></item>
 <item><title>PowerNap</title><link>https://giamat13.com/p/PowerNap</link><guid>https://giamat13.com/p/PowerNap</guid><pubDate>Mon, 21 Dec 2026 15:00:33 GMT</pubDate><description>PowerNap: automatic power saving for Windows (sleep, hibernate, GPU off, report)</description></item>
 <item><title>chrismestyle anything</title><link>https://giamat13.com/p/chrismestyle-anything</link><guid>https://giamat13.com/p/chrismestyle-anything</guid><pubDate>Mon, 21 Dec 2026 14:47:23 GMT</pubDate><description></description></item>
@@ -28,6 +30,4 @@
 <item><title>agent dashboard</title><link>https://giamat13.com/p/agent-dashboard</link><guid>https://giamat13.com/p/agent-dashboard</guid><pubDate>Thu, 05 Nov 2026 18:48:55 GMT</pubDate><description></description></item>
 <item><title>claude business sim</title><link>https://giamat13.com/p/claude-business-sim</link><guid>https://giamat13.com/p/claude-business-sim</guid><pubDate>Thu, 05 Nov 2026 14:46:24 GMT</pubDate><description></description></item>
 <item><title>mind galaxy</title><link>https://giamat13.com/p/mind-galaxy</link><guid>https://giamat13.com/p/mind-galaxy</guid><pubDate>Tue, 03 Nov 2026 16:53:33 GMT</pubDate><description></description></item>
-<item><title>more easter eggs4google</title><link>https://giamat13.com/p/more-easter-eggs4google</link><guid>https://giamat13.com/p/more-easter-eggs4google</guid><pubDate>Tue, 03 Nov 2026 13:03:24 GMT</pubDate><description></description></item>
-<item><title>create connector skill</title><link>https://giamat13.com/p/create-connector-skill</link><guid>https://giamat13.com/p/create-connector-skill</guid><pubDate>Tue, 03 Nov 2026 13:02:07 GMT</pubDate><description></description></item>
 </channel></rss>

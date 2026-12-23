@@ -440,5 +440,12 @@
  ],
  "chess-PGN-viewer": [
   "game"
+ ],
+ "out-of-character": [
+  "game",
+  "education"
+ ],
+ "thread-in-the-dark": [
+  "game"
  ]
 }

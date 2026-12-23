@@ -1,5 +1,84 @@
 [
  {
+  "name": "thread-in-the-dark",
+  "title": "thread in the dark",
+  "description": "A Thread in the Dark / חוט בחושך: a first-person echolocation stealth game in the Minotaur's labyrinth. Single HTML file, WebGL.",
+  "language": "HTML",
+  "categories": [
+   "games"
+  ],
+  "site": "https://threadark.giamat13.com",
+  "download": "https://github.com/giamat13/thread-in-the-dark/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/thread-in-the-dark",
+  "pushed": "2026-12-23T14:59:23Z",
+  "created": "2026-12-23T14:49:21Z",
+  "thumb": "thumbs/thread-in-the-dark.png?v=1798037963000-5"
+ },
+ {
+  "name": "last-ember",
+  "title": "last ember",
+  "description": "Last Ember - first-person Ice Age survival game (Unity 6 URP, Blender)",
+  "language": "C#",
+  "categories": [
+   "games"
+  ],
+  "site": "https://lastember.giamat13.com",
+  "download": "https://github.com/giamat13/last-ember/releases/download/v0.4.1.0/LastEmber-v0.4.1.0-android.apk",
+  "release": true,
+  "assets": [
+   {
+    "name": "LastEmber-v0.4.1.0-android.apk",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.1.0/LastEmber-v0.4.1.0-android.apk"
+   },
+   {
+    "name": "LastEmber-v0.4.1.0-mac.zip",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.1.0/LastEmber-v0.4.1.0-mac.zip"
+   },
+   {
+    "name": "LastEmber-v0.4.1.0-windows.zip",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.1.0/LastEmber-v0.4.1.0-windows.zip"
+   }
+  ],
+  "source": "https://github.com/giamat13/last-ember",
+  "pushed": "2026-12-23T14:28:02Z",
+  "created": "2026-11-27T17:42:20Z",
+  "multiplayer": true,
+  "thumb": "thumbs/last-ember.png?v=1798036082000-5"
+ },
+ {
+  "name": "out-of-character",
+  "title": "out of character",
+  "description": "A 3D puppet-theatre game against a real neural network that learns your habits as you play.",
+  "language": "JavaScript",
+  "categories": [
+   "games",
+   "study"
+  ],
+  "site": "https://outofcharacter.giamat13.com/",
+  "download": "https://github.com/giamat13/out-of-character/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/out-of-character",
+  "pushed": "2026-12-23T12:57:52Z",
+  "created": "2026-12-23T12:31:28Z",
+  "thumb": "thumbs/out-of-character.png?v=1798030672000-5"
+ },
+ {
+  "name": "more-easter-eggs4google",
+  "title": "more easter eggs4google",
+  "description": "",
+  "language": "JavaScript",
+  "categories": [
+   "pc"
+  ],
+  "site": null,
+  "download": "https://github.com/giamat13/more-easter-eggs4google/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/more-easter-eggs4google",
+  "pushed": "2026-12-23T11:05:21Z",
+  "created": "2026-11-03T13:03:24Z"
+ },
+ {
   "name": "HP-spells-sim",
   "title": "HP spells sim",
   "description": "Cast Harry Potter spells by voice, keyboard or click in a 3D forest, right in your browser.",
@@ -12,36 +91,9 @@
   "download": "https://github.com/giamat13/HP-spells-sim/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/HP-spells-sim",
-  "pushed": "2026-12-23T11:00:35Z",
+  "pushed": "2026-12-23T11:05:02Z",
   "created": "2026-07-16T18:27:15Z",
-  "thumb": "thumbs/HP-spells-sim.png?v=1798023635000-5"
- },
- {
-  "name": "last-ember",
-  "title": "last ember",
-  "description": "Last Ember - first-person Ice Age survival game (Unity 6 URP, Blender)",
-  "language": "C#",
-  "categories": [
-   "games"
-  ],
-  "site": "https://lastember.giamat13.com",
-  "download": "https://github.com/giamat13/last-ember/releases/download/v0.4.0.0/LastEmber-v0.4.0.0-mac.zip",
-  "release": true,
-  "assets": [
-   {
-    "name": "LastEmber-v0.4.0.0-mac.zip",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.0.0/LastEmber-v0.4.0.0-mac.zip"
-   },
-   {
-    "name": "LastEmber-v0.4.0.0-windows.zip",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.0.0/LastEmber-v0.4.0.0-windows.zip"
-   }
-  ],
-  "source": "https://github.com/giamat13/last-ember",
-  "pushed": "2026-12-23T10:57:44Z",
-  "created": "2026-11-27T17:42:20Z",
-  "multiplayer": true,
-  "thumb": "thumbs/last-ember.png?v=1798023464000-5"
+  "thumb": "thumbs/HP-spells-sim.png?v=1798023902000-5"
  },
  {
   "name": "chrismestyle-anything",
@@ -548,22 +600,6 @@
   "created": "2026-11-19T12:04:34Z"
  },
  {
-  "name": "dictionary-tetra",
-  "title": "dictionary tetra",
-  "description": "",
-  "language": "HTML",
-  "categories": [
-   "other"
-  ],
-  "site": "https://tetraism.github.io/dictionary-tetra/",
-  "download": "https://github.com/Tetraism/dictionary-tetra/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/Tetraism/dictionary-tetra",
-  "pushed": "2026-12-04T19:14:00Z",
-  "created": "2026-03-23T11:21:34Z",
-  "thumb": "thumbs/dictionary-tetra.png?v=1796411640000-5"
- },
- {
   "name": "agent-dashboard",
   "title": "agent dashboard",
   "description": "",
@@ -973,21 +1009,6 @@
   "source": "https://github.com/giamat13/create-connector-skill",
   "pushed": "2026-11-03T15:59:17Z",
   "created": "2026-11-03T13:02:07Z"
- },
- {
-  "name": "more-easter-eggs4google",
-  "title": "more easter eggs4google",
-  "description": "",
-  "language": "JavaScript",
-  "categories": [
-   "pc"
-  ],
-  "site": null,
-  "download": "https://github.com/giamat13/more-easter-eggs4google/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/more-easter-eggs4google",
-  "pushed": "2026-11-03T13:19:11Z",
-  "created": "2026-11-03T13:03:24Z"
  },
  {
   "name": "HP-librery",
@@ -1495,37 +1516,6 @@
   "created": "2026-09-06T17:46:31Z"
  },
  {
-  "name": "tetraism-calendar-for-garmin",
-  "title": "tetraism calendar for garmin",
-  "description": "",
-  "language": "Monkey C",
-  "categories": [
-   "garmin"
-  ],
-  "site": null,
-  "download": "https://github.com/Tetraism/tetraism-calendar-for-garmin/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/Tetraism/tetraism-calendar-for-garmin",
-  "pushed": "2026-09-11T11:39:53Z",
-  "created": "2026-09-06T13:34:24Z"
- },
- {
-  "name": "calendar",
-  "title": "calendar",
-  "description": "",
-  "language": "HTML",
-  "categories": [
-   "other"
-  ],
-  "site": "https://tetraism.github.io/calendar/",
-  "download": "https://github.com/Tetraism/calendar/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/Tetraism/calendar",
-  "pushed": "2026-09-11T08:50:16Z",
-  "created": "2026-02-17T12:06:16Z",
-  "thumb": "thumbs/calendar.png?v=1789116616000-5"
- },
- {
   "name": "Parkour",
   "title": "Parkour",
   "description": "",
@@ -1781,22 +1771,6 @@
   "created": "2026-08-11T17:00:07Z"
  },
  {
-  "name": "new-keyborad",
-  "title": "new keyborad",
-  "description": "",
-  "language": "HTML",
-  "categories": [
-   "other"
-  ],
-  "site": "https://tetraism.github.io/new-keyborad/",
-  "download": "https://github.com/Tetraism/new-keyborad/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/Tetraism/new-keyborad",
-  "pushed": "2026-08-08T14:46:14Z",
-  "created": "2026-07-22T07:03:27Z",
-  "thumb": "thumbs/new-keyborad.png?v=1786200374000-5"
- },
- {
   "name": "chess-vs-claude",
   "title": "chess vs claude",
   "description": "",
@@ -1858,21 +1832,6 @@
   "pushed": "2026-08-01T09:20:40Z",
   "created": "2026-07-30T10:52:08Z",
   "thumb": "thumbs/youtube2-concept.png?v=1785576040000-5"
- },
- {
-  "name": "AI-teacher",
-  "title": "AI teacher",
-  "description": "",
-  "language": "JavaScript",
-  "categories": [
-   "other"
-  ],
-  "site": null,
-  "download": "https://github.com/Tetraism/AI-teacher/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/Tetraism/AI-teacher",
-  "pushed": "2026-07-30T11:59:05Z",
-  "created": "2026-07-30T10:29:18Z"
  },
  {
   "name": "minecraft-alone-pull",
@@ -2917,23 +2876,6 @@
   "pushed": "2026-03-24T16:48:11Z",
   "created": "2026-03-24T15:57:20Z",
   "thumb": "thumbs/the-periodic-table.png?v=1774370891000-5"
- },
- {
-  "name": "tetris-numbers_chrome-extension",
-  "title": "tetris numbers chrome extension",
-  "description": "",
-  "language": "JavaScript",
-  "categories": [
-   "games",
-   "pc"
-  ],
-  "site": "https://tetraism.github.io/tetris-numbers_chrome-extension/",
-  "download": "https://github.com/Tetraism/tetris-numbers_chrome-extension/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/Tetraism/tetris-numbers_chrome-extension",
-  "pushed": "2026-03-23T16:46:40Z",
-  "created": "2026-03-19T08:56:16Z",
-  "broken": true
  },
  {
   "name": "live-price-tracker-chrome-extension",
