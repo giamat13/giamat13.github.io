@@ -3,7 +3,7 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { categorize } from './categories.mjs';
 import { syncTopics } from './topics.mjs';
 import { addExtras, addSimilar, checkSite, feed } from './extras.mjs';
-const USER = 'GIAMAT13', SITE = 'giamat13.github.io';
+const USER = 'GIAMAT13';
 const h = { 'User-Agent': 'projects-site', ...(process.env.GITHUB_TOKEN && { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` }) };
 const api = async (p) => { const r = await fetch(`https://api.github.com/${p}`, { headers: h }); if (!r.ok) return r.status === 404 ? null : Promise.reject(new Error(`${p}: ${r.status}`)); return r.json(); };
 
@@ -33,7 +33,7 @@ const MIN_SHARE = 0.1; // someone else's repo is listed only if my commits are a
 const repos = [];
 for (let p = 1; ; p++) {
   const page = await api(`users/${USER}/repos?type=owner&per_page=100&page=${p}`);
-  repos.push(...page.filter((r) => !r.private && r.name.toLowerCase() !== SITE));
+  repos.push(...page.filter((r) => !r.private));
   if (page.length < 100) break;
 }
 
