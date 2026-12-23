@@ -33,12 +33,11 @@
   "game"
  ],
  "triplan": [
-  "ai",
   "web-tool"
  ],
  "Kidlearn": [
-  "education",
-  "game"
+  "game",
+  "education"
  ],
  "homework-easy-times": [
   "education",
@@ -51,8 +50,8 @@
   "education"
  ],
  "monkeyC-design-skill": [
-  "claude",
-  "garmin"
+  "garmin",
+  "claude"
  ],
  "gamepad-for-vscode": [
   "claude",
@@ -95,16 +94,12 @@
   "claude"
  ],
  "chess-set-ai": [
-  "3d",
-  "ai",
-  "game"
+  "game",
+  "3d"
  ],
  "chess-set-naama": [
-  "3d",
-  "game"
- ],
- "ai-cost-per-task-charts": [
-  "ai"
+  "game",
+  "3d"
  ],
  "bambu-widget": [
   "3d",
@@ -114,8 +109,8 @@
   "garmin"
  ],
  "chess-set-template": [
-  "3d",
-  "game"
+  "game",
+  "3d"
  ],
  "calc-for-garmin": [
   "garmin"
@@ -131,7 +126,6 @@
   "game"
  ],
  "mind-galaxy": [
-  "ai",
   "claude"
  ],
  "create-connector-skill": [
@@ -141,8 +135,8 @@
   "pc-tool"
  ],
  "HP-librery": [
-  "claude",
-  "harry-potter"
+  "harry-potter",
+  "claude"
  ],
  "clone-orchestrator": [
   "claude"
@@ -174,12 +168,6 @@
  ],
  "Ytdlp-ui": [
   "pc-tool"
- ],
- "semantle-word-hunter": [
-  "ai"
- ],
- "ollama-chat": [
-  "ai"
  ],
  "quantum-alarm": [
   "garmin"
@@ -213,9 +201,6 @@
   "education",
   "garmin"
  ],
- "Minerva": [
-  "ai"
- ],
  "Parkour": [
   "game",
   "garmin"
@@ -243,7 +228,6 @@
   "game"
  ],
  "mazai": [
-  "ai",
   "game"
  ],
  "Better-ai-overview": [
@@ -253,7 +237,6 @@
   "pc-tool"
  ],
  "chess-vs-claude": [
-  "ai",
   "game"
  ],
  "password-crack": [
@@ -301,9 +284,6 @@
  "deep-research": [
   "claude"
  ],
- "ai-model": [
-  "ai"
- ],
  "Weather-mod-MC": [
   "minecraft"
  ],
@@ -339,8 +319,8 @@
   "harry-potter"
  ],
  "Tanakh-Sim": [
-  "education",
-  "game"
+  "game",
+  "education"
  ],
  "chess-for-garmin": [
   "game",
@@ -367,15 +347,11 @@
  "bomb-sim": [
   "game"
  ],
- "heollama": [
-  "ai"
- ],
  "AI-skill-reservoir": [
   "ai",
   "claude"
  ],
  "0temp_ai-skill": [
-  "ai",
   "claude"
  ],
  "pose-controlled-subway-surfers": [

@@ -5,7 +5,8 @@
   "description": "",
   "language": "JavaScript",
   "categories": [
-   "games"
+   "games",
+   "web"
   ],
   "site": "https://spacegame.giamat13.com/",
   "download": "https://github.com/giamat13/space-game/archive/refs/heads/main.zip",
@@ -23,7 +24,7 @@
   "description": "Countdown to midnight with interactive fireworks, fountains and sparks.",
   "language": "JavaScript",
   "categories": [
-   "other"
+   "web"
   ],
   "site": "https://newyear.giamat13.com",
   "download": "https://github.com/giamat13/new-year/archive/refs/heads/main.zip",
@@ -829,7 +830,7 @@
  {
   "name": "calc-for-garmin",
   "title": "calc for garmin",
-  "description": "",
+  "description": "https://apps.garmin.com/en-US/apps/3db378fb-a4b8-43e5-bac7-5e0d78c57cd6",
   "language": "Monkey C",
   "categories": [
    "garmin"
@@ -2359,13 +2360,12 @@
    "games",
    "garmin"
   ],
-  "site": "https://apps.garmin.com/apps/8c053e83-bb27-4a7e-b406-69f3504970d1",
+  "site": null,
   "download": "https://github.com/giamat13/chess-for-garmin/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/chess-for-garmin",
   "pushed": "2026-06-02T11:45:46Z",
-  "created": "2026-05-17T18:18:46Z",
-  "broken": true
+  "created": "2026-05-17T18:18:46Z"
  },
  {
   "name": "srl-eraser",
