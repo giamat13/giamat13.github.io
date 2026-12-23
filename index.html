@@ -14,7 +14,7 @@ document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest
 const XMAS_START=[11,1],XMAS_END=[11,26];/* [monthIndex, day] */
 function isChristmas(d=new Date()){const p=new URLSearchParams(location.search).get('christmas');if(p!==null)return p==='1';const t=d.getMonth()*100+d.getDate();return t>=XMAS_START[0]*100+XMAS_START[1]&&t<=XMAS_END[0]*100+XMAS_END[1]}
 // falling snow that piles up on the buttons; the pointer digs out only what it touches, undercut snow breaks into lumps that tumble, slide and spill,
-// and a sideways sweep rolls the snow into a ball that grows, can be pushed, and drops off the edge; the mouse can also pick a ball up, hold it in the air and throw it
+// and a sideways sweep rolls the snow into a ball that grows and drops off the edge; the mouse can also pick a ball up, hold it in the air and throw it
 // debug, in the console: snow() piles up 15px (and turns the overlay on), snow(99) fills, snow(-99) clears
 let snowExtra=0,snowOn=false;
 function startSnow(){
@@ -159,6 +159,7 @@ function startSnow(){
     const {h}=p,clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
     for(const s of path){
       if(s.y<p.y-MAX*2-DIG||s.y>p.b||s.x<p.x-DIG||s.x>p.r+DIG)continue;
+      if(balls.some(b=>b.free&&Math.hypot(b.x-s.x,b.y-s.y)<b.r+8))continue;// does not dig the snow from under a ball it points at
       for(let i=Math.max(0,Math.ceil((s.x-p.x-DIG)/COL));i<p.n&&p.x+i*COL<s.x+DIG;i++){
         const dx=p.x+i*COL-s.x,c=Math.sqrt(Math.max(0,DIG*DIG-dx*dx)),z=p.y+p.base[i]-s.y,z0=z-c,z1=z+c;
         const a=clamp(z0,0,h[i]),b=clamp(z1,0,h[i]),cut=b-a,above=h[i]-b,x=p.x+i*COL,floor=p.y+p.base[i];
@@ -196,10 +197,12 @@ function startSnow(){
     }
     if(b.on&&!ps.includes(b.on))b.on=null;
     if(b.on){b.x+=b.on.dx;b.y+=b.on.dy}
-    for(const s of path){
+    // only the sweep that made a ball pushes it; later the pointer holds it still, so it can be grabbed
+    if(b.age>.15)b.free=true;
+    if(b.free&&b.on&&px!==null&&Math.hypot(b.x-px,b.y-py)<b.r+8)b.vx=0;
+    if(!b.free)for(const s of path){
       const dx=b.x-s.x;
       if(Math.hypot(dx,b.y-s.y)>b.r+8)continue;
-      if(Math.hypot(s.vx,s.vy)<150){b.vx*=.8;b.age=0;continue}// a slow pointer calms the ball, so it can be grabbed
       if(s.vx*dx>0)b.vx+=(s.vx-b.vx)*.5;
       b.x+=Math.sign(dx||s.vx)*Math.min(4,b.r+8-Math.abs(dx));
       if(s.vy<-250){b.vy=s.vy*.45;b.on=null}
