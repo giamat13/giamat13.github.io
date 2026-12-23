@@ -33,8 +33,16 @@ const MIN_SHARE = 0.1; // someone else's repo is listed only if my commits are a
 const repos = [];
 for (let p = 1; ; p++) {
   const page = await api(`users/${USER}/repos?type=owner&per_page=100&page=${p}`);
-  repos.push(...page.filter((r) => !r.fork && !r.private && r.name.toLowerCase() !== SITE));
+  repos.push(...page.filter((r) => !r.private && r.name.toLowerCase() !== SITE));
   if (page.length < 100) break;
+}
+
+// forks: the list endpoint has no origin, and an untouched fork is not my work, so keep only forks with commits of their own
+for (let i = repos.length - 1; i >= 0; i--) {
+  if (!repos[i].fork) continue;
+  const r = await api(`repos/${repos[i].full_name}`);
+  const cmp = r?.parent && await api(`repos/${r.parent.full_name}/compare/${r.parent.default_branch}...${r.owner.login}:${r.default_branch}`);
+  if (cmp?.ahead_by) repos[i] = r; else repos.splice(i, 1);
 }
 
 // repos of other people / organisations where I committed (public ones; the search API returns at most 1000 commits per account)
@@ -75,7 +83,7 @@ for (const r of repos) {
     categories: categorize({ name: r.name, description: r.description ?? '', language: r.language ?? '', topics: ownTopics(r) }, overrides, add, remove),
     // the repo's About > Website wins; otherwise the GitHub Pages URL (checked for redirects below)
     site: home || (r.has_pages ? `https://${r.owner.login.toLowerCase()}.github.io/${r.name}/` : null), fromHome: !!home && !/\.github\.io(\/|$)/.test(home),
-    download, release: !!assets.length, ...((featured.includes(r.name) || ownTopics(r).includes('featured')) && { featured: true }), ...(assets.length && { assets }), source: r.html_url, pushed: r.pushed_at, created: r.created_at,
+    download, release: !!assets.length, ...((featured.includes(r.name) || ownTopics(r).includes('featured')) && { featured: true }), ...(assets.length && { assets }), source: r.html_url, ...(r.source && { fork: r.source.html_url }), pushed: r.pushed_at, created: r.created_at,
   });
 }
 const texts = new Map(out.map((p) => [p.name, '']));
