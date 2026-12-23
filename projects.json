@@ -1,5 +1,21 @@
 [
  {
+  "name": "giamat13.github.io",
+  "title": "giamat13.github.io",
+  "description": "GIAMAT13's personal site: an auto-updated list of all my projects, games and tools.",
+  "language": "HTML",
+  "categories": [
+   "games"
+  ],
+  "site": "https://giamat13.com",
+  "download": "https://github.com/giamat13/giamat13.github.io/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/giamat13.github.io",
+  "pushed": "2026-12-23T15:47:32Z",
+  "created": "2026-05-16T06:38:54Z",
+  "thumb": "thumbs/giamat13.github.io.png?v=1798040852000-5"
+ },
+ {
   "name": "bikenyc-offline",
   "title": "bikenyc offline",
   "description": "Complete offline mirror (~92 MB, 499 files) of bikenyc.netlify.app — Ride a bike through New York, a 3D Manhattan cycling game built from open map data. Includes screenshots.",
