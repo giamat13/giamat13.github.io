@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>GIAMAT13 - new projects</title><link>https://giamat13.com/</link><description>New projects by GIAMAT13</description>
+<item><title>katawise</title><link>https://giamat13.com/p/katawise</link><guid>https://giamat13.com/p/katawise</guid><pubDate>Wed, 23 Dec 2026 17:35:20 GMT</pubDate><description>A puzzle game in four real dimensions. The fourth one is the seasons, and the cat already knows her way around it.</description></item>
 <item><title>bikenyc offline</title><link>https://giamat13.com/p/bikenyc-offline</link><guid>https://giamat13.com/p/bikenyc-offline</guid><pubDate>Wed, 23 Dec 2026 15:22:25 GMT</pubDate><description>Complete offline mirror (~92 MB, 499 files) of bikenyc.netlify.app — Ride a bike through New York, a 3D Manhattan cycling game built from open map data. Includes screenshots.</description></item>
 <item><title>thread in the dark</title><link>https://giamat13.com/p/thread-in-the-dark</link><guid>https://giamat13.com/p/thread-in-the-dark</guid><pubDate>Wed, 23 Dec 2026 14:49:21 GMT</pubDate><description>A Thread in the Dark / חוט בחושך: a first-person echolocation stealth game in the Minotaur's labyrinth. Single HTML file, WebGL.</description></item>
 <item><title>out of character</title><link>https://giamat13.com/p/out-of-character</link><guid>https://giamat13.com/p/out-of-character</guid><pubDate>Wed, 23 Dec 2026 12:31:28 GMT</pubDate><description>A 3D puppet-theatre game against a real neural network that learns your habits as you play.</description></item>
@@ -29,5 +30,4 @@
 <item><title>chess set template</title><link>https://giamat13.com/p/chess-set-template</link><guid>https://giamat13.com/p/chess-set-template</guid><pubDate>Sat, 07 Nov 2026 07:10:04 GMT</pubDate><description></description></item>
 <item><title>chess set ai</title><link>https://giamat13.com/p/chess-set-ai</link><guid>https://giamat13.com/p/chess-set-ai</guid><pubDate>Fri, 06 Nov 2026 21:32:20 GMT</pubDate><description></description></item>
 <item><title>agent dashboard</title><link>https://giamat13.com/p/agent-dashboard</link><guid>https://giamat13.com/p/agent-dashboard</guid><pubDate>Thu, 05 Nov 2026 18:48:55 GMT</pubDate><description></description></item>
-<item><title>claude business sim</title><link>https://giamat13.com/p/claude-business-sim</link><guid>https://giamat13.com/p/claude-business-sim</guid><pubDate>Thu, 05 Nov 2026 14:46:24 GMT</pubDate><description></description></item>
 </channel></rss>
