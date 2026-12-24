@@ -1,20 +1,5 @@
 [
  {
-  "name": "katawise",
-  "title": "katawise",
-  "description": "A puzzle game in four real dimensions. The fourth one is the seasons, and the cat already knows her way around it.",
-  "language": "JavaScript",
-  "categories": [
-   "games"
-  ],
-  "site": null,
-  "download": "https://github.com/giamat13/katawise/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/katawise",
-  "pushed": "2026-12-24T05:59:03Z",
-  "created": "2026-12-23T17:35:20Z"
- },
- {
   "name": "giamat13.github.io",
   "title": "giamat13.github.io",
   "description": "GIAMAT13's personal site: an auto-updated list of all my projects, games and tools.",
@@ -26,9 +11,25 @@
   "download": "https://github.com/giamat13/giamat13.github.io/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/giamat13.github.io",
-  "pushed": "2026-12-23T15:50:32Z",
+  "pushed": "2026-12-24T16:18:59Z",
   "created": "2026-05-16T06:38:54Z",
-  "thumb": "thumbs/giamat13.github.io.png?v=1798041032000-5"
+  "thumb": "thumbs/giamat13.github.io.png?v=1798129139000-5"
+ },
+ {
+  "name": "town",
+  "title": "town",
+  "description": "An infinite, procedurally generated 3D village you can drive through, in three visual styles.",
+  "language": "HTML",
+  "categories": [
+   "games"
+  ],
+  "site": "https://town.giamat13.com",
+  "download": "https://github.com/giamat13/town/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/town",
+  "pushed": "2026-12-24T16:18:41Z",
+  "created": "2026-09-06T05:16:15Z",
+  "thumb": "thumbs/town.png?v=1798129121000-5"
  },
  {
   "name": "bikenyc-offline",
@@ -44,9 +45,56 @@
   "release": false,
   "source": "https://github.com/giamat13/bikenyc-offline",
   "fork": "https://github.com/markldn/bikenyc-offline",
-  "pushed": "2026-12-23T15:36:10Z",
+  "pushed": "2026-12-24T16:17:59Z",
   "created": "2026-12-23T15:22:25Z",
-  "thumb": "thumbs/bikenyc-offline.png?v=1798040170000-5"
+  "thumb": "thumbs/bikenyc-offline.png?v=1798129079000-5"
+ },
+ {
+  "name": "katawise",
+  "title": "katawise",
+  "description": "A puzzle game in four real dimensions. The fourth one is the seasons, and the cat already knows her way around it.",
+  "language": "HTML",
+  "categories": [
+   "games"
+  ],
+  "site": "https://katawise.giamat13.com",
+  "download": "https://github.com/giamat13/katawise/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/katawise",
+  "pushed": "2026-12-24T15:19:50Z",
+  "created": "2026-12-23T17:35:20Z",
+  "thumb": "thumbs/katawise.png?v=1798125590000-5"
+ },
+ {
+  "name": "last-ember",
+  "title": "last ember",
+  "description": "Last Ember - first-person Ice Age survival game (Unity 6 URP, Blender)",
+  "language": "C#",
+  "categories": [
+   "games"
+  ],
+  "site": "https://lastember.giamat13.com",
+  "download": "https://github.com/giamat13/last-ember/releases/download/v0.4.1.1/LastEmber-v0.4.1.1-android.apk",
+  "release": true,
+  "assets": [
+   {
+    "name": "LastEmber-v0.4.1.1-android.apk",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.1.1/LastEmber-v0.4.1.1-android.apk"
+   },
+   {
+    "name": "LastEmber-v0.4.1.1-mac.zip",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.1.1/LastEmber-v0.4.1.1-mac.zip"
+   },
+   {
+    "name": "LastEmber-v0.4.1.1-windows.zip",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.1.1/LastEmber-v0.4.1.1-windows.zip"
+   }
+  ],
+  "source": "https://github.com/giamat13/last-ember",
+  "pushed": "2026-12-24T14:27:08Z",
+  "created": "2026-11-27T17:42:20Z",
+  "multiplayer": true,
+  "thumb": "thumbs/last-ember.png?v=1798122428000-5"
  },
  {
   "name": "thread-in-the-dark",
@@ -63,37 +111,6 @@
   "pushed": "2026-12-23T14:59:23Z",
   "created": "2026-12-23T14:49:21Z",
   "thumb": "thumbs/thread-in-the-dark.png?v=1798037963000-5"
- },
- {
-  "name": "last-ember",
-  "title": "last ember",
-  "description": "Last Ember - first-person Ice Age survival game (Unity 6 URP, Blender)",
-  "language": "C#",
-  "categories": [
-   "games"
-  ],
-  "site": "https://lastember.giamat13.com",
-  "download": "https://github.com/giamat13/last-ember/releases/download/v0.4.1.0/LastEmber-v0.4.1.0-android.apk",
-  "release": true,
-  "assets": [
-   {
-    "name": "LastEmber-v0.4.1.0-android.apk",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.1.0/LastEmber-v0.4.1.0-android.apk"
-   },
-   {
-    "name": "LastEmber-v0.4.1.0-mac.zip",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.1.0/LastEmber-v0.4.1.0-mac.zip"
-   },
-   {
-    "name": "LastEmber-v0.4.1.0-windows.zip",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.1.0/LastEmber-v0.4.1.0-windows.zip"
-   }
-  ],
-  "source": "https://github.com/giamat13/last-ember",
-  "pushed": "2026-12-23T14:28:02Z",
-  "created": "2026-11-27T17:42:20Z",
-  "multiplayer": true,
-  "thumb": "thumbs/last-ember.png?v=1798036082000-5"
  },
  {
   "name": "out-of-character",
@@ -1657,22 +1674,6 @@
   "source": "https://github.com/giamat13/pong-for-garmin",
   "pushed": "2026-09-08T17:22:17Z",
   "created": "2026-09-08T17:22:13Z"
- },
- {
-  "name": "town",
-  "title": "town",
-  "description": "",
-  "language": "HTML",
-  "categories": [
-   "games"
-  ],
-  "site": "https://town.giamat13.com/",
-  "download": "https://github.com/giamat13/town/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/town",
-  "pushed": "2026-09-06T12:17:56Z",
-  "created": "2026-09-06T05:16:15Z",
-  "thumb": "thumbs/town.png?v=1788697076000-5"
  },
  {
   "name": "steps-reminder-for-garmin",
