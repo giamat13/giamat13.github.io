@@ -1,35 +1,90 @@
 [
  {
-  "name": "giamat13.github.io",
-  "title": "giamat13.github.io",
-  "description": "GIAMAT13's personal site: an auto-updated list of all my projects, games and tools.",
-  "language": "HTML",
+  "name": "last-ember",
+  "title": "last ember",
+  "description": "Last Ember - first-person Ice Age survival game (Unity 6 URP, Blender)",
+  "language": "C#",
   "categories": [
    "games"
   ],
-  "site": "https://giamat13.com",
-  "download": "https://github.com/giamat13/giamat13.github.io/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/giamat13.github.io",
-  "pushed": "2026-12-24T16:18:59Z",
-  "created": "2026-05-16T06:38:54Z",
-  "thumb": "thumbs/giamat13.github.io.png?v=1798129139000-5"
+  "site": "https://lastember.giamat13.com",
+  "download": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/LastEmber-v0.4.2.0-android.apk",
+  "release": true,
+  "assets": [
+   {
+    "name": "LastEmber-v0.4.2.0-android.apk",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/LastEmber-v0.4.2.0-android.apk"
+   },
+   {
+    "name": "LastEmber-v0.4.2.0-mac.dmg",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/LastEmber-v0.4.2.0-mac.dmg"
+   },
+   {
+    "name": "LastEmber-v0.4.2.0-mac.zip",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/LastEmber-v0.4.2.0-mac.zip"
+   },
+   {
+    "name": "LastEmber-v0.4.2.0-windows-setup.exe",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/LastEmber-v0.4.2.0-windows-setup.exe"
+   },
+   {
+    "name": "LastEmber-v0.4.2.0-windows.files.txt",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/LastEmber-v0.4.2.0-windows.files.txt"
+   },
+   {
+    "name": "LastEmber-v0.4.2.0-windows.zip",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/LastEmber-v0.4.2.0-windows.zip"
+   },
+   {
+    "name": "news-1.jpg",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/news-1.jpg"
+   },
+   {
+    "name": "news-1.mp4",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/news-1.mp4"
+   },
+   {
+    "name": "news-2.jpg",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/news-2.jpg"
+   },
+   {
+    "name": "news-3.jpg",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/news-3.jpg"
+   },
+   {
+    "name": "news-4.jpg",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/news-4.jpg"
+   },
+   {
+    "name": "news-5.jpg",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/news-5.jpg"
+   },
+   {
+    "name": "news-6.jpg",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/news-6.jpg"
+   }
+  ],
+  "source": "https://github.com/giamat13/last-ember",
+  "pushed": "2026-12-25T08:08:13Z",
+  "created": "2026-11-27T17:42:20Z",
+  "multiplayer": true,
+  "thumb": "thumbs/last-ember.png?v=1798186093000-5"
  },
  {
-  "name": "town",
-  "title": "town",
-  "description": "An infinite, procedurally generated 3D village you can drive through, in three visual styles.",
-  "language": "HTML",
+  "name": "new-year",
+  "title": "new year",
+  "description": "Countdown to midnight with interactive fireworks, fountains and sparks.",
+  "language": "JavaScript",
   "categories": [
-   "games"
+   "web"
   ],
-  "site": "https://town.giamat13.com",
-  "download": "https://github.com/giamat13/town/archive/refs/heads/main.zip",
+  "site": "https://newyear.giamat13.com",
+  "download": "https://github.com/giamat13/new-year/archive/refs/heads/main.zip",
   "release": false,
-  "source": "https://github.com/giamat13/town",
-  "pushed": "2026-12-24T16:18:41Z",
-  "created": "2026-09-06T05:16:15Z",
-  "thumb": "thumbs/town.png?v=1798129121000-5"
+  "source": "https://github.com/giamat13/new-year",
+  "pushed": "2026-12-25T07:49:21Z",
+  "created": "2025-12-31T16:23:11Z",
+  "thumb": "thumbs/new-year.png?v=1798184961000-5"
  },
  {
   "name": "bikenyc-offline",
@@ -45,9 +100,25 @@
   "release": false,
   "source": "https://github.com/giamat13/bikenyc-offline",
   "fork": "https://github.com/markldn/bikenyc-offline",
-  "pushed": "2026-12-24T16:17:59Z",
+  "pushed": "2026-12-24T20:36:35Z",
   "created": "2026-12-23T15:22:25Z",
-  "thumb": "thumbs/bikenyc-offline.png?v=1798129079000-5"
+  "thumb": "thumbs/bikenyc-offline.png?v=1798144595000-5"
+ },
+ {
+  "name": "town",
+  "title": "town",
+  "description": "An infinite, procedurally generated 3D village you can drive through, in three visual styles.",
+  "language": "HTML",
+  "categories": [
+   "games"
+  ],
+  "site": "https://town.giamat13.com",
+  "download": "https://github.com/giamat13/town/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/town",
+  "pushed": "2026-12-24T17:02:38Z",
+  "created": "2026-09-06T05:16:15Z",
+  "thumb": "thumbs/town.png?v=1798131758000-5"
  },
  {
   "name": "katawise",
@@ -61,40 +132,25 @@
   "download": "https://github.com/giamat13/katawise/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/katawise",
-  "pushed": "2026-12-24T15:19:50Z",
+  "pushed": "2026-12-24T16:55:18Z",
   "created": "2026-12-23T17:35:20Z",
-  "thumb": "thumbs/katawise.png?v=1798125590000-5"
+  "thumb": "thumbs/katawise.png?v=1798131318000-5"
  },
  {
-  "name": "last-ember",
-  "title": "last ember",
-  "description": "Last Ember - first-person Ice Age survival game (Unity 6 URP, Blender)",
-  "language": "C#",
+  "name": "giamat13.github.io",
+  "title": "giamat13.github.io",
+  "description": "GIAMAT13's personal site: an auto-updated list of all my projects, games and tools.",
+  "language": "HTML",
   "categories": [
    "games"
   ],
-  "site": "https://lastember.giamat13.com",
-  "download": "https://github.com/giamat13/last-ember/releases/download/v0.4.1.1/LastEmber-v0.4.1.1-android.apk",
-  "release": true,
-  "assets": [
-   {
-    "name": "LastEmber-v0.4.1.1-android.apk",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.1.1/LastEmber-v0.4.1.1-android.apk"
-   },
-   {
-    "name": "LastEmber-v0.4.1.1-mac.zip",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.1.1/LastEmber-v0.4.1.1-mac.zip"
-   },
-   {
-    "name": "LastEmber-v0.4.1.1-windows.zip",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.1.1/LastEmber-v0.4.1.1-windows.zip"
-   }
-  ],
-  "source": "https://github.com/giamat13/last-ember",
-  "pushed": "2026-12-24T14:27:08Z",
-  "created": "2026-11-27T17:42:20Z",
-  "multiplayer": true,
-  "thumb": "thumbs/last-ember.png?v=1798122428000-5"
+  "site": "https://giamat13.com",
+  "download": "https://github.com/giamat13/giamat13.github.io/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/giamat13.github.io",
+  "pushed": "2026-12-24T16:22:18Z",
+  "created": "2026-05-16T06:38:54Z",
+  "thumb": "thumbs/giamat13.github.io.png?v=1798129338000-5"
  },
  {
   "name": "thread-in-the-dark",
@@ -194,22 +250,6 @@
   "created": "2026-01-23T07:13:24Z",
   "art": "https://raw.githubusercontent.com/giamat13/space-game/HEAD/assets/thumbnail.png",
   "thumb": "thumbs/space-game.png?v=1797964493000-5"
- },
- {
-  "name": "new-year",
-  "title": "new year",
-  "description": "Countdown to midnight with interactive fireworks, fountains and sparks.",
-  "language": "JavaScript",
-  "categories": [
-   "web"
-  ],
-  "site": "https://newyear.giamat13.com",
-  "download": "https://github.com/giamat13/new-year/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/new-year",
-  "pushed": "2026-12-22T17:31:29Z",
-  "created": "2025-12-31T16:23:11Z",
-  "thumb": "thumbs/new-year.png?v=1797960689000-5"
  },
  {
   "name": "basketball-simulator",
@@ -664,22 +704,6 @@
   "source": "https://github.com/giamat13/etibox",
   "pushed": "2026-12-05T15:08:41Z",
   "created": "2026-11-19T12:04:34Z"
- },
- {
-  "name": "dictionary-tetra",
-  "title": "dictionary tetra",
-  "description": "",
-  "language": "HTML",
-  "categories": [
-   "other"
-  ],
-  "site": "https://tetraism.github.io/dictionary-tetra/",
-  "download": "https://github.com/Tetraism/dictionary-tetra/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/Tetraism/dictionary-tetra",
-  "pushed": "2026-12-04T19:14:00Z",
-  "created": "2026-03-23T11:21:34Z",
-  "thumb": "thumbs/dictionary-tetra.png?v=1796411640000-5"
  },
  {
   "name": "agent-dashboard",
@@ -1598,37 +1622,6 @@
   "created": "2026-09-06T17:46:31Z"
  },
  {
-  "name": "tetraism-calendar-for-garmin",
-  "title": "tetraism calendar for garmin",
-  "description": "",
-  "language": "Monkey C",
-  "categories": [
-   "garmin"
-  ],
-  "site": null,
-  "download": "https://github.com/Tetraism/tetraism-calendar-for-garmin/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/Tetraism/tetraism-calendar-for-garmin",
-  "pushed": "2026-09-11T11:39:53Z",
-  "created": "2026-09-06T13:34:24Z"
- },
- {
-  "name": "calendar",
-  "title": "calendar",
-  "description": "",
-  "language": "HTML",
-  "categories": [
-   "other"
-  ],
-  "site": "https://tetraism.github.io/calendar/",
-  "download": "https://github.com/Tetraism/calendar/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/Tetraism/calendar",
-  "pushed": "2026-09-11T08:50:16Z",
-  "created": "2026-02-17T12:06:16Z",
-  "thumb": "thumbs/calendar.png?v=1789116616000-5"
- },
- {
   "name": "Parkour",
   "title": "Parkour",
   "description": "",
@@ -1884,22 +1877,6 @@
   "created": "2026-10-17T14:27:12Z"
  },
  {
-  "name": "new-keyborad",
-  "title": "new keyborad",
-  "description": "",
-  "language": "HTML",
-  "categories": [
-   "other"
-  ],
-  "site": "https://tetraism.github.io/new-keyborad/",
-  "download": "https://github.com/Tetraism/new-keyborad/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/Tetraism/new-keyborad",
-  "pushed": "2026-08-08T14:46:14Z",
-  "created": "2026-07-22T07:03:27Z",
-  "thumb": "thumbs/new-keyborad.png?v=1786200374000-5"
- },
- {
   "name": "chess-vs-claude",
   "title": "chess vs claude",
   "description": "",
@@ -1961,21 +1938,6 @@
   "pushed": "2026-08-01T09:20:40Z",
   "created": "2026-07-30T10:52:08Z",
   "thumb": "thumbs/youtube2-concept.png?v=1785576040000-5"
- },
- {
-  "name": "AI-teacher",
-  "title": "AI teacher",
-  "description": "",
-  "language": "JavaScript",
-  "categories": [
-   "other"
-  ],
-  "site": null,
-  "download": "https://github.com/Tetraism/AI-teacher/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/Tetraism/AI-teacher",
-  "pushed": "2026-07-30T11:59:05Z",
-  "created": "2026-07-30T10:29:18Z"
  },
  {
   "name": "minecraft-alone-pull",
@@ -3086,23 +3048,6 @@
   "pushed": "2026-03-24T16:48:11Z",
   "created": "2026-03-24T15:57:20Z",
   "thumb": "thumbs/the-periodic-table.png?v=1774370891000-5"
- },
- {
-  "name": "tetris-numbers_chrome-extension",
-  "title": "tetris numbers chrome extension",
-  "description": "",
-  "language": "JavaScript",
-  "categories": [
-   "games",
-   "pc"
-  ],
-  "site": "https://tetraism.github.io/tetris-numbers_chrome-extension/",
-  "download": "https://github.com/Tetraism/tetris-numbers_chrome-extension/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/Tetraism/tetris-numbers_chrome-extension",
-  "pushed": "2026-03-23T16:46:40Z",
-  "created": "2026-03-19T08:56:16Z",
-  "broken": true
  },
  {
   "name": "live-price-tracker-chrome-extension",
