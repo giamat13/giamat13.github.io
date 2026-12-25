@@ -1,5 +1,21 @@
 [
  {
+  "name": "giamat13.github.io",
+  "title": "giamat13.github.io",
+  "description": "GIAMAT13's personal site: an auto-updated list of all my projects, games and tools.",
+  "language": "HTML",
+  "categories": [
+   "games"
+  ],
+  "site": "https://giamat13.com",
+  "download": "https://github.com/giamat13/giamat13.github.io/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/giamat13.github.io",
+  "pushed": "2026-12-25T17:18:53Z",
+  "created": "2026-05-16T06:38:54Z",
+  "thumb": "thumbs/giamat13.github.io.png?v=1798219133000-5"
+ },
+ {
   "name": "last-ember",
   "title": "last ember",
   "description": "Last Ember - first-person Ice Age survival game (Unity 6 URP, Blender)",
@@ -65,10 +81,10 @@
    }
   ],
   "source": "https://github.com/giamat13/last-ember",
-  "pushed": "2026-12-25T08:08:13Z",
+  "pushed": "2026-12-25T16:49:54Z",
   "created": "2026-11-27T17:42:20Z",
   "multiplayer": true,
-  "thumb": "thumbs/last-ember.png?v=1798186093000-5"
+  "thumb": "thumbs/last-ember.png?v=1798217394000-5"
  },
  {
   "name": "new-year",
@@ -137,20 +153,50 @@
   "thumb": "thumbs/katawise.png?v=1798131318000-5"
  },
  {
-  "name": "giamat13.github.io",
-  "title": "giamat13.github.io",
-  "description": "GIAMAT13's personal site: an auto-updated list of all my projects, games and tools.",
-  "language": "HTML",
+  "name": "zombie-tag",
+  "title": "zombie tag",
+  "description": "",
+  "language": "TypeScript",
   "categories": [
-   "games"
+   "other"
   ],
-  "site": "https://giamat13.com",
-  "download": "https://github.com/giamat13/giamat13.github.io/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/giamat13.github.io",
-  "pushed": "2026-12-24T16:22:18Z",
-  "created": "2026-05-16T06:38:54Z",
-  "thumb": "thumbs/giamat13.github.io.png?v=1798129338000-5"
+  "site": "https://tamat2013.github.io/zombie-tag/guide/",
+  "download": "https://github.com/tamat2013/zombie-tag/releases/download/v0.1.3/latest.yml",
+  "release": true,
+  "assets": [
+   {
+    "name": "latest.yml",
+    "url": "https://github.com/tamat2013/zombie-tag/releases/download/v0.1.3/latest.yml"
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "url": "https://github.com/tamat2013/zombie-tag/releases/download/v0.1.3/SHA256SUMS.txt"
+   },
+   {
+    "name": "ZombieTag-Setup.exe",
+    "url": "https://github.com/tamat2013/zombie-tag/releases/download/v0.1.3/ZombieTag-Setup.exe"
+   },
+   {
+    "name": "ZombieTag-Setup.exe.blockmap",
+    "url": "https://github.com/tamat2013/zombie-tag/releases/download/v0.1.3/ZombieTag-Setup.exe.blockmap"
+   },
+   {
+    "name": "ZombieTag-web.zip",
+    "url": "https://github.com/tamat2013/zombie-tag/releases/download/v0.1.3/ZombieTag-web.zip"
+   },
+   {
+    "name": "ZombieTag.apk",
+    "url": "https://github.com/tamat2013/zombie-tag/releases/download/v0.1.3/ZombieTag.apk"
+   },
+   {
+    "name": "ZombieTag.ipa",
+    "url": "https://github.com/tamat2013/zombie-tag/releases/download/v0.1.3/ZombieTag.ipa"
+   }
+  ],
+  "source": "https://github.com/tamat2013/zombie-tag",
+  "pushed": "2026-12-24T07:45:09Z",
+  "created": "2026-10-27T17:49:01Z",
+  "thumb": "thumbs/zombie-tag.png?v=1798098309000-5"
  },
  {
   "name": "thread-in-the-dark",
@@ -706,6 +752,22 @@
   "created": "2026-11-19T12:04:34Z"
  },
  {
+  "name": "dictionary-tetra",
+  "title": "dictionary tetra",
+  "description": "",
+  "language": "HTML",
+  "categories": [
+   "other"
+  ],
+  "site": "https://tetraism.github.io/dictionary-tetra/",
+  "download": "https://github.com/Tetraism/dictionary-tetra/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/Tetraism/dictionary-tetra",
+  "pushed": "2026-12-04T19:14:00Z",
+  "created": "2026-03-23T11:21:34Z",
+  "thumb": "thumbs/dictionary-tetra.png?v=1796411640000-5"
+ },
+ {
   "name": "agent-dashboard",
   "title": "agent dashboard",
   "description": "",
@@ -830,6 +892,21 @@
   "source": "https://github.com/giamat13/preprompt-claude-mod",
   "pushed": "2026-11-17T06:52:55Z",
   "created": "2026-11-12T15:30:42Z"
+ },
+ {
+  "name": "CMDC",
+  "title": "CMDC",
+  "description": "",
+  "language": "Python",
+  "categories": [
+   "other"
+  ],
+  "site": null,
+  "download": "https://github.com/tamat2013/CMDC/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/tamat2013/CMDC",
+  "pushed": "2026-11-15T09:13:11Z",
+  "created": "2026-09-29T22:57:05Z"
  },
  {
   "name": "spotify-wrapped-style-stats-claude-skill",
@@ -1509,6 +1586,22 @@
   "created": "2026-09-07T17:28:27Z"
  },
  {
+  "name": "tesseract-simulator",
+  "title": "tesseract simulator",
+  "description": "",
+  "language": "HTML",
+  "categories": [
+   "games"
+  ],
+  "site": "https://tamat2013.github.io/tesseract-simulator/",
+  "download": "https://github.com/tamat2013/tesseract-simulator/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/tamat2013/tesseract-simulator",
+  "pushed": "2026-09-18T07:03:45Z",
+  "created": "2025-09-29T10:44:40Z",
+  "thumb": "thumbs/tesseract-simulator.png?v=1789715025000-5"
+ },
+ {
   "name": "I-PC",
   "title": "I PC",
   "description": "",
@@ -1620,6 +1713,53 @@
   "source": "https://github.com/giamatamat2013/lucid-dream-generator",
   "pushed": "2026-09-11T13:15:16Z",
   "created": "2026-09-06T17:46:31Z"
+ },
+ {
+  "name": "end-year-cooldown-garmin",
+  "title": "end year cooldown garmin",
+  "description": "",
+  "language": "Monkey C",
+  "categories": [
+   "garmin"
+  ],
+  "site": "https://tamat2013.github.io/end-year-cooldown-garmin/",
+  "download": "https://github.com/tamat2013/end-year-cooldown-garmin/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/tamat2013/end-year-cooldown-garmin",
+  "pushed": "2026-09-11T12:47:46Z",
+  "created": "2026-05-24T16:29:10Z",
+  "thumb": "thumbs/end-year-cooldown-garmin.png?v=1789130866000-5"
+ },
+ {
+  "name": "tetraism-calendar-for-garmin",
+  "title": "tetraism calendar for garmin",
+  "description": "",
+  "language": "Monkey C",
+  "categories": [
+   "garmin"
+  ],
+  "site": null,
+  "download": "https://github.com/Tetraism/tetraism-calendar-for-garmin/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/Tetraism/tetraism-calendar-for-garmin",
+  "pushed": "2026-09-11T11:39:53Z",
+  "created": "2026-09-06T13:34:24Z"
+ },
+ {
+  "name": "calendar",
+  "title": "calendar",
+  "description": "",
+  "language": "HTML",
+  "categories": [
+   "other"
+  ],
+  "site": "https://tetraism.github.io/calendar/",
+  "download": "https://github.com/Tetraism/calendar/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/Tetraism/calendar",
+  "pushed": "2026-09-11T08:50:16Z",
+  "created": "2026-02-17T12:06:16Z",
+  "thumb": "thumbs/calendar.png?v=1789116616000-5"
  },
  {
   "name": "Parkour",
@@ -1846,6 +1986,22 @@
   "created": "2026-08-21T05:56:40Z"
  },
  {
+  "name": "chef-challenge",
+  "title": "chef challenge",
+  "description": "",
+  "language": "HTML",
+  "categories": [
+   "other"
+  ],
+  "site": "https://aliinu.github.io/chef-challenge/",
+  "download": "https://github.com/aliinu/chef-challenge/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/aliinu/chef-challenge",
+  "pushed": "2026-08-21T07:24:21Z",
+  "created": "2026-08-20T07:10:44Z",
+  "thumb": "thumbs/chef-challenge.png?v=1787297061000-5"
+ },
+ {
   "name": "lan-chat-overlay",
   "title": "lan chat overlay",
   "description": "",
@@ -1875,6 +2031,22 @@
   "fork": "https://github.com/MouseMux/hbb_common",
   "pushed": "2026-08-10T13:49:50Z",
   "created": "2026-10-17T14:27:12Z"
+ },
+ {
+  "name": "new-keyborad",
+  "title": "new keyborad",
+  "description": "",
+  "language": "HTML",
+  "categories": [
+   "other"
+  ],
+  "site": "https://tetraism.github.io/new-keyborad/",
+  "download": "https://github.com/Tetraism/new-keyborad/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/Tetraism/new-keyborad",
+  "pushed": "2026-08-08T14:46:14Z",
+  "created": "2026-07-22T07:03:27Z",
+  "thumb": "thumbs/new-keyborad.png?v=1786200374000-5"
  },
  {
   "name": "chess-vs-claude",
@@ -1938,6 +2110,21 @@
   "pushed": "2026-08-01T09:20:40Z",
   "created": "2026-07-30T10:52:08Z",
   "thumb": "thumbs/youtube2-concept.png?v=1785576040000-5"
+ },
+ {
+  "name": "AI-teacher",
+  "title": "AI teacher",
+  "description": "",
+  "language": "JavaScript",
+  "categories": [
+   "other"
+  ],
+  "site": null,
+  "download": "https://github.com/Tetraism/AI-teacher/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/Tetraism/AI-teacher",
+  "pushed": "2026-07-30T11:59:05Z",
+  "created": "2026-07-30T10:29:18Z"
  },
  {
   "name": "minecraft-alone-pull",
@@ -2387,6 +2574,22 @@
   "thumb": "thumbs/Catching-a-mouse.png?v=1781621488000-5"
  },
  {
+  "name": "BOLHTREY",
+  "title": "BOLHTREY",
+  "description": "",
+  "language": "HTML",
+  "categories": [
+   "other"
+  ],
+  "site": "https://tamat2013.github.io/BOLHTREY/",
+  "download": "https://github.com/tamat2013/BOLHTREY/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/tamat2013/BOLHTREY",
+  "pushed": "2026-06-13T13:37:55Z",
+  "created": "2026-06-05T08:18:15Z",
+  "thumb": "thumbs/BOLHTREY.png?v=1781357875000-5"
+ },
+ {
   "name": "giamat-travel",
   "title": "giamat travel",
   "description": "",
@@ -2664,6 +2867,38 @@
   "source": "https://github.com/giamatamat2013/Warp-desktop",
   "pushed": "2026-05-11T17:42:04Z",
   "created": "2026-05-08T07:13:51Z"
+ },
+ {
+  "name": "STRATUM",
+  "title": "STRATUM",
+  "description": "",
+  "language": "HTML",
+  "categories": [
+   "other"
+  ],
+  "site": "https://cteam518.github.io/STRATUM/",
+  "download": "https://github.com/Cteam518/STRATUM/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/Cteam518/STRATUM",
+  "pushed": "2026-05-11T16:15:06Z",
+  "created": "2026-05-11T15:06:24Z",
+  "thumb": "thumbs/STRATUM.png?v=1778516106000-5"
+ },
+ {
+  "name": "DigiTrace",
+  "title": "DigiTrace",
+  "description": "הפרוייקט הזה הוא פרוייקט החדשנות של קבוצת Pegasus515 בנס ציונה בFIRST LEGO League (FLL) בשנת 2025-2026 בעונת UNEARTHED",
+  "language": "JavaScript",
+  "categories": [
+   "other"
+  ],
+  "site": "https://team515nz.github.io/DigiTrace/",
+  "download": "https://github.com/team515nz/DigiTrace/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/team515nz/DigiTrace",
+  "pushed": "2026-05-11T14:03:56Z",
+  "created": "2026-01-28T13:33:56Z",
+  "thumb": "thumbs/DigiTrace.png?v=1778508236000-5"
  },
  {
   "name": "heollama",
@@ -3050,6 +3285,23 @@
   "thumb": "thumbs/the-periodic-table.png?v=1774370891000-5"
  },
  {
+  "name": "tetris-numbers_chrome-extension",
+  "title": "tetris numbers chrome extension",
+  "description": "",
+  "language": "JavaScript",
+  "categories": [
+   "games",
+   "pc"
+  ],
+  "site": "https://tetraism.github.io/tetris-numbers_chrome-extension/",
+  "download": "https://github.com/Tetraism/tetris-numbers_chrome-extension/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/Tetraism/tetris-numbers_chrome-extension",
+  "pushed": "2026-03-23T16:46:40Z",
+  "created": "2026-03-19T08:56:16Z",
+  "broken": true
+ },
+ {
   "name": "live-price-tracker-chrome-extension",
   "title": "live price tracker chrome extension",
   "description": "",
@@ -3117,6 +3369,22 @@
   "pushed": "2026-03-21T15:06:56Z",
   "created": "2026-03-21T12:04:37Z",
   "thumb": "thumbs/broken-phone-translate.png?v=1774105616000-5"
+ },
+ {
+  "name": "my-chef",
+  "title": "my chef",
+  "description": "",
+  "language": "HTML",
+  "categories": [
+   "other"
+  ],
+  "site": "https://tsipkat16.github.io/my-chef/",
+  "download": "https://github.com/Tsipkat16/my-chef/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/Tsipkat16/my-chef",
+  "pushed": "2026-03-21T14:08:51Z",
+  "created": "2026-02-20T10:41:12Z",
+  "thumb": "thumbs/my-chef.png?v=1774102131000-5"
  },
  {
   "name": "decimal-clock-for-garmin",
@@ -3316,6 +3584,22 @@
   "thumb": "thumbs/Bee-nest-game.png?v=1772122598000-5"
  },
  {
+  "name": "world-simulator",
+  "title": "world simulator",
+  "description": "",
+  "language": "JavaScript",
+  "categories": [
+   "games"
+  ],
+  "site": "https://tamat2013.github.io/world-simulator/",
+  "download": "https://github.com/tamat2013/world-simulator/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/tamat2013/world-simulator",
+  "pushed": "2026-02-14T17:18:34Z",
+  "created": "2026-02-13T15:04:39Z",
+  "thumb": "thumbs/world-simulator.png?v=1771089514000-5"
+ },
+ {
   "name": "Computer-turn",
   "title": "Computer turn",
   "description": "",
@@ -3425,6 +3709,22 @@
   "pushed": "2026-01-27T12:42:25Z",
   "created": "2026-01-27T12:21:43Z",
   "thumb": "thumbs/chess-PGN-viewer.png?v=1769517745000-5"
+ },
+ {
+  "name": "Map-to-globe",
+  "title": "Map to globe",
+  "description": "",
+  "language": "HTML",
+  "categories": [
+   "3d"
+  ],
+  "site": "https://tamat2013.github.io/Map-to-globe/",
+  "download": "https://github.com/tamat2013/Map-to-globe/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/tamat2013/Map-to-globe",
+  "pushed": "2025-09-24T15:48:02Z",
+  "created": "2025-09-24T12:15:11Z",
+  "thumb": "thumbs/Map-to-globe.png?v=1758728882000-5"
  },
  {
   "name": "WinSDK---Native-Windows-SDK",
