@@ -40,14 +40,25 @@ for (let p = 1; ; p++) {
 // the list endpoint does not say what a fork was forked from
 for (const [i, r] of repos.entries()) if (r.fork) repos[i] = (await api(`repos/${r.full_name}`)) ?? r;
 
-// repos of other people / organisations where I committed (public ones; the search API returns at most 1000 commits per account)
+// repos of other people / organisations where I committed
+// The search API returns at most 1000 commits per query and my own repos alone have far more, so they are excluded
+// (all listed above); while the rest still does not fit, the orgs found are excluded too (all their repos are listed below).
 const seen = new Set(repos.map((r) => r.full_name.toLowerCase()));
 const cand = new Set(), orgs = new Set(); // orgs are found by themselves from my commits, no list to maintain
-for (const me of ME) for (let p = 1; p <= 10; p++) {
-  const res = await api(`search/commits?q=author:${me}&per_page=100&page=${p}`).catch(() => null);
-  for (const c of res?.items ?? []) { cand.add(c.repository.full_name); if (c.repository.owner.type === 'Organization') orgs.add(c.repository.owner.login); }
-  if (!res || res.items.length < 100) break;
-  await new Promise((r) => setTimeout(r, 2500)); // search API: 30 requests/minute
+// whatever was listed last time stays a candidate, so a failed or partial search never drops a project
+for (const p of existsSync('projects.json') ? JSON.parse(readFileSync('projects.json', 'utf8')) : []) cand.add(p.source.replace('https://github.com/', ''));
+for (const me of ME) for (;;) {
+  const q = [`author:${me}`, ...[USER, ...orgs].map((o) => `-user:${o}`)].join('+');
+  const known = orgs.size;
+  let total = 0;
+  for (let p = 1; p <= 10; p++) {
+    const res = await api(`search/commits?q=${q}&per_page=100&page=${p}`).catch((e) => console.warn(`search incomplete: ${e.message}`));
+    for (const c of res?.items ?? []) { cand.add(c.repository.full_name); if (c.repository.owner.type === 'Organization') orgs.add(c.repository.owner.login); }
+    total = res?.total_count ?? total;
+    if (!res || res.items.length < 100) break;
+    await new Promise((r) => setTimeout(r, 2500)); // search API: 30 requests/minute
+  }
+  if (total <= 1000 || orgs.size === known) break;
 }
 // an org I committed in: all its public repos are candidates, kept by the share rule
 for (const org of orgs) for (let p = 1; ; p++) {
@@ -58,9 +69,9 @@ for (const org of orgs) for (let p = 1; ; p++) {
 for (const full of cand) {
   if (seen.has(full.toLowerCase()) || ME.includes(full.split('/')[0].toLowerCase())) continue;
   const [r, con] = await Promise.all([api(`repos/${full}`), api(`repos/${full}/contributors?per_page=100`)]);
-  if (!r || r.private || !con?.length) continue;
+  if (!r || r.private || !con?.length || seen.has(r.full_name.toLowerCase())) continue; // a renamed repo answers under its new name
   const mine = con.filter((c) => ME.includes(c.login.toLowerCase())).reduce((n, c) => n + c.contributions, 0);
-  if (mine / con.reduce((n, c) => n + c.contributions, 0) >= MIN_SHARE) repos.push(r);
+  if (mine / con.reduce((n, c) => n + c.contributions, 0) >= MIN_SHARE) { repos.push(r); seen.add(r.full_name.toLowerCase()); }
 }
 
 const topicState = existsSync('topics.json') ? JSON.parse(readFileSync('topics.json', 'utf8')) : {};
