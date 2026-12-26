@@ -1,5 +1,60 @@
 [
  {
+  "name": "last-ember",
+  "title": "last ember",
+  "description": "Last Ember - first-person Ice Age survival game (Unity 6 URP, Blender)",
+  "language": "C#",
+  "categories": [
+   "games"
+  ],
+  "site": "https://lastember.giamat13.com",
+  "download": "https://github.com/giamat13/last-ember/releases/download/v0.4.3.0/LastEmber-v0.4.3.0-android.apk",
+  "release": true,
+  "assets": [
+   {
+    "name": "LastEmber-v0.4.3.0-android.apk",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.3.0/LastEmber-v0.4.3.0-android.apk"
+   },
+   {
+    "name": "LastEmber-v0.4.3.0-mac.dmg",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.3.0/LastEmber-v0.4.3.0-mac.dmg"
+   },
+   {
+    "name": "LastEmber-v0.4.3.0-mac.zip",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.3.0/LastEmber-v0.4.3.0-mac.zip"
+   },
+   {
+    "name": "LastEmber-v0.4.3.0-windows-setup.exe",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.3.0/LastEmber-v0.4.3.0-windows-setup.exe"
+   },
+   {
+    "name": "LastEmber-v0.4.3.0-windows.files.txt",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.3.0/LastEmber-v0.4.3.0-windows.files.txt"
+   },
+   {
+    "name": "LastEmber-v0.4.3.0-windows.zip",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.3.0/LastEmber-v0.4.3.0-windows.zip"
+   },
+   {
+    "name": "news-1.jpg",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.3.0/news-1.jpg"
+   },
+   {
+    "name": "news-1.mp4",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.3.0/news-1.mp4"
+   },
+   {
+    "name": "news-2.jpg",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.3.0/news-2.jpg"
+   }
+  ],
+  "source": "https://github.com/giamat13/last-ember",
+  "pushed": "2026-12-26T05:51:11Z",
+  "created": "2026-11-27T17:42:20Z",
+  "multiplayer": true,
+  "thumb": "thumbs/last-ember.png?v=1798264271000-5"
+ },
+ {
   "name": "giamat13.github.io",
   "title": "giamat13.github.io",
   "description": "GIAMAT13's personal site: an auto-updated list of all my projects, games and tools.",
@@ -11,80 +66,9 @@
   "download": "https://github.com/giamat13/giamat13.github.io/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/giamat13.github.io",
-  "pushed": "2026-12-25T17:18:53Z",
+  "pushed": "2026-12-25T17:22:28Z",
   "created": "2026-05-16T06:38:54Z",
-  "thumb": "thumbs/giamat13.github.io.png?v=1798219133000-5"
- },
- {
-  "name": "last-ember",
-  "title": "last ember",
-  "description": "Last Ember - first-person Ice Age survival game (Unity 6 URP, Blender)",
-  "language": "C#",
-  "categories": [
-   "games"
-  ],
-  "site": "https://lastember.giamat13.com",
-  "download": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/LastEmber-v0.4.2.0-android.apk",
-  "release": true,
-  "assets": [
-   {
-    "name": "LastEmber-v0.4.2.0-android.apk",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/LastEmber-v0.4.2.0-android.apk"
-   },
-   {
-    "name": "LastEmber-v0.4.2.0-mac.dmg",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/LastEmber-v0.4.2.0-mac.dmg"
-   },
-   {
-    "name": "LastEmber-v0.4.2.0-mac.zip",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/LastEmber-v0.4.2.0-mac.zip"
-   },
-   {
-    "name": "LastEmber-v0.4.2.0-windows-setup.exe",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/LastEmber-v0.4.2.0-windows-setup.exe"
-   },
-   {
-    "name": "LastEmber-v0.4.2.0-windows.files.txt",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/LastEmber-v0.4.2.0-windows.files.txt"
-   },
-   {
-    "name": "LastEmber-v0.4.2.0-windows.zip",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/LastEmber-v0.4.2.0-windows.zip"
-   },
-   {
-    "name": "news-1.jpg",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/news-1.jpg"
-   },
-   {
-    "name": "news-1.mp4",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/news-1.mp4"
-   },
-   {
-    "name": "news-2.jpg",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/news-2.jpg"
-   },
-   {
-    "name": "news-3.jpg",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/news-3.jpg"
-   },
-   {
-    "name": "news-4.jpg",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/news-4.jpg"
-   },
-   {
-    "name": "news-5.jpg",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/news-5.jpg"
-   },
-   {
-    "name": "news-6.jpg",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.2.0/news-6.jpg"
-   }
-  ],
-  "source": "https://github.com/giamat13/last-ember",
-  "pushed": "2026-12-25T16:49:54Z",
-  "created": "2026-11-27T17:42:20Z",
-  "multiplayer": true,
-  "thumb": "thumbs/last-ember.png?v=1798217394000-5"
+  "thumb": "thumbs/giamat13.github.io.png?v=1798219348000-5"
  },
  {
   "name": "new-year",
