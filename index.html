@@ -48,6 +48,24 @@ function startSnow(){
   // z is depth: many small slow far flakes, a few big near ones
   const flake=y=>{const z=Math.random()**2.6;return{x:rnd(-60,W+60),y,z,vy:26+z*78+rnd(0,12),r:1.4+z*3.6,a:.6+z*.4,img:clumps[Math.random()*10|0],ph:rnd(0,6.3),sw:rnd(6,20),w:rnd(.7,1.7),rot:rnd(0,6.3),spin:rnd(-.9,.9)}};
   const flakes=Array.from({length:Math.min(190,Math.max(60,W/7|0))},()=>flake(rnd(-H*.2,H)));
+  // on a phone, snow falls toward the side that is tilted down; (Gx,Gy) is down on the screen, (tx,ty) is where it eases to
+  let Gx=0,Gy=1,tx=0,ty=1;
+  function tilt(e){
+    if(e.beta===null||e.gamma===null)return;// desktops report nulls
+    const rad=Math.PI/180,x=Math.cos(e.beta*rad)*Math.sin(e.gamma*rad),y=Math.sin(e.beta*rad);
+    const a=((screen.orientation?screen.orientation.angle:window.orientation||0)+360)%360;
+    let [sx,sy]=a===90?[y,-x]:a===180?[-x,-y]:a===270?[-y,x]:[x,y];
+    sx*=1.5;// a small sideways tilt should already show
+    const w=Math.min(1,Math.hypot(sx,sy)/.35);// a phone lying flat has no clear down
+    sx*=w;sy=sy*w+1-w;
+    const len=Math.hypot(sx,sy)||1;tx=sx/len;ty=sy/len;
+  }
+  addEventListener('deviceorientation',tilt);
+  if(window.DeviceOrientationEvent&&DeviceOrientationEvent.requestPermission){// iOS sends nothing until the user allows it, and only asks after a tap
+    addEventListener('click',()=>DeviceOrientationEvent.requestPermission().then(r=>{
+      if(r==='granted'){removeEventListener('deviceorientation',tilt);addEventListener('deviceorientation',tilt)}
+    }).catch(()=>{}),{once:true,capture:true});
+  }
   // wind comes in slow gusts that travel across the page
   const wind=(x,y,s)=>16*Math.sin(s*.23)+11*Math.sin(s*.61+x*.004)+7*Math.sin(s*1.3+y*.009+x*.003);
 
@@ -104,7 +122,7 @@ function startSnow(){
     });
     lumps=lumps.filter(o=>{
       const oy=o.y+o.r;
-      o.vy+=900*dt;o.x+=o.vx*dt;o.y+=o.vy*dt;o.rot+=o.vx*dt/o.r;o.age+=dt;
+      o.vx+=900*Gx*dt;o.vy+=900*Gy*dt;o.x+=o.vx*dt;o.y+=o.vy*dt;o.rot+=o.vx*dt/o.r;o.age+=dt;
       for(const b of balls){
         const dx=o.x-b.x,dy=o.y-b.y,d=Math.hypot(dx,dy)||1,over=b.r+o.r-d;
         if(over<=0)continue;
@@ -133,7 +151,7 @@ function startSnow(){
         break;
       }
       if(o.age>5)o.a-=dt;
-      return o.a>0&&o.y<H+10&&o.x>-20&&o.x<W+20;
+      return o.a>0&&o.y<H+10&&o.y>-60&&o.x>-20&&o.x<W+20;
     });
   }
   function grow(p,now,dt){
@@ -220,9 +238,10 @@ function startSnow(){
       const L=Math.max(0,i-4),R=Math.min(p.n-1,i+4),Y=j=>p.y+p.base[j]-p.h[j];
       b.y+=(Y(i)+1.5-b.r-b.y)*Math.min(1,dt*18);
       b.vx+=Math.max(-1,Math.min(1,(Y(R)-Y(L))/((R-L)*COL)))*160*dt;
-      b.vx*=Math.exp(-1.6*dt);b.vy=0;
+      b.vx+=Gx*600*dt;b.vx*=Math.exp(-1.6*dt);b.vy=0;
+      if(Gy<0)b.on=null;// phone upside down
     }else{
-      b.vy+=900*dt;b.y+=b.vy*dt;
+      b.vx+=900*Gx*dt;b.vy+=900*Gy*dt;b.y+=b.vy*dt;
       for(const p of ps){
         const i=under(p,b.x);
         if(i<0||p.y<p.min||b.vy<=0)continue;
@@ -315,6 +334,7 @@ function startSnow(){
 
   requestAnimationFrame(function frame(now){
     const dt=Math.max(0,Math.min(.05,(now-last)/1000));last=now;
+    Gx+=(tx-Gx)*Math.min(1,dt*5);Gy+=(ty-Gy)*Math.min(1,dt*5);
     const bar=document.querySelector('.bar').getBoundingClientRect().bottom,menus=[...document.querySelectorAll('.downloads[open] .download-menu')].map(m=>m.getBoundingClientRect()),ps=[];
     for(const el of document.querySelectorAll(TARGETS)){
       const r=el.getBoundingClientRect();
@@ -348,16 +368,17 @@ function startSnow(){
     balls.forEach(drawBall);
     const dot=o=>{const c=Math.cos(o.rot)*o.r/12,s=Math.sin(o.rot)*o.r/12;g.save();g.globalAlpha=o.a;g.translate(o.x,o.y);g.transform(c,s,-s,c,0,0);g.drawImage(o.img,-24,-24);g.restore()};
     for(const o of lumps){o.r*=1.5;dot(o);o.r/=1.5}// drawn larger than they collide, so a heap looks solid
-    const sec=now/1000;
+    const sec=now/1000,top=Gy<0?H+12:-12;// where new flakes come in from
     for(const f of flakes){
       const oy=f.y,t=sec*f.w+f.ph;
-      f.y+=f.vy*(1+.18*Math.sin(t*1.7))*dt;f.x+=(wind(f.x,f.y,sec)*(.5+f.z)+Math.cos(t)*f.sw)*dt;f.rot+=f.spin*dt;
+      const v=f.vy*(1+.18*Math.sin(t*1.7)),side=wind(f.x,f.y,sec)*(.5+f.z)+Math.cos(t)*f.sw;
+      f.y+=(v*Gy-side*Gx)*dt;f.x+=(v*Gx+side*Gy)*dt;f.rot+=f.spin*dt;
       if(f.x<-70)f.x=W+60;else if(f.x>W+70)f.x=-60;
-      if(f.y>H+12||land(f,oy,ps,Math.min(1.5,f.r*.3)))Object.assign(f,flake(-12));else dot(f);
+      if(f.y>H+12||f.y<-H*.2-20||(Gy<0&&f.y<-12)||land(f,oy,ps,Math.min(1.5,f.r*.3)))Object.assign(f,flake(top));else dot(f);
     }
     bits=bits.filter(b=>{
       const oy=b.y,drag=Math.max(0,1-(5/b.r)*dt);// powder hangs in the air and fades, clumps drop
-      b.vy=(b.vy+800*dt)*drag;b.vx=b.vx*drag+wind(b.x,b.y,sec)*dt/b.r;b.x+=b.vx*dt;b.y+=b.vy*dt;b.rot+=b.spin*dt;
+      b.vy=(b.vy+800*Gy*dt)*drag;b.vx=(b.vx+800*Gx*dt)*drag+wind(b.x,b.y,sec)*dt/b.r;b.x+=b.vx*dt;b.y+=b.vy*dt;b.rot+=b.spin*dt;
       if(b.r<2)b.a-=.5*dt;
       if(b.a<=0||b.y>H+6||land(b,oy,ps,b.r*.3))return false;
       dot(b);return true;
