@@ -10,5 +10,6 @@ redirect
 worker.js
 CLAUDE.md
 tools
+/404
 
 topics.json

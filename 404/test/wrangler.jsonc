@@ -1,0 +1,8 @@
+{
+  // The addresses are set in Cloudflare, not here, so a deploy leaves them as they are.
+  "name": "giamat13-test-404",
+  "compatibility_date": "2026-12-01",
+  "main": "index.js",
+  "workers_dev": false,
+  "preview_urls": false
+}
