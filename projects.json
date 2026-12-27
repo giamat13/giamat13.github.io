@@ -1,5 +1,83 @@
 [
  {
+  "name": "giamat13.github.io",
+  "title": "giamat13.github.io",
+  "description": "GIAMAT13's personal site: an auto-updated list of all my projects, games and tools.",
+  "language": "HTML",
+  "categories": [
+   "games"
+  ],
+  "site": "https://giamat13.com",
+  "download": "https://github.com/giamat13/giamat13.github.io/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/giamat13.github.io",
+  "pushed": "2026-12-27T15:26:54Z",
+  "created": "2026-05-16T06:38:54Z",
+  "thumb": "thumbs/giamat13.github.io.png?v=1798385214000-5"
+ },
+ {
+  "name": "last-ember",
+  "title": "last ember",
+  "description": "Last Ember - first-person Ice Age survival game (Unity 6 URP, Blender)",
+  "language": "C#",
+  "categories": [
+   "games"
+  ],
+  "site": "https://lastember.giamat13.com",
+  "download": "https://github.com/giamat13/last-ember/releases/download/v0.4.6.0/LastEmber-v0.4.6.0-android.apk",
+  "release": true,
+  "assets": [
+   {
+    "name": "LastEmber-v0.4.6.0-android.apk",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.6.0/LastEmber-v0.4.6.0-android.apk"
+   },
+   {
+    "name": "LastEmber-v0.4.6.0-mac.dmg",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.6.0/LastEmber-v0.4.6.0-mac.dmg"
+   },
+   {
+    "name": "LastEmber-v0.4.6.0-mac.zip",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.6.0/LastEmber-v0.4.6.0-mac.zip"
+   },
+   {
+    "name": "LastEmber-v0.4.6.0-windows-setup.exe",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.6.0/LastEmber-v0.4.6.0-windows-setup.exe"
+   },
+   {
+    "name": "LastEmber-v0.4.6.0-windows.files.txt",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.6.0/LastEmber-v0.4.6.0-windows.files.txt"
+   },
+   {
+    "name": "LastEmber-v0.4.6.0-windows.zip",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.6.0/LastEmber-v0.4.6.0-windows.zip"
+   },
+   {
+    "name": "news-2.jpg",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.6.0/news-2.jpg"
+   }
+  ],
+  "source": "https://github.com/giamat13/last-ember",
+  "pushed": "2026-12-27T14:09:21Z",
+  "created": "2026-11-27T17:42:20Z",
+  "multiplayer": true,
+  "thumb": "thumbs/last-ember.png?v=1798380561000-5"
+ },
+ {
+  "name": "PowerNap",
+  "title": "PowerNap",
+  "description": "PowerNap: automatic power saving for Windows (sleep, hibernate, GPU off, report)",
+  "language": "Python",
+  "categories": [
+   "pc"
+  ],
+  "site": null,
+  "download": "https://github.com/giamat13/PowerNap/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/PowerNap",
+  "pushed": "2026-12-27T12:53:33Z",
+  "created": "2026-12-21T15:00:33Z"
+ },
+ {
   "name": "Kidlearn",
   "title": "Kidlearn",
   "description": "Hebrew learning games for kids: math, letters, memory and more, with cloud-saved progress.",
@@ -33,61 +111,6 @@
   "created": "2026-12-26T17:55:12Z"
  },
  {
-  "name": "last-ember",
-  "title": "last ember",
-  "description": "Last Ember - first-person Ice Age survival game (Unity 6 URP, Blender)",
-  "language": "C#",
-  "categories": [
-   "games"
-  ],
-  "site": "https://lastember.giamat13.com",
-  "download": "https://github.com/giamat13/last-ember/releases/download/v0.4.5.1/LastEmber-v0.4.5.1-android.apk",
-  "release": true,
-  "assets": [
-   {
-    "name": "LastEmber-v0.4.5.1-android.apk",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.5.1/LastEmber-v0.4.5.1-android.apk"
-   },
-   {
-    "name": "LastEmber-v0.4.5.1-mac.dmg",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.5.1/LastEmber-v0.4.5.1-mac.dmg"
-   },
-   {
-    "name": "LastEmber-v0.4.5.1-mac.zip",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.5.1/LastEmber-v0.4.5.1-mac.zip"
-   },
-   {
-    "name": "LastEmber-v0.4.5.1-windows-setup.exe",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.5.1/LastEmber-v0.4.5.1-windows-setup.exe"
-   },
-   {
-    "name": "LastEmber-v0.4.5.1-windows.files.txt",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.5.1/LastEmber-v0.4.5.1-windows.files.txt"
-   },
-   {
-    "name": "LastEmber-v0.4.5.1-windows.zip",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.5.1/LastEmber-v0.4.5.1-windows.zip"
-   },
-   {
-    "name": "news-1.jpg",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.5.1/news-1.jpg"
-   },
-   {
-    "name": "news-1.mp4",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.5.1/news-1.mp4"
-   },
-   {
-    "name": "news-2.jpg",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.5.1/news-2.jpg"
-   }
-  ],
-  "source": "https://github.com/giamat13/last-ember",
-  "pushed": "2026-12-26T16:58:02Z",
-  "created": "2026-11-27T17:42:20Z",
-  "multiplayer": true,
-  "thumb": "thumbs/last-ember.png?v=1798304282000-5"
- },
- {
   "name": "bikenyc-offline",
   "title": "bikenyc offline",
   "description": "Complete offline mirror (~92 MB, 499 files) of bikenyc.netlify.app — Ride a bike through New York, a 3D Manhattan cycling game built from open map data. Includes screenshots.",
@@ -104,22 +127,6 @@
   "pushed": "2026-12-26T12:52:21Z",
   "created": "2026-12-23T15:22:25Z",
   "thumb": "thumbs/bikenyc-offline.png?v=1798289541000-5"
- },
- {
-  "name": "giamat13.github.io",
-  "title": "giamat13.github.io",
-  "description": "GIAMAT13's personal site: an auto-updated list of all my projects, games and tools.",
-  "language": "HTML",
-  "categories": [
-   "games"
-  ],
-  "site": "https://giamat13.com",
-  "download": "https://github.com/giamat13/giamat13.github.io/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/giamat13.github.io",
-  "pushed": "2026-12-26T10:30:16Z",
-  "created": "2026-05-16T06:38:54Z",
-  "thumb": "thumbs/giamat13.github.io.png?v=1798281016000-5"
  },
  {
   "name": "new-year",
@@ -361,21 +368,6 @@
   "pushed": "2026-12-22T10:02:02Z",
   "created": "2026-07-30T19:43:01Z",
   "thumb": "thumbs/satisfaction-things.png?v=1797933722000-5"
- },
- {
-  "name": "PowerNap",
-  "title": "PowerNap",
-  "description": "PowerNap: automatic power saving for Windows (sleep, hibernate, GPU off, report)",
-  "language": "Python",
-  "categories": [
-   "pc"
-  ],
-  "site": null,
-  "download": "https://github.com/giamat13/PowerNap/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/PowerNap",
-  "pushed": "2026-12-22T09:44:35Z",
-  "created": "2026-12-21T15:00:33Z"
  },
  {
   "name": "screen-time-track",
