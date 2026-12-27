@@ -1,5 +1,111 @@
 [
  {
+  "name": "Kidlearn",
+  "title": "Kidlearn",
+  "description": "Hebrew learning games for kids: math, letters, memory and more, with cloud-saved progress.",
+  "language": "HTML",
+  "categories": [
+   "games",
+   "study"
+  ],
+  "site": "https://kidlearn.giamat13.com",
+  "download": "https://github.com/giamat13/Kidlearn/archive/refs/heads/main.zip",
+  "release": false,
+  "featured": true,
+  "source": "https://github.com/giamat13/Kidlearn",
+  "pushed": "2026-12-26T18:13:36Z",
+  "created": "2025-10-30T19:29:16Z",
+  "thumb": "thumbs/Kidlearn.png?v=1798308816000-5"
+ },
+ {
+  "name": "alwais-on-top-yt-subtitels",
+  "title": "alwais on top yt subtitels",
+  "description": "",
+  "language": "JavaScript",
+  "categories": [
+   "other"
+  ],
+  "site": null,
+  "download": "https://github.com/giamat13/alwais-on-top-yt-subtitels/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/alwais-on-top-yt-subtitels",
+  "pushed": "2026-12-26T17:55:16Z",
+  "created": "2026-12-26T17:55:12Z"
+ },
+ {
+  "name": "last-ember",
+  "title": "last ember",
+  "description": "Last Ember - first-person Ice Age survival game (Unity 6 URP, Blender)",
+  "language": "C#",
+  "categories": [
+   "games"
+  ],
+  "site": "https://lastember.giamat13.com",
+  "download": "https://github.com/giamat13/last-ember/releases/download/v0.4.5.1/LastEmber-v0.4.5.1-android.apk",
+  "release": true,
+  "assets": [
+   {
+    "name": "LastEmber-v0.4.5.1-android.apk",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.5.1/LastEmber-v0.4.5.1-android.apk"
+   },
+   {
+    "name": "LastEmber-v0.4.5.1-mac.dmg",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.5.1/LastEmber-v0.4.5.1-mac.dmg"
+   },
+   {
+    "name": "LastEmber-v0.4.5.1-mac.zip",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.5.1/LastEmber-v0.4.5.1-mac.zip"
+   },
+   {
+    "name": "LastEmber-v0.4.5.1-windows-setup.exe",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.5.1/LastEmber-v0.4.5.1-windows-setup.exe"
+   },
+   {
+    "name": "LastEmber-v0.4.5.1-windows.files.txt",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.5.1/LastEmber-v0.4.5.1-windows.files.txt"
+   },
+   {
+    "name": "LastEmber-v0.4.5.1-windows.zip",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.5.1/LastEmber-v0.4.5.1-windows.zip"
+   },
+   {
+    "name": "news-1.jpg",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.5.1/news-1.jpg"
+   },
+   {
+    "name": "news-1.mp4",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.5.1/news-1.mp4"
+   },
+   {
+    "name": "news-2.jpg",
+    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.5.1/news-2.jpg"
+   }
+  ],
+  "source": "https://github.com/giamat13/last-ember",
+  "pushed": "2026-12-26T16:58:02Z",
+  "created": "2026-11-27T17:42:20Z",
+  "multiplayer": true,
+  "thumb": "thumbs/last-ember.png?v=1798304282000-5"
+ },
+ {
+  "name": "bikenyc-offline",
+  "title": "bikenyc offline",
+  "description": "Complete offline mirror (~92 MB, 499 files) of bikenyc.netlify.app — Ride a bike through New York, a 3D Manhattan cycling game built from open map data. Includes screenshots.",
+  "language": "HTML",
+  "categories": [
+   "games",
+   "pc"
+  ],
+  "site": "https://bikenyc.giamat13.com",
+  "download": "https://github.com/giamat13/bikenyc-offline/archive/refs/heads/main.zip",
+  "release": false,
+  "source": "https://github.com/giamat13/bikenyc-offline",
+  "fork": "https://github.com/markldn/bikenyc-offline",
+  "pushed": "2026-12-26T12:52:21Z",
+  "created": "2026-12-23T15:22:25Z",
+  "thumb": "thumbs/bikenyc-offline.png?v=1798289541000-5"
+ },
+ {
   "name": "giamat13.github.io",
   "title": "giamat13.github.io",
   "description": "GIAMAT13's personal site: an auto-updated list of all my projects, games and tools.",
@@ -11,56 +117,9 @@
   "download": "https://github.com/giamat13/giamat13.github.io/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/giamat13.github.io",
-  "pushed": "2026-12-26T10:27:42Z",
+  "pushed": "2026-12-26T10:30:16Z",
   "created": "2026-05-16T06:38:54Z",
-  "thumb": "thumbs/giamat13.github.io.png?v=1798280862000-5"
- },
- {
-  "name": "last-ember",
-  "title": "last ember",
-  "description": "Last Ember - first-person Ice Age survival game (Unity 6 URP, Blender)",
-  "language": "C#",
-  "categories": [
-   "games"
-  ],
-  "site": "https://lastember.giamat13.com",
-  "download": "https://github.com/giamat13/last-ember/releases/download/v0.4.4.0/LastEmber-v0.4.4.0-android.apk",
-  "release": true,
-  "assets": [
-   {
-    "name": "LastEmber-v0.4.4.0-android.apk",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.4.0/LastEmber-v0.4.4.0-android.apk"
-   },
-   {
-    "name": "LastEmber-v0.4.4.0-mac.zip",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.4.0/LastEmber-v0.4.4.0-mac.zip"
-   },
-   {
-    "name": "LastEmber-v0.4.4.0-windows-setup.exe",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.4.0/LastEmber-v0.4.4.0-windows-setup.exe"
-   },
-   {
-    "name": "LastEmber-v0.4.4.0-windows.files.txt",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.4.0/LastEmber-v0.4.4.0-windows.files.txt"
-   },
-   {
-    "name": "LastEmber-v0.4.4.0-windows.zip",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.4.0/LastEmber-v0.4.4.0-windows.zip"
-   },
-   {
-    "name": "news-1.jpg",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.4.0/news-1.jpg"
-   },
-   {
-    "name": "news-2.jpg",
-    "url": "https://github.com/giamat13/last-ember/releases/download/v0.4.4.0/news-2.jpg"
-   }
-  ],
-  "source": "https://github.com/giamat13/last-ember",
-  "pushed": "2026-12-26T10:23:42Z",
-  "created": "2026-11-27T17:42:20Z",
-  "multiplayer": true,
-  "thumb": "thumbs/last-ember.png?v=1798280622000-5"
+  "thumb": "thumbs/giamat13.github.io.png?v=1798281016000-5"
  },
  {
   "name": "new-year",
@@ -77,24 +136,6 @@
   "pushed": "2026-12-25T07:49:21Z",
   "created": "2025-12-31T16:23:11Z",
   "thumb": "thumbs/new-year.png?v=1798184961000-5"
- },
- {
-  "name": "bikenyc-offline",
-  "title": "bikenyc offline",
-  "description": "Complete offline mirror (~92 MB, 499 files) of bikenyc.netlify.app — Ride a bike through New York, a 3D Manhattan cycling game built from open map data. Includes screenshots.",
-  "language": "HTML",
-  "categories": [
-   "games",
-   "pc"
-  ],
-  "site": "https://bikenyc.giamat13.com",
-  "download": "https://github.com/giamat13/bikenyc-offline/archive/refs/heads/main.zip",
-  "release": false,
-  "source": "https://github.com/giamat13/bikenyc-offline",
-  "fork": "https://github.com/markldn/bikenyc-offline",
-  "pushed": "2026-12-24T20:36:35Z",
-  "created": "2026-12-23T15:22:25Z",
-  "thumb": "thumbs/bikenyc-offline.png?v=1798144595000-5"
  },
  {
   "name": "town",
@@ -475,24 +516,6 @@
   "pushed": "2026-12-19T08:04:10Z",
   "created": "2026-07-10T20:31:48Z",
   "thumb": "thumbs/triplan.png?v=1797667450000-5"
- },
- {
-  "name": "Kidlearn",
-  "title": "Kidlearn",
-  "description": "Hebrew learning games for kids: math, letters, memory and more, with cloud-saved progress.",
-  "language": "HTML",
-  "categories": [
-   "games",
-   "study"
-  ],
-  "site": "https://kidlearn.giamat13.com",
-  "download": "https://github.com/giamat13/Kidlearn/archive/refs/heads/main.zip",
-  "release": false,
-  "featured": true,
-  "source": "https://github.com/giamat13/Kidlearn",
-  "pushed": "2026-12-19T07:43:28Z",
-  "created": "2025-10-30T19:29:16Z",
-  "thumb": "thumbs/Kidlearn.png?v=1797666208000-5"
  },
  {
   "name": "chef-world",
