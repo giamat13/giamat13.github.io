@@ -1,4 +1,6 @@
-// www.giamat13.com -> giamat13.com (301); /p/<name> = one indexable page per project; everything else is static assets.
+// www.giamat13.com -> giamat13.com (301); /p/<name> = one indexable page per project; everything else is static assets; a missing page gets 404/page.js.
+import { orMissing } from './404/page.js';
+
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const LABELS = { games: 'Games', garmin: 'Garmin', minecraft: 'Minecraft', claude: 'Claude tools', pc: 'PC tools', study: 'Study', hp: 'Harry Potter', '3d': '3D', web: 'Web tools' };
 const src = (t) => (/^https?:/.test(t) ? t : `/${t}`);
@@ -74,18 +76,20 @@ async function more(u, env) {
   return Response.json(list, { headers: { 'access-control-allow-origin': '*', 'cache-control': 'public, max-age=3600' } });
 }
 
+async function route(req, env) {
+  const u = new URL(req.url);
+  if (u.hostname.startsWith('www.')) { u.hostname = u.hostname.slice(4); return Response.redirect(u.href, 301); }
+  if (u.pathname === '/api/more') return more(u, env);
+  if (u.pathname === '/go') return go(u, env);
+  const m = u.pathname.match(/^\/p\/([^/]+)\/?$/);
+  if (!m) return env.ASSETS.fetch(req);
+  const name = decodeURIComponent(m[1]);
+  const all = await (await env.ASSETS.fetch(new URL('/projects.json', u))).json();
+  const p = all.find((x) => x.name === name);
+  if (!p) return new Response('Not found', { status: 404 });
+  return new Response(page(p, all, await related(p, all, u, env)), { headers: { 'content-type': 'text/html;charset=utf-8' } });
+}
+
 export default {
-  async fetch(req, env) {
-    const u = new URL(req.url);
-    if (u.hostname.startsWith('www.')) { u.hostname = u.hostname.slice(4); return Response.redirect(u.href, 301); }
-    if (u.pathname === '/api/more') return more(u, env);
-    if (u.pathname === '/go') return go(u, env);
-    const m = u.pathname.match(/^\/p\/([^/]+)\/?$/);
-    if (!m) return env.ASSETS.fetch(req);
-    const name = decodeURIComponent(m[1]);
-    const all = await (await env.ASSETS.fetch(new URL('/projects.json', u))).json();
-    const p = all.find((x) => x.name === name);
-    if (!p) return new Response('Not found', { status: 404 });
-    return new Response(page(p, all, await related(p, all, u, env)), { headers: { 'content-type': 'text/html;charset=utf-8' } });
-  },
+  async fetch(req, env) { return orMissing(req, await route(req, env)); },
 };

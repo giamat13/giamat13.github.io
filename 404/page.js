@@ -1,5 +1,5 @@
-// The shared 404 page: drawing, colors and layout. Used by empty/ (every *.giamat13.com with no site)
-// and by test/ (test.<site>.giamat13.com). A push that changes this folder redeploys both.
+// The shared 404 page: drawing, colors and layout. Used by empty/ (every *.giamat13.com), by test/
+// (test.<site>.giamat13.com) and by /worker.js (giamat13.com itself). A push that changes this folder redeploys all three.
 
 const flat = (s) => s.replace(/\n\s*/g, '');
 
@@ -96,3 +96,26 @@ export const page = ({ title, home, text, hint, tag = '', style = '', script = '
   </script></body></html>`);
 
 export const headers = { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' };
+
+// The page for a missing address inside an existing site: the boot leads to that site's own home page.
+export const missingPage = (host) => {
+  const name = host.replace(/\.?giamat13\.com$/, '');
+  return page({
+    title: '404',
+    home: `https://${host}/`,
+    text: 'There is no page at <b id="host">this address</b>.',
+    hint: name ? `נוגעים בו ומגיעים לדף הבית של <bdi>${name}</bdi>` : 'נוגעים בו ומגיעים לדף הבית',
+    style: '.label{max-width:100%}.label span{overflow-wrap:anywhere}',
+    script: 'var a=location.pathname;try{a=decodeURI(a)}catch(e){}a=location.hostname+a;document.getElementById("host").textContent=a.length>90?a.slice(0,90)+"…":a;',
+  });
+};
+
+// Swaps a site's bare 404 for ours. Only for a person opening a page: a site's own 404 page, API answers,
+// files, scripts and every other answer go back exactly as they are.
+export const orMissing = (request, r) => {
+  if (r.status !== 404 || request.method !== 'GET') return r;
+  if (!(request.headers.get('accept') || '').includes('text/html')) return r;
+  if (/html|json/i.test(r.headers.get('content-type') || '')) return r;
+  const host = new URL(request.url).hostname.replace(/[^a-z0-9.-]/g, '');
+  return new Response(missingPage(host), { status: 404, headers });
+};
