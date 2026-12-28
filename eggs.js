@@ -243,6 +243,56 @@ function snowfall(){
   undo.push(()=>{if(!was)stopSnow();if(season)root.dataset.season=season;else delete root.dataset.season});
 }
 
+
+function minecraftMining(){
+  const host=$('root'), board=put(el('section','egg-mine'),host.parentNode);
+  host.after(board);
+  const hud=el('div','mine-hud','⛏ Minecraft Invasion · <span role="status">💎 0 / 13</span> · Hold to mine');
+  const grid=el('div','mine-grid');board.append(hud,grid);
+  let count=0, timer=0, active=null;
+  const total=Math.max(52,data.length), prizes=new Set();
+  while(prizes.size<13)prizes.add(Math.floor(Math.random()*total));
+  const gold=Array.from({length:total},(_,i)=>i).find(i=>!prizes.has(i));
+  const pick=svg('<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16"><path fill="#75482d" d="M2 13h2v2H2zM4 11h2v2H4zM6 9h2v2H6zM8 7h2v2H8z"/><path fill="#50e0dc" d="M3 1h8v2H3zM11 3h2v8h-2zM9 3h2v4H9z"/></svg>');
+  grid.style.cursor=pick+' 16 16, crosshair';
+  const cancel=()=>{clearTimeout(timer);if(active)active.classList.remove('mining');active=null};
+  undo.push(cancel);
+  let audio;
+  undo.push(()=>{if(audio)audio.close().catch(()=>{})});
+  function sound(){
+    try{const A=window.AudioContext||window.webkitAudioContext;if(!A)return;audio ||= new A();audio.resume().catch(()=>{});const o=audio.createOscillator(),g=audio.createGain();o.type='triangle';o.frequency.setValueAtTime(140,audio.currentTime);o.frequency.exponentialRampToValueAtTime(55,audio.currentTime+.12);g.gain.setValueAtTime(.06,audio.currentTime);g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+.15);o.connect(g);g.connect(audio.destination);o.start();o.stop(audio.currentTime+.15)}catch{}
+  }
+  function mine(b,i){
+    if(b.disabled)return;
+    cancel();sound();if(!calm())shatter(b,['#777','#a5a5a5','#65513b']);
+    b.disabled=true;b.classList.add('mined');
+    b.textContent=prizes.has(i)?'💎':i===gold?'🏆':'';
+    if(i===gold)b.setAttribute('aria-label','Secret golden treasure');
+    if(prizes.has(i)){
+      count++;hud.querySelector('span').textContent='💎 '+count+' / 13'+(count===13?' · GIAMAT13 Miner unlocked!':'');
+      if(count===13)try{localStorage.setItem('giamat13-miner','true')}catch{}
+    }
+  }
+  for(let i=0;i<total;i++){
+    const b=el('button','mine-block mine-type-'+(i%5));b.type='button';b.setAttribute('aria-label','Mine block '+(i+1));grid.append(b);
+    on(b,'pointerdown',e=>{if(e.button!==0||b.disabled)return;cancel();active=b;b.setPointerCapture(e.pointerId);b.classList.add('mining');timer=setTimeout(()=>mine(b,i),650)});
+    for(const t of ['pointerup','pointercancel','lostpointercapture'])on(b,t,()=>{if(active===b)cancel()});
+    on(b,'click',e=>{if(e.detail===0)mine(b,i)});
+    on(b,'contextmenu',e=>e.preventDefault());
+  }
+  undo.push(()=>document.querySelectorAll('.egg-bit').forEach(b=>b.remove()));
+  board.scrollIntoView({block:'start',behavior:'auto'});
+}
+let minecraftCount=0,minecraftSeen=false;
+function minecraftTrigger(){
+  const q=$('q'), exact=q.value.trim().toLowerCase()==='minecraft';
+  if(!exact){minecraftSeen=false;return false}
+  if(minecraftSeen)return true;
+  minecraftSeen=true;
+  if(++minecraftCount===3){minecraftCount=0;q.value='';minecraftSeen=false;render();q.blur();start({id:'minecraft',start:minecraftMining})}
+  return true;
+}
+
 const EGGLIST=[
   {id:'dark',night:1,match:['nox','נוקס'],start:dark},
   {id:'a42',night:1,match:['42','dont panic','אל פאניקה'],start:a42},
@@ -256,7 +306,7 @@ const EGGLIST=[
 ];
 function check(){
   clearTimeout(wait);
-  const q=$('q'),k=key(q.value);if(!k||!data.length)return;
+  const q=$('q'),k=key(q.value);if(!data.length)return;if(minecraftTrigger())return;if(k)minecraftCount=0;if(!k)return;
   const words=k.split(' '),real=data.some(p=>words.every(w=>p.hay.includes(w)));
   const e=EGGLIST.find(e=>e.match.includes(k))||(!real&&EGGLIST.find(e=>e.match.some(m=>near(m,k))));
   if(!e)return;
@@ -265,7 +315,7 @@ function check(){
   e.run?e.run():start(e);
 }
 let wait;
-$('q').addEventListener('input',()=>{clearTimeout(wait);wait=setTimeout(check,500)});
+$('q').addEventListener('input',()=>{if($('q').value.trim().toLowerCase()!=='minecraft')minecraftSeen=false;clearTimeout(wait);wait=setTimeout(check,500)});
 $('q').addEventListener('keydown',e=>{if(e.key==='Enter')check()});
 // ?q= in the address: wait for the projects
 if($('q').value||new URLSearchParams(location.search).get('q')){
@@ -275,6 +325,17 @@ if($('q').value||new URLSearchParams(location.search).get('q')){
 
 document.head.append(Object.assign(document.createElement('style'),{textContent:`
 [data-egg] body{overflow-x:clip}
+[data-egg=minecraft] #root{display:none}
+.egg-mine{max-width:1050px;margin:24px auto 100px;padding:12px;font-family:monospace;color:#fff;background:#252525;border:5px solid #555}
+.mine-hud{position:sticky;top:0;z-index:2;background:#222;padding:12px;border:3px solid #888;font-weight:bold}
+.mine-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:5px;padding:12px}
+.mine-block{position:relative;aspect-ratio:1;border:0;border-radius:0;cursor:inherit;touch-action:none;user-select:none;background:conic-gradient(#ffffff18 25%,#0002 0 50%,transparent 0 75%,#0001 0) 0 0/24px 24px,#777;box-shadow:inset 4px 4px #fff4,inset -4px -4px #0005;font-size:28px}
+.mine-type-0{background-color:#795033;border-top:12px solid #549d38}.mine-type-1{background-color:#80563c}.mine-type-2{background-color:#777}.mine-type-3{background-color:#666}.mine-type-4{background-color:#929292}
+.mine-block.mining:after{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 30deg at 45% 50%,transparent 0 35deg,#111 36deg 39deg,transparent 40deg 75deg);animation:mine-crack .65s linear both}
+@keyframes mine-crack{from{opacity:.15}to{opacity:1}}
+.mine-block.mined{background:#151515;border:0;box-shadow:none;cursor:default}
+@media(prefers-reduced-motion:reduce){.mine-block.mining:after{animation:none}}
+
 .egg-x{position:fixed;z-index:10001;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);min-height:44px;padding:0 22px;border:2px solid #233B7E;border-radius:999px;background:#fff;color:#233B7E;font:700 1rem var(--body);box-shadow:4px 4px 0 #FF48B0;cursor:pointer;white-space:nowrap}
 [data-night]{color-scheme:dark}
 [data-night] :is(.search input,select,.download-menu){background:#141B36}
