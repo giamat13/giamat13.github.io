@@ -3,6 +3,7 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { categorize } from './categories.mjs';
 import { syncTopics } from './topics.mjs';
 import { addExtras, addSimilar, checkSite, feed } from './extras.mjs';
+import { buildSearchData } from '../search.mjs';
 const USER = 'GIAMAT13';
 const h = { 'User-Agent': 'projects-site', ...(process.env.GITHUB_TOKEN && { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` }) };
 const api = async (p) => { const r = await fetch(`https://api.github.com/${p}`, { headers: h }); if (!r.ok) return r.status === 404 ? null : Promise.reject(new Error(`${p}: ${r.status}`)); return r.json(); };
@@ -98,7 +99,12 @@ for (let i = 0; i < out.length; i += 16) await Promise.all(out.slice(i, i + 16).
 // resolve in parallel batches
 for (let i = 0; i < out.length; i += 16) await Promise.all(out.slice(i, i + 16).map(async (p) => { if (p.site && !p.fromHome) p.site = await resolveSite(p.site); }));
 for (let i = 0; i < out.length; i += 16) await Promise.all(out.slice(i, i + 16).map(async (p) => { texts.set(p.name, `${texts.get(p.name)} ${await checkSite(p)}`); }));
-for (const p of out) delete p.fromHome;
+for (const p of out) {
+  delete p.fromHome;
+  // Reuse the README and visible site text already retrieved for similar.json.
+  // The directory's own site lists every project; indexing it would match unrelated queries.
+  p.search = buildSearchData(p, p.name.toLowerCase() === 'giamat13.github.io' ? '' : texts.get(p.name), topicsOf.get(p.name));
+}
 // its own file: the home page does not need it
 writeFileSync('similar.json', JSON.stringify(addSimilar(out, texts)));
 if (process.env.TOPICS_TOKEN) writeFileSync('topics.json', JSON.stringify(await syncTopics(out, repos, topicState, USER, process.env.TOPICS_TOKEN), null, 1));
@@ -115,3 +121,4 @@ writeFileSync('index.html', html);
 writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['', ...out.map((p) => `p/${encodeURIComponent(p.name)}`)].map((u) => `<url><loc>https://giamat13.com/${u}</loc></url>`).join('')}</urlset>\n`);
 writeFileSync('feed.xml', feed(out));
 console.log(`${out.length} projects`);
+
