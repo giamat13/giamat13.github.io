@@ -11,16 +11,14 @@
   "download": "https://github.com/giamat13/giamat13.github.io/archive/refs/heads/main.zip",
   "release": false,
   "source": "https://github.com/giamat13/giamat13.github.io",
-  "pushed": "2026-12-29T12:22:23Z",
+  "pushed": "2026-12-29T13:04:49Z",
   "created": "2026-05-16T06:38:54Z",
   "search": {
    "topics": [],
    "keywords": [],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
-  "thumb": "thumbs/giamat13.github.io.png?v=1798546943000-5"
+  "thumb": "thumbs/giamat13.github.io.png?v=1798549489000-5"
  },
  {
   "name": "last-ember",
@@ -194,7 +192,6 @@
     "any"
    ],
    "platforms": [
-    "browser",
     "android",
     "windows",
     "mac"
@@ -341,9 +338,7 @@
     "rival",
     "brain.js"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/out-of-character.png?v=1798386441000-5"
  },
@@ -630,9 +625,7 @@
     "wallet.js",
     "הוסיפו"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/Kidlearn.png?v=1798308816000-5"
  },
@@ -693,9 +686,7 @@
     "node",
     "test.js"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   }
  },
  {
@@ -838,9 +829,7 @@
     "landmark",
     "designations"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/bikenyc-offline.png?v=1798289541000-5"
  },
@@ -1128,9 +1117,7 @@
     "משחקים",
     "שתאהב"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/town.png?v=1798131758000-5"
  },
@@ -1272,9 +1259,7 @@
     "calendar",
     "twelve"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/katawise.png?v=1798131318000-5"
  },
@@ -1447,7 +1432,6 @@
     "native"
    ],
    "platforms": [
-    "browser",
     "android",
     "windows",
     "ios"
@@ -2197,9 +2181,7 @@
     "javascript",
     "run"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/basketball-simulator.png?v=1797944591000-5"
  },
@@ -2341,9 +2323,7 @@
     "האוטומטית",
     "כבויה"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/rush2sunset.png?v=1797943610000-5"
  },
@@ -2408,9 +2388,7 @@
     "screen",
     "mouse"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/satisfaction-things.png?v=1797933722000-5"
  },
@@ -2745,9 +2723,7 @@
     "והשקיעה",
     "אדומה"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/x-explaind.png?v=1797708282000-5"
  },
@@ -3039,9 +3015,7 @@
     "קובץ",
     "ונגינה"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/our-songs-notes.png?v=1797686138000-5"
  },
@@ -3177,9 +3151,7 @@
     "take",
     "charge"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/towerbridge-sim.png?v=1797685088000-5"
  },
@@ -3322,9 +3294,7 @@
     "המדריך",
     "google"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/HackerTyper2.0.png?v=1797685049000-5"
  },
@@ -3466,9 +3436,7 @@
     "סרטונים",
     "פתחו"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/triplan.png?v=1797667450000-5"
  },
@@ -3610,9 +3578,7 @@
     "single",
     "static"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/chef-world.png?v=1797665924000-5"
  },
@@ -3756,9 +3722,7 @@
     "החוקים",
     "value"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/homework-easy-times.png?v=1797622591000-5"
  },
@@ -4191,9 +4155,7 @@
     "up",
     "questions"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/code-req.png?v=1797389114000-5"
  },
@@ -4876,9 +4838,7 @@
     "+2h",
     "+3h"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/whanrain.png?v=1796571410000-5"
  },
@@ -5066,9 +5026,7 @@
     "המחזורית",
     "סגור"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/dictionary-tetra.png?v=1796411640000-5"
  },
@@ -6836,9 +6794,7 @@
     "open",
     "local"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/ai-cost-per-task-charts.png?v=1794254433000-5"
  },
@@ -7358,7 +7314,6 @@
     "keep"
    ],
    "platforms": [
-    "browser",
     "garmin"
    ]
   },
@@ -7682,7 +7637,6 @@
     "place"
    ],
    "platforms": [
-    "browser",
     "windows",
     "mac",
     "linux"
@@ -8228,9 +8182,7 @@
     "also",
     "e.g"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/HP-librery.png?v=1793628892000-5"
  },
@@ -8336,9 +8288,7 @@
     "mit",
     "ראו"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   }
  },
  {
@@ -8435,9 +8385,7 @@
     "mit",
     "ראו"
    ],
-   "platforms": [
-    "ios"
-   ]
+   "platforms": []
   }
  },
  {
@@ -10022,9 +9970,7 @@
     "ticket",
     "giamat13ai"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/giamat13ai.png?v=1791827145000-5"
  },
@@ -10374,9 +10320,7 @@
     "whole",
     "stop"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/camman18-scripter.png?v=1790074755000-5"
  },
@@ -10447,7 +10391,6 @@
     "data"
    ],
    "platforms": [
-    "browser",
     "garmin"
    ]
   },
@@ -10630,9 +10573,7 @@
     "הפוך",
     "כיוון"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/tesseract-simulator.png?v=1789715025000-5"
  },
@@ -11063,7 +11004,6 @@
     "iq"
    ],
    "platforms": [
-    "browser",
     "garmin"
    ]
   },
@@ -11325,7 +11265,6 @@
     "settings"
    ],
    "platforms": [
-    "browser",
     "garmin"
    ]
   },
@@ -11440,9 +11379,7 @@
     "system",
     "שמור"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/calendar.png?v=1789116616000-5"
  },
@@ -11870,9 +11807,7 @@
     "source",
     "actions"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/life-sim.png?v=1788515922000-5"
  },
@@ -11967,9 +11902,7 @@
     "לקרוא",
     "שלו"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/echosysim.png?v=1788195238000-5"
  },
@@ -12094,9 +12027,7 @@
     "במשחק",
     "שחק"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/burschool.png?v=1788003679000-5"
  },
@@ -12238,9 +12169,7 @@
     "עודפים",
     "השקה"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   }
  },
  {
@@ -12381,9 +12310,7 @@
     "פונג",
     "הגנה"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/mazai.png?v=1787818665000-5"
  },
@@ -12427,9 +12354,7 @@
     "אתגר",
     "השף"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/chef-challenge.png?v=1787297061000-5"
  },
@@ -12733,9 +12658,7 @@
     "autohotkey",
     "בכל"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/new-keyborad.png?v=1786200374000-5"
  },
@@ -12780,9 +12703,7 @@
     "תכנון",
     "מסלולים"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/giamap.png?v=1785862668000-5"
  },
@@ -12924,9 +12845,7 @@
     "contextisolation",
     "nodeintegration"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/password-crack.png?v=1785753879000-5"
  },
@@ -13068,9 +12987,7 @@
     "features",
     "something"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/youtube2-concept.png?v=1785576040000-5"
  },
@@ -13656,9 +13573,7 @@
     "שונא",
     "שלעולם"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/pizza-calc.png?v=1784904430000-5"
  },
@@ -14015,9 +13930,7 @@
     "לסדר",
     "בלבד"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/bestAI.png?v=1784318429000-5"
  },
@@ -14159,9 +14072,7 @@
     "קצרה",
     "שדוהרת"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/wizard2muggle-fast-comm-Concept.png?v=1784210162000-5"
  },
@@ -14207,9 +14118,7 @@
     "המשחק",
     "מתעדכן"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/football-live-stats.png?v=1784182978000-5"
  },
@@ -14429,9 +14338,7 @@
     "והגדרת",
     "קואורדינטות"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/Solar-system-model.png?v=1783868222000-5"
  },
@@ -14593,9 +14500,7 @@
     "press",
     "enter"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/dnd-helper.png?v=1783841371000-5"
  },
@@ -14737,9 +14642,7 @@
     "מספר",
     "הכי"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/resource-packs-minecraft-manager.png?v=1783702015000-5"
  },
@@ -14884,9 +14787,7 @@
     "הצג",
     "החדרים"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/LandAndCityOnline.png?v=1783450240000-5"
  },
@@ -15257,9 +15158,7 @@
     "סיבוב",
     "חדש"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/ranking-game.png?v=1782539399000-5"
  },
@@ -15698,9 +15597,7 @@
     "התחל",
     "חדשה"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/Catch-the-star.png?v=1781626189000-5"
  },
@@ -15737,9 +15634,7 @@
     "התחל",
     "משחק"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/Catching-a-mouse.png?v=1781621488000-5"
  },
@@ -15881,9 +15776,7 @@
     "מדיחים",
     "היא"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/BOLHTREY.png?v=1781357875000-5"
  },
@@ -16077,9 +15970,7 @@
     "צפה",
     "בפרוייקט"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/Tanakh-Sim.png?v=1780474011000-5"
  },
@@ -16265,9 +16156,7 @@
     "clearly",
     "state"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/win12-demo.png?v=1779429279000-5"
  },
@@ -16347,9 +16236,7 @@
     "ביטול",
     "חזור"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/3dpaint.png?v=1779374646000-5"
  },
@@ -16579,9 +16466,7 @@
     "דקות",
     "שניות"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/the-big-holiday-IL-cooldown.png?v=1779180453000-5"
  },
@@ -16685,9 +16570,7 @@
     "neutralized",
     "functional"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/bomb-sim.png?v=1778655779000-5"
  },
@@ -16829,9 +16712,7 @@
     "הוסף",
     "השורה"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/Warp.png?v=1778580278000-5"
  },
@@ -17060,9 +16941,7 @@
     "להתנתק",
     "התנתק"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/STRATUM.png?v=1778516106000-5"
  },
@@ -17204,9 +17083,7 @@
     "רוחב",
     "point"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/DigiTrace.png?v=1778508236000-5"
  },
@@ -17436,9 +17313,7 @@
     "should",
     "invoke"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   }
  },
  {
@@ -17490,9 +17365,7 @@
     "most",
     "compatible"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/AI-skill-reservoir.png?v=1778320560000-5"
  },
@@ -17632,9 +17505,7 @@
     "שתיות",
     "חודש"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/statsme.png?v=1777906554000-5"
  },
@@ -17732,9 +17603,7 @@
     "חיפוש",
     "wikipedia"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/Nimrod-9000_Bens-Nephew.png?v=1777635892000-5"
  },
@@ -17853,9 +17722,7 @@
     "תאריך",
     "מהספרייה"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/OwnFIT.png?v=1777550391000-5"
  },
@@ -17900,9 +17767,7 @@
     "עברת",
     "הדרישות"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/the-password-game.png?v=1777052180000-5"
  },
@@ -18100,9 +17965,7 @@
     "לפענוח",
     "מפוענח"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/Encryption-text.png?v=1776520690000-5"
  },
@@ -18142,9 +18005,7 @@
     "ממתין",
     "להתחלה"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/timelaps-screenshot.png?v=1776363899000-5"
  },
@@ -18170,9 +18031,7 @@
     "טפסים",
     "חכם"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/qStats.png?v=1776350190000-5"
  },
@@ -18224,9 +18083,7 @@
     "מילים",
     "ai"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/calc.png?v=1776258261000-5"
  },
@@ -18293,9 +18150,7 @@
     "data",
     "sent"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/transcriber.png?v=1775996869000-5"
  },
@@ -18317,9 +18172,7 @@
   "search": {
    "topics": [],
    "keywords": [],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   }
  },
  {
@@ -18460,9 +18313,7 @@
     "והשארת",
     "הטרמינל"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/update-all-apps.png?v=1775479294000-5"
  },
@@ -18544,9 +18395,7 @@
     "חיוני",
     "לחיים"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/the-periodic-table.png?v=1774370891000-5"
  },
@@ -18569,9 +18418,7 @@
   "search": {
    "topics": [],
    "keywords": [],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   }
  },
  {
@@ -18739,9 +18586,7 @@
   "search": {
    "topics": [],
    "keywords": [],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   }
  },
  {
@@ -18882,9 +18727,7 @@
     "עובדת",
     "ללא"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/model-locel-offline-import-helper.png?v=1774106281000-5"
  },
@@ -18977,9 +18820,7 @@
     "נשמר",
     "cache"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/broken-phone-translate.png?v=1774105616000-5"
  },
@@ -19108,9 +18949,7 @@
     "עדיין",
     "הסטטיסטיקות"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/my-chef.png?v=1774102131000-5"
  },
@@ -19275,9 +19114,7 @@
     "score",
     "reinitiate"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/drone-game.png?v=1773316641000-5"
  },
@@ -19392,9 +19229,7 @@
     "rematch",
     "לאישור"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/Rock-Paper-Scissors.png?v=1773310150000-5"
  },
@@ -19432,9 +19267,7 @@
     "נסה",
     "שוב"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/snake.png?v=1773246033000-5"
  },
@@ -19472,9 +19305,7 @@
     "חופשית",
     "space"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/tetris.png?v=1773245660000-5"
  },
@@ -19522,9 +19353,7 @@
     "מתמזגים",
     "לאחד"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/2048.png?v=1773244856000-5"
  },
@@ -19666,9 +19495,7 @@
     "שבת",
     "שני"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/money-save-stats.png?v=1772963217000-5"
  },
@@ -19810,9 +19637,7 @@
     "שתף",
     "חברים"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/Main-site.png?v=1772798093000-5"
  },
@@ -19903,9 +19728,7 @@
     "אוטומטית",
     "נקה"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/ai-private-bot.png?v=1772381963000-5"
  },
@@ -19946,9 +19769,7 @@
     "השקיה",
     "דישון"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/garden-game.png?v=1772128807000-5"
  },
@@ -20018,9 +19839,7 @@
     "נרכש",
     "הפעל"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/Bee-nest-game.png?v=1772122598000-5"
  },
@@ -20083,9 +19902,7 @@
     "במלחמה",
     "בשלום"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/world-simulator.png?v=1771089514000-5"
  },
@@ -20227,9 +20044,7 @@
     "ובזמן",
     "הסיום"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/Computer-turn.png?v=1770459634000-5"
  },
@@ -20251,9 +20066,7 @@
   "search": {
    "topics": [],
    "keywords": [],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   }
  },
  {
@@ -20394,9 +20207,7 @@
     "delateing",
     "im"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/fake-virus-chrome-setup.png?v=1770298841000-5"
  },
@@ -20587,9 +20398,7 @@
     "יעד",
     "הוסף"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/Despair-table.png?v=1770050392000-5"
  },
@@ -20611,9 +20420,7 @@
   "search": {
    "topics": [],
    "keywords": [],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   }
  },
  {
@@ -20654,9 +20461,7 @@
     "החיצים",
     "במקלדת"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/chess-PGN-viewer.png?v=1769517745000-5"
  },
@@ -20688,9 +20493,7 @@
     "המסך",
     "לרוחב"
    ],
-   "platforms": [
-    "browser"
-   ]
+   "platforms": []
   },
   "thumb": "thumbs/Map-to-globe.png?v=1758728882000-5"
  },
