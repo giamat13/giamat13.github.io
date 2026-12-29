@@ -16,6 +16,8 @@ jobs:
         with: { fetch-depth: 0 }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
+      - name: Validate search and catalog before deploy
+        run: node --test scripts/search.test.mjs scripts/catalog.test.mjs scripts/ui.test.mjs
       - run: node scripts/build.mjs
         env: { GITHUB_TOKEN: '${{ secrets.GITHUB_TOKEN }}', TOPICS_TOKEN: '${{ secrets.TOPICS_TOKEN }}' }
       - name: thumbnails
@@ -58,3 +60,4 @@ jobs:
         with: { path: redirect }
       - id: deploy
         uses: actions/deploy-pages@v4
+

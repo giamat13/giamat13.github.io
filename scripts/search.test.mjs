@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { buildSearchData, createSearch, platformsFor } from '../search.mjs';
 
 const projects = [
-  {name:'town',title:'Town',description:'Drive through a 3D village',categories:['games'],site:'https://town.example.com',pushed:'2026-01-01'},
+  {name:'town',title:'Town',description:'Browser game: drive through a 3D village',categories:['games'],site:'https://town.example.com',pushed:'2026-01-01'},
   {name:'flight-sim',title:'Flight Sim',description:'Browser flight simulator with real-world terrain',categories:['games'],site:'https://flight.example.com',pushed:'2025-01-01'},
   {name:'space-game',title:'Space game',description:'',categories:['games'],pushed:'2025-03-01'},
   {name:'kidlearn',title:'Kidlearn',description:'Hebrew learning games for kids: math and letters',categories:['study','games'],pushed:'2024-01-01'},
@@ -56,4 +56,28 @@ test('empty, no match and partial matches', ()=>{
   assert.deepEqual(names('zzzzqqqq'),[]);
   assert.deepEqual(names('flight zzzzqqqq'),[]);
   assert.equal(names('flight zzzzqqqq',{partial:true})[0],'flight-sim');
+});
+
+
+test('live landing page is NOT proof of browser play or mobile compatibility', ()=>{
+  const landing={name:'last-ember',title:'Last Ember',description:'First-person Ice Age survival game (Unity)',categories:['games'],site:'https://lastember.example.com',assets:[{name:'last-ember-android.apk'},{name:'last-ember-windows.exe'}],search:{platforms:['browser','android','windows'],keywords:['browser','game']}};
+  const siteOnly={name:'promo',title:'Racing Promo',description:'Racing game',categories:['games'],site:'https://promo.example.com',search:{platforms:['browser']}};
+  const real={name:'browser-racer',title:'Browser Racer',description:'Browser racing game with touch controls',categories:['games'],site:'https://race.example.com'};
+  const e=createSearch([landing,siteOnly,real],p=>p.categories.join(' '));
+  assert.equal(e.traits(landing).live,true);
+  assert.equal(e.traits(landing).web,false);
+  assert.equal(e.traits(landing).mobile,true);
+  assert.equal(e.platforms(landing).includes('browser'),false);
+  assert.equal(e.traits(siteOnly).mobile,false);
+  assert.deepEqual(e.search('משחקים ללא הורדה').map(x=>x.p.name),['browser-racer']);
+  assert.deepEqual(e.search('משחקי מירוצים שאפשר לשחק בטלפון').map(x=>x.p.name),['browser-racer']);
+  assert.equal(e.search('Last Ember')[0].p.name,'last-ember');
+});
+test('genre intent favors strong subject evidence over incidental README terms', ()=>{
+  const incidental={name:'ranking-game',title:'Ranking Game',description:'A ranking game',categories:['games'],search:{keywords:['car']}};
+  const racing={name:'sunset',title:'Sunset',description:'Endless arcade racer',categories:['games']};
+  const engine=createSearch([incidental,racing],p=>p.categories.join(' '));
+  const hits=engine.search('משחק מכוניות');
+  assert.equal(hits[0].p.name,'sunset');
+  assert.ok(hits[0].reasons.some(r=>r.field==='description'));
 });

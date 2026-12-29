@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "GIAMAT13 — Projects",
+  "short_name": "GIAMAT13",
+  "description": "Games, apps, tools and experiments by GIAMAT13.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FBFBF8",
+  "theme_color": "#233B7E",
+  "icons": [
+    {"src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}

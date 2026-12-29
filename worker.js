@@ -1,5 +1,7 @@
 // www.giamat13.com -> giamat13.com (301); /p/<name> = one indexable page per project; everything else is static assets; a missing page gets 404/page.js.
 import { orMissing } from './404/page.js';
+import { browserEvidence, runtimePlatforms, PLATFORMS } from './search.mjs';
+import { downloadable } from './catalog.mjs';
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const LABELS = { games: 'Games', garmin: 'Garmin', minecraft: 'Minecraft', claude: 'Claude tools', pc: 'PC tools', study: 'Study', hp: 'Harry Potter', '3d': '3D', web: 'Web tools' };
@@ -30,35 +32,58 @@ setTimeout(go,800); // an ad blocker must not stop the visitor
 </script><a href="${esc(target)}">${esc(to.title)}</a>`, { headers: { 'content-type': 'text/html;charset=utf-8' } });
 }
 
+const jsonScript=value=>JSON.stringify(value).replace(/</g,'\\u003c');
+const safeUrl=value=>{try{const u=new URL(value);return ['https:','http:'].includes(u.protocol)?u.href:''}catch{return ''}};
+const btn=(h,t,main=false)=>safeUrl(h)?`<a class="btn${main?' main':''}" href="${esc(safeUrl(h))}">${esc(t)}</a>`:'';
 function page(p, all, others) {
   const d = p.description || `${p.title}, a ${p.language || 'software'} project by GIAMAT13.`;
   const img = p.art || p.thumb;
-  const btn = (h, t, main) => `<a class="btn${main ? ' main' : ''}" href="${esc(h)}">${t}</a>`;
-  const tags = [...(p.categories || []).filter((c) => LABELS[c]).map((c) => `<a class="t-${c}" href="/?cat=${c}">${LABELS[c]}</a>`), ...[['new', 'New', Date.now() - Date.parse(p.created) < 14 * 864e5], ['multiplayer', 'Multiplayer', p.multiplayer], ['featured', 'Featured', p.featured]].filter((t) => t[2]).map(([c, label]) => `<a class="t-${c}" href="/?cat=${c}">${label}</a>`), p.fork ? `<a class="t-fork" href="${esc(p.fork)}" title="Original source code">FORK</a>` : ''].join('');
-  const more = others.slice(0, 3).map((x) => `<a class="card" href="/p/${encodeURIComponent(x.name)}">${x.thumb ? `<img src="${esc(src(x.thumb))}" alt="" loading="lazy">` : ''}<b>${esc(x.title)}</b><span>${esc(x.description || x.language)}</span></a>`).join('');
-  return `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  const platform=runtimePlatforms(p), browser=browserEvidence(p), live=!!safeUrl(p.site)&&!p.broken;
+  const tags = [...(p.categories || []).filter(c=>LABELS[c]).map(c=>`<a class="tag t-${c}" data-category="${c}" href="/?cat=${c}">${LABELS[c]}</a>`), ...[['new','New',Date.now()-Date.parse(p.created)<14*864e5],['multiplayer','Multiplayer',p.multiplayer],['featured','Featured',p.featured]].filter(t=>t[2]).map(([c,label])=>`<a class="tag t-${c}" data-category="${c}" href="/?cat=${c}">${label}</a>`),p.fork&&safeUrl(p.fork)?`<a class="tag t-fork" href="${esc(safeUrl(p.fork))}">FORK</a>`:''].join('');
+  const relatedItems=others.slice(0,6);
+  const more=relatedItems.map(x=>{const visual=x.art||x.thumb;return `<a class="card" href="/p/${encodeURIComponent(x.name)}">${visual?`<img src="${esc(src(visual))}" alt="" width="320" height="200" loading="lazy" decoding="async">`:`<div class="related-placeholder" aria-hidden="true">${esc(x.title.slice(0,2).toUpperCase())}</div>`}<b dir="auto">${esc(x.title)}</b><span dir="auto">${esc(x.description||x.language)}</span></a>`}).join('');
+  const canonical=`https://giamat13.com/p/${encodeURIComponent(p.name)}`;
+  const date=x=>{const n=new Date(x);return Number.isNaN(n.getTime())?'—':n.toISOString().slice(0,10)};
+  const info={name:p.name,title:p.title,description:p.description,source:p.source,site:p.site,broken:!!p.broken,release:!!p.release,assets:p.assets||[],download:p.download,platform,browser,created:p.created,pushed:p.pushed};
+  const structured={'@context':'https://schema.org','@type':'CreativeWork',name:p.title,description:d,url:canonical,dateCreated:p.created,dateModified:p.pushed,author:{'@type':'Person',name:'GIAMAT13',url:'https://giamat13.com/'},...(img&&{image:new URL(src(img),'https://giamat13.com/').href})};
+  const files=(p.assets||[]).filter(a=>safeUrl(a.url));
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(p.title)} - GIAMAT13</title><meta name="description" content="${esc(d)}">
-<meta property="og:title" content="${esc(p.title)}"><meta property="og:description" content="${esc(d)}">
+<meta property="og:type" content="website"><meta property="og:url" content="${esc(canonical)}"><meta property="og:title" content="${esc(p.title)}"><meta property="og:description" content="${esc(d)}">
 <meta property="og:image" content="${esc(new URL(img ? src(img) : '/og.png', 'https://giamat13.com/').href)}"><meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://giamat13.com/p/${encodeURIComponent(p.name)}"><link rel="icon" href="/favicon.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Onest:wght@400;500;700&display=swap">
-<style>
-*{box-sizing:border-box}body{margin:0 auto;max-width:46rem;padding:24px 18px 64px;background:#FBFBF8;color:#233B7E;font:400 1.0625rem/1.6 Onest,system-ui,sans-serif}
-a{color:inherit}h1,h2{font-family:"Dela Gothic One",Impact,sans-serif;font-weight:400;line-height:1.15;overflow-wrap:anywhere}
-h1{font-size:clamp(2rem,8vw,3.5rem);margin:32px 0 8px}h2{font-size:1.4rem;margin:56px 0 12px}
-.tags{display:flex;flex-wrap:wrap;gap:8px}.tags>*{padding:2px 12px;border-radius:999px;border:2px solid transparent;font-size:.9rem;text-decoration:none}.tags>.t-new{background:#C2185B;color:#fff;text-transform:uppercase;letter-spacing:.08em}.tags>.t-multiplayer{background:#1565C0;color:#fff;border-radius:4px}.tags>.t-featured{background:#FFD54F;color:#3E2723;border-color:#B8860B}.tags>.t-games{background:#6A1B9A;color:#fff;border-radius:999px 4px}.tags>.t-garmin{background:#111;color:#4FC3F7;border-radius:4px;font-family:monospace}.tags>.t-minecraft{background:#4E7D32;color:#fff;border-radius:0;border-color:#6D4C41;border-bottom-width:4px}.tags>.t-claude{background:#F6E3D7;color:#8A3B1C;border-color:#D97757}.tags>.t-pc{background:#ECEFF1;color:#263238;border-color:#546E7A;border-radius:4px}.tags>.t-study{background:#FFF8E1;color:#5D4037;border-color:#8D6E63;border-style:dashed}.tags>.t-hp{background:#740001;color:#FFD700;border-color:#D3A625;border-style:double;border-width:3px;font-family:Georgia,serif}.tags>.t-3d{background:#FF8A65;color:#2D1208;border-color:#BF360C;box-shadow:2px 2px 0 #BF360C;border-radius:4px}.tags>.t-fork{background:#24292F;color:#fff;border-radius:4px}.tags>.t-web{background:#E0F7FA;color:#006064;border-color:#00838F}
-.hero{display:block;width:100%;margin:24px 0;border:2px solid #233B7E;border-radius:14px;box-shadow:6px 6px 0 #FF48B0}
-.acts{display:flex;flex-wrap:wrap;gap:12px}.btn{padding:9px 20px;border:2px solid #233B7E;border-radius:999px;text-decoration:none;font-weight:500}.btn.main{background:#233B7E;color:#fff}
-.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
-.card{display:flex;flex-direction:column;gap:4px;padding:10px;border:2px solid #C9D0E6;border-radius:14px;text-decoration:none}.card:hover{background:#FFF3A0}
-.card img{width:100%;aspect-ratio:8/5;object-fit:cover;border-radius:8px}.card span{font-size:.9rem;color:#4D5F96;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-</style>
-<p><a href="/">&larr; All projects</a></p>
-<h1>${esc(p.title)}</h1><div class="tags">${tags}</div>
-${img ? `<img class="hero" src="${esc(src(img))}" alt="Screenshot of ${esc(p.title)}">` : ''}
-<p>${esc(d)}</p>
-<div class="acts">${p.site && !p.broken ? btn(p.site, 'Open site', 1) : ''}${btn(p.download, 'Download', !p.site || p.broken)}${btn(p.source, 'Source on GitHub')}</div>
-${more ? `<h2>More like this</h2><div class="more">${more}</div>` : ''}</html>`;
+<link rel="canonical" href="${esc(canonical)}"><link rel="icon" href="/favicon.png"><link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#233B7E"><script type="application/ld+json">${jsonScript(structured)}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Heebo:wght@400;500;700;900&family=Onest:wght@400;500;700&display=swap"><link rel="stylesheet" href="/detail.css">
+<script>try{var p=JSON.parse(localStorage.getItem('g13:theme'));if(['light','dark','system'].includes(p))document.documentElement.dataset.theme=p;var l=JSON.parse(localStorage.getItem('g13:language'));if(l==='he'){document.documentElement.lang='he';document.documentElement.dir='rtl'}}catch{}</script>
+</head><body><a class="skip-link" href="#main" data-i18n="skip">Skip to projects</a>
+<header class="detail-nav"><a href="/" data-i18n="back">← All projects</a><div class="preferences"><button id="detail-language" type="button">עברית</button><select id="detail-theme" aria-label="Theme"><option value="light" data-i18n="light">Light</option><option value="dark" data-i18n="dark">Dark</option><option value="system" data-i18n="system">System</option></select></div></header>
+<main id="main" tabindex="-1"><div class="detail-top"><div><h1 dir="auto">${esc(p.title)}</h1><div class="tags">${tags}</div></div><button id="detail-favorite" type="button" aria-pressed="false" class="favorite" aria-label="Save to favorites">♡</button></div>
+${img?`<img class="hero" src="${esc(src(img))}" alt="${esc('Screenshot of '+p.title)}" width="800" height="500" decoding="async" fetchpriority="high">`:''}
+<p class="intro" dir="auto">${esc(d)}</p>
+${live?`<p class="status" data-i18n="${browser?'playVerified':'webUnknown'}">${browser?'Browser use documented':'Website only; browser play not confirmed'}</p>`:p.broken?'<p class="status" data-i18n="websiteUnavailable">Website currently flagged unavailable</p>':''}
+<div class="actions">
+${live?`<a class="btn main" data-i18n="open" href="${esc(safeUrl(p.site))}">Open site</a>`:''}
+${!files.length&&safeUrl(p.download)?`<a class="btn${live?'':' main'}" data-i18n="${p.release?'download':'zip'}" href="${esc(safeUrl(p.download))}">${p.release?'Download':'Source ZIP'}</a>`:''}
+${safeUrl(p.source)?`<a class="btn" href="${esc(safeUrl(p.source))}" data-i18n="github">Source on GitHub</a>`:''}
+<button type="button" class="btn" id="detail-share" data-i18n="share">Share project</button><span id="detail-status" role="status"></span>
+</div>
+<dl class="facts"><div><dt data-i18n="created">Created</dt><dd><time datetime="${esc(p.created)}">${date(p.created)}</time></dd></div><div><dt data-i18n="updated">Updated</dt><dd><time datetime="${esc(p.pushed)}">${date(p.pushed)}</time></dd></div><div><dt>Language</dt><dd>${esc(p.language||'—')}</dd></div><div><dt data-i18n="platform">Platforms</dt><dd>${platform.map(x=>esc(PLATFORMS[x])).join(' · ')||'—'}</dd></div></dl>
+${files.length?`<section class="detail-section" id="downloads"><h2 data-i18n="allDownloads">All downloads</h2><p id="recommended-download" hidden></p><ul class="asset-list">${files.filter(downloadable).map(a=>`<li>${btn(a.url,a.name)}</li>`).join('')}</ul>${files.some(a=>!downloadable(a))?`<details><summary>Other release files</summary><ul class="asset-list">${files.filter(a=>!downloadable(a)).map(a=>`<li>${btn(a.url,a.name)}</li>`).join('')}</ul></details>`:''}</section>`:''}
+<section class="detail-section"><h2 data-i18n="about">About this project</h2><p id="readme-state" data-i18n="loading">Loading project information…</p><div id="readme-summary" class="readme-text" dir="auto" hidden></div><a id="readme-link" href="${esc(safeUrl(p.source)||'/')}" data-i18n="readme">README on GitHub</a></section>
+<section class="detail-section" id="how-section" hidden><h2 data-i18n="how">How to use</h2><p id="how-text" class="readme-text" dir="auto"></p></section>
+<section class="detail-section" id="gallery-section" hidden><h2 data-i18n="gallery">Gallery</h2><div id="gallery" class="gallery"></div></section>
+<section class="detail-section" id="video-section" hidden><h2 data-i18n="videos">Demo videos</h2><div id="videos" class="actions"></div></section>
+<section class="detail-section"><h2 data-i18n="release">Latest release</h2><p id="release-state" data-i18n="loading">Loading project information…</p><div id="release-info" hidden><h3 id="release-version" dir="auto"></h3><p id="release-date"></p><h3 data-i18n="changes">Release notes</h3><p id="release-notes" class="readme-text" dir="auto"></p></div>${safeUrl(p.source)?`<a href="${esc(safeUrl(p.source).replace(/\/$/,'')+'/releases')}" data-i18n="releasePage">View releases on GitHub</a>`:''}</section>
+${more?`<section class="detail-section"><h2 data-i18n="more">More like this</h2><div class="more">${more}</div></section>`:''}
+</main><script type="application/json" id="project-data">${jsonScript(info)}</script><script type="module" src="/detail.mjs"></script></body></html>`;
+}
+
+// The UI can load display metadata first and the existing keyword data separately.
+// Both are projections of the nightly output: no new enrichment process or external service.
+async function catalogData(u,env,index=false){
+  const all=await (await env.ASSETS.fetch(new URL('/projects.json',u))).json();
+  const result=index?all.map(p=>[p.source,p.search?.keywords||[]]):all.map(p=>({...p,...(p.search?{search:{topics:p.search.topics||[],platforms:p.search.platforms||[]}}:{})}));
+  return Response.json(result,{headers:{'cache-control':'public, max-age=120, stale-while-revalidate=300'}});
 }
 
 // GET /api/more?project=<repo> or ?url=<live site address> -> every related project, closest first: [{ name, title, description, url, image }]. url goes through /go; the game draws it its own way
@@ -79,11 +104,13 @@ async function more(u, env) {
 async function route(req, env) {
   const u = new URL(req.url);
   if (u.hostname.startsWith('www.')) { u.hostname = u.hostname.slice(4); return Response.redirect(u.href, 301); }
+  if(u.pathname==='/api/catalog')return catalogData(u,env);
+  if(u.pathname==='/api/search-index')return catalogData(u,env,true);
   if (u.pathname === '/api/more') return more(u, env);
   if (u.pathname === '/go') return go(u, env);
   const m = u.pathname.match(/^\/p\/([^/]+)\/?$/);
   if (!m) return env.ASSETS.fetch(req);
-  const name = decodeURIComponent(m[1]);
+  let name;try{name=decodeURIComponent(m[1])}catch{return new Response('Not found',{status:404})}
   const all = await (await env.ASSETS.fetch(new URL('/projects.json', u))).json();
   const p = all.find((x) => x.name === name);
   if (!p) return new Response('Not found', { status: 404 });
@@ -93,3 +120,4 @@ async function route(req, env) {
 export default {
   async fetch(req, env) { return orMissing(req, await route(req, env)); },
 };
+

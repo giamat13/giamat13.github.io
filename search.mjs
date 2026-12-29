@@ -18,6 +18,10 @@ const GROUPS = [
   'space spaceship spaceships spacecraft astronaut rockets rocket חלל חללית חלליות רקטה טילים כוכבים',
   'shooter shooters shooting shoot gun יריות ירי',
   'survival survive surviving הישרדות לשרוד',
+  'horror scary spooky horrorgame terror אימה מפחיד מפחידים פחד',
+  'action adventure arcade הרפתקה הרפתקאות אקשן',
+  'offline standalone ללאאינטרנט אופליין',
+  'fun relaxing satisfying casual cool מגניב מגניבים כיף מהנה מרגיע',
   'puzzle puzzles riddles riddle logic חידה חידות פאזל פאזלים חשיבה',
   'board tabletop chess שחמט לוח',
   'math mathematics arithmetic calculator calculations חשבון מתמטיקה חישוב חישובים מחשבון',
@@ -70,18 +74,26 @@ for (const group of GROUPS) for (const word of words(group)) {
   aliases.set(word, others);
 }
 
+// A deployed project homepage may be a release/marketing page. Never equate a URL with a browser runtime.
+export function browserEvidence(p) {
+  if(!p.site||p.broken)return false;
+  const text=normalize([p.title,p.description,...(p.search?.topics||[])].join(' '));
+  if(/\b(?:not (?:a )?browser|browser (?:version )?not supported|requires (?:an )?installation|download required)\b/.test(text))return false;
+  return /\b(?:browser|web|html5) (?:(?:based|racing|driving|puzzle|arcade|adventure|multiplayer|3d|2d|flight|educational|interactive|survival|horror|physics|strategy|simulation) ){0,2}(?:game|games|simulator|app|application|tool|editor|player|calculator)\b|\b(?:in|inside|through|from) (?:a |the |your )?browser\b|\b(?:runs?|playable|plays?) (?:directly )?(?:in|on) (?:a |the |your )?(?:web )?browser\b|\b(?:single html file|single file browser|web based|browser based|no installation required|no download required)\b|(?:ישירות בדפדפן|משחק בדפדפן|משחקי דפדפן|פועל בדפדפן|רץ בדפדפן|ללא הורדה|ללא התקנה)/i.test(text);
+}
 export function platformsFor(p) {
   const result = new Set();
   const desc = normalize(p.description);
   // Use the listed download files, not the generic GitHub repository ZIP.
   const assets = (p.assets || []).map(a => String(a.name || a.url || '').toLowerCase()).join(' ');
   const meta = normalize([p.name,p.title,p.description,...(p.search?.topics || [])].join(' '));
-  if ((p.site && !/https?:\/\/(?:apps\.garmin\.com|apps\.apple\.com|play\.google\.com|github\.com|marketplace\.visualstudio\.com|chromewebstore\.google\.com)\b/i.test(p.site)) || /\b(?:browser|chrome extension|firefox extension|web app)\b/.test(desc)) result.add('browser');
-  if (/\.(?:apk|aab)(?:\s|$)/.test(assets) || /\bandroid\b|אנדרואיד/.test(meta) || /play\.google\.com/.test(p.site || '')) result.add('android');
+  const topics=new Set((p.search?.topics||[]).map(normalize));
+  if (browserEvidence(p)) result.add('browser');
+  if (/\.(?:apk|aab)(?:\s|$)/.test(assets) || /\b(?:for android|on android|android (?:app|game|version|client|utility|support|sdk))\b|(?:לאנדרואיד|באנדרואיד)/.test(desc) || topics.has('android') || /play\.google\.com/.test(p.site || '')) result.add('android');
   if (/\.(?:exe|msi|msix)(?:\s|$)|(?:^|[ _.-])(?:windows|win64|win32)(?:[ _.-]|$)/.test(assets) || /\bWindows\b/.test([p.title,p.name,p.description].join(' ')) || /\b(?:for|on|supports?) windows\b/.test(desc)) result.add('windows');
   if (/\.(?:dmg|pkg)(?:\s|$)|(?:^|[ _.-])(?:mac|macos|osx|darwin)(?:[ _.-]|$)/.test(assets) || /\bmacos\b/.test(meta)) result.add('mac');
   if (/\.(?:appimage|deb|rpm)(?:\s|$)|(?:^|[ _.-])linux(?:[ _.-]|$)/.test(assets) || /\blinux\b/.test(desc)) result.add('linux');
-  if (/\.ipa(?:\s|$)/.test(assets) || /\b(?:ios|iphone|ipad)\b/.test(meta) || /apps\.apple\.com/.test(p.site || '')) result.add('ios');
+  if (/\.ipa(?:\s|$)/.test(assets) || /\b(?:for (?:ios|iphone|ipad)|on (?:ios|iphone|ipad)|(?:ios|iphone|ipad) (?:app|game|version|client|support|sdk))\b|(?:לאייפון|באייפון)/.test(desc) || topics.has('ios') || /apps\.apple\.com/.test(p.site || '')) result.add('ios');
   if (p.categories?.includes('garmin') || /apps\.garmin\.com/.test(p.site || '')) result.add('garmin');
   return [...result];
 }
@@ -121,11 +133,61 @@ const urlWords = value => {
   try { const u=new URL(value); return u.hostname.replace(/\.giamat13\.com$|\.github\.io$|\.com$|\.app$/i,'')+' '+u.pathname; } catch { return ''; }
 };
 
+// Interpret intent locally. Explicit constraints are not merely positive search words.
+export const INTENT_LABELS = {game:['Games','משחקים'],web:['Browser use documented','שימוש בדפדפן לפי התיאור'],mobile:['Phone support documented','תמיכה בטלפון לפי המידע'],desktop:['Desktop','מחשב'],multiplayer:['Multiplayer','רב־משתתפים'],solo:['Single-player','שחקן יחיד'],offline:['Offline mentioned','עבודה ללא אינטרנט (לפי התיאור)'],windows:['Windows','Windows'],mac:['Mac','Mac'],linux:['Linux','Linux'],android:['Android','Android'],ios:['iOS','iOS']};
+const INTENT_PATTERNS = [
+  ['web', /(?:^|\s)(?:(?:without|no) (?:a )?(?:downloads?|downloading|install(?:ation|ing)?)|(?:no need to )?(?:play|run) (?:in (?:a |the |my )?browser|online)|in (?:a |the )?browser|בלי (?:צורך ב)?(?:הורדה|להוריד|התקנה|להתקין)|ללא (?:הורדה|התקנה)|בדפדפן|ישירות בדפדפן)(?=\s|$)/gi],
+  ['offline', /(?:^|\s)(?:without (?:the )?internet|no internet|offline|בלי אינטרנט|ללא אינטרנט|אופליין)(?=\s|$)/gi],
+  ['mobile', /(?:^|\s)(?:(?:on|for) (?:a |my |the )?(?:mobile(?: phone)?|phones?|smartphones?)|mobile friendly|בטלפון|בטלפונים|לטלפון|בנייד|לנייד|בסמארטפון|לסמארטפון)(?=\s|$)/gi],
+  ['desktop', /(?:^|\s)(?:(?:on|for) (?:a |my |the )?(?:pc|desktop|computer)|במחשב|למחשב)(?=\s|$)/gi],
+  ['multiplayer', /(?:^|\s)(?:with (?:my )?friends|(?:2|two|multiple) players?|multiplayer|co op|co-op|רב משתתפים|מרובה משתתפים|עם חברים|לשני שחקנים|שני שחקנים|2 שחקנים|ל 2 שחקנים)(?=\s|$)/gi],
+  ['solo', /(?:^|\s)(?:single player|solo|alone|one player|שחקן יחיד|לשחק לבד|לבד)(?=\s|$)/gi],
+  ['windows', /(?:^|\s)(?:for|on) windows(?=\s|$)/gi],
+  ['mac', /(?:^|\s)(?:for|on) (?:mac|macos)(?=\s|$)/gi],
+  ['linux', /(?:^|\s)(?:for|on) linux(?=\s|$)/gi],
+  ['android', /(?:^|\s)(?:for|on) android(?=\s|$)/gi],
+  ['ios', /(?:^|\s)(?:for|on) (?:ios|iphone|ipad)(?=\s|$)/gi],
+];
+const QUERY_STOP=new Set([...STOP,...'project projects which any some something there please lets able available playable play playing get looking look search need that can fun things things to do cool stuff actually would like שאפשר שאוכל שיכול יכולים לשחק לשימוש להשתמש אפשרי שיהיה שיהיו שבו שבה כאלה דברים תן תביא לי בשביל בשבילי משהו עם של ב'.split(' ')]);
+export function parseQuery(query) {
+  const normalized=normalize(query);
+  let text=normalized, filters=[];
+  for(const [id,pattern] of INTENT_PATTERNS){
+    const next=text.replace(pattern,' ');
+    if(next!==text){filters.push(id);text=next.replace(/\s+/g,' ').trim()}
+  }
+  // A genre query should rank the genre, not incidental occurrences of the word "game".
+  const gamePattern=/(?:^|\s)(?:games?|gaming|משחקים|משחקי|משחק)(?=\s|$)/gi;
+  if(text.replace(gamePattern,' ').trim()!==text && (filters.length>0 || words(text).length>1)){
+    filters.push('game');text=text.replace(gamePattern,' ').replace(/\s+/g,' ').trim();
+  }
+  text=text.replace(/שיעורי בית/g,'homework').replace(/בית ספר/g,'school')
+    .replace(/תלת מ(?:י)?מד/g,'3d').replace(/בינה מלאכותית/g,'ai').replace(/הארי פוטר/g,'harry potter');
+  let terms=[...new Set(words(text).filter(w=>!QUERY_STOP.has(w)))].slice(0,12);
+  if(!terms.length&&!filters.length)terms=words(text).slice(0,12);
+  return {normalized,text,terms,filters:[...new Set(filters)]};
+}
+
+export function runtimePlatforms(p){
+  return platformsFor(p); // Re-evaluate legacy platform hints rather than trusting URL-derived data.
+}
+export function traitsFor(p, platforms = runtimePlatforms(p)) {
+  const strong=normalize([p.name,p.title,p.description,...(p.search?.topics||[])].join(' '));
+  const keywords=new Set(p.search?.keywords||[]);
+  const web=browserEvidence(p);
+  const mobileWeb=web&&/\b(?:mobile friendly|responsive|touch controls|mobile browser|phones?)\b|מותאם לנייד|תומך בטלפון|מגע/.test(strong);
+  return {game:!!p.categories?.includes('games')&&p.name?.toLowerCase()!=='giamat13.github.io',web,mobile:platforms.some(x=>x==='android'||x==='ios')||mobileWeb,live:!!p.site&&!p.broken,
+    mobileNative:platforms.some(x=>x==='android'||x==='ios'),desktop:platforms.some(x=>['windows','mac','linux'].includes(x)),
+    multiplayer:!!p.multiplayer||/\b(?:multiplayer|co op|2 players|two players)\b|רב משתתפים|שני שחקנים/.test(strong),
+    solo:/\b(?:single player|singleplayer|solo|one player)\b|שחקן יחיד/.test(strong),
+    offline:!/\b(?:not offline|no offline|internet required|requires internet|online only)\b/.test(strong)&&/\b(?:offline|without internet|no internet)\b|ללא אינטרנט|בלי אינטרנט|אופליין/.test(strong),
+    ...Object.fromEntries(platforms.map(k=>[k,true]))};
+}
 export function createSearch(projects, metadata = () => '') {
   const vocabulary = new Map();
   const docs = projects.map((p,index)=>{
     const tokens = new Map(), title = normalize(p.title), name = normalize(p.name);
-    const platforms = [...new Set([...(p.search?.platforms || []), ...platformsFor(p)])].filter(x=>x in PLATFORMS);
+    const platforms = runtimePlatforms(p);
     add(tokens,p.title,13); add(tokens,p.name,12);
     add(tokens,p.description,7); add(tokens,metadata(p),5);
     add(tokens,p.language,6); add(tokens,(p.search?.topics || []).join(' '),6);
@@ -136,7 +198,7 @@ export function createSearch(projects, metadata = () => '') {
     add(tokens,releaseNames,4);
     if(p.download) add(tokens,'download',2);
     for(const [word,weight] of tokens) if(word.length>=3&&weight>=2.4&&!STOP.has(word)) vocabulary.set(word,(vocabulary.get(word)||0)+1);
-    return {p,index,tokens,title,name,platforms,joined:[compact(p.title),compact(p.name),compact(urlWords(p.site))].filter(Boolean)};
+    return {p,index,tokens,title,name,platforms,traits:traitsFor(p,platforms),joined:[compact(p.title),compact(p.name),compact(urlWords(p.site))].filter(Boolean)};
   });
   const fuzzyCache=new Map();
   function fuzzyWords(q){
@@ -154,52 +216,66 @@ export function createSearch(projects, metadata = () => '') {
     fuzzyCache.set(q,top);return top;
   }
   function tokenScore(d,q,fuzzy) {
-    const exact=d.tokens.get(q)||0;
-    let best=exact;
-    // Hebrew articles/prepositions are attached to their words (e.g. לילדים).
+    let best={term:q,word:q,score:0,weight:0,kind:'exact'};
+    const offer=(word,weight,factor,kind)=>{
+      const score=weight*factor;
+      if(score>best.score)best={term:q,word,score,weight,kind};
+    };
+    offer(q,d.tokens.get(q)||0,1,'exact');
     const variants=[q];
     if(/^[בלמהוכש][א-ת]{3,}$/.test(q))variants.push(q.slice(1));
-    for(const word of variants.slice(1))best=Math.max(best,(d.tokens.get(word)||0)*.8);
+    for(const word of variants.slice(1))offer(word,d.tokens.get(word)||0,.8,'related');
     for(const [w,weight] of d.tokens){
       if(w===q)continue;
-      if(q.length>=2&&w.startsWith(q))best=Math.max(best,weight*.72);
-      else if(q.length>=3&&w.includes(q))best=Math.max(best,weight*.33);
+      if(q.length>=2&&w.startsWith(q))offer(w,weight,.72,'prefix');
+      else if(q.length>=3&&w.includes(q))offer(w,weight,.30,'contains');
     }
-    for(const variant of variants) for(const alt of aliases.get(variant)||[]) {
-      const weight=d.tokens.get(alt)||0;
-      if(weight)best=Math.max(best,weight*(variant===q?.65:.55));
-    }
-    if(!best && fuzzy) for(const {w,d:dist} of fuzzyWords(q)) {
+    for(const variant of variants) for(const alt of aliases.get(variant)||[])
+      offer(alt,d.tokens.get(alt)||0,variant===q?.70:.60,'related');
+    // Do not let a weak, approximate README word outrank a clear title typo.
+    if(best.score<4&&fuzzy)for(const {w,d:dist} of fuzzyWords(q)){
       const weight=d.tokens.get(w)||0;
-      if(weight)best=Math.max(best,weight*(dist===1?.46:.32));
+      if(weight>=4)offer(w,weight,dist===1?.46:.32,'typo');
     }
     return best;
   }
   function search(query,{partial=false,fuzzy=true}={}){
-    const normalized=normalize(query);
-    const expanded=normalized.replace(/שיעורי בית/g,'homework').replace(/בית ספר/g,'school')
-      .replace(/רב משתתפים/g,'multiplayer').replace(/תלת מ(?:י)?מד/g,'3d')
-      .replace(/בינה מלאכותית/g,'ai').replace(/הארי פוטר/g,'harry potter');
-    const all=words(expanded);
-    const terms=[...new Set(all.filter(w=>!STOP.has(w)))].slice(0,12);
-    if(!terms.length)terms.push(...all.slice(0,12));
-    if(!terms.length)return docs.map(d=>({p:d.p,score:0,matched:0}));
+    const intent=parseQuery(query), {normalized,terms,filters}=intent;
+    if(!terms.length&&!filters.length)return docs.map(d=>({p:d.p,score:0,matched:0,reasons:[],intent}));
     const joined=compact(normalized), isPhrase=terms.length>1, results=[];
     for(const d of docs){
-      const scores=terms.map(q=>tokenScore(d,q,fuzzy));
+      const exactTitle=joined.length>=2&&d.joined.some(x=>x===joined);
+      // Exact project names are always reachable even if their category is wrong.
+      if(!exactTitle&&filters.some(id=>!d.traits[id]))continue;
+      const details=terms.map(q=>tokenScore(d,q,fuzzy)),scores=details.map(x=>x.score);
       let matched=scores.filter(Boolean).length, score=scores.reduce((a,b)=>a+b,0);
-      if(joined.length>=2&&d.joined.some(x=>x===joined)){matched=terms.length;score+=100;}
+      // One incidental README word must not win over strong evidence for every subject term.
+      if(scores.length>1)score+=Math.min(...scores)*.8;
+      if(exactTitle){matched=terms.length;score+=100;}
       else if(joined.length>=5&&d.joined.some(x=>x.startsWith(joined))){matched=terms.length;score+=22;}
       else if(isPhrase&&normalized.length>2&&(d.title.includes(normalized)||d.name.includes(normalized)))score+=18;
-      if(matched===terms.length||(partial&&matched>0))results.push({p:d.p,score,matched,index:d.index});
+      if(filters.includes('mobile')&&d.traits.mobileNative)score+=3;
+      if(filters.includes('web')&&d.traits.web)score+=2;
+      if(matched===terms.length||(partial&&matched>0)){
+        const reasons=details.filter(x=>x.score>0).map(x=>({...x,field:x.weight>=12?'title':x.weight>=7?'description':x.weight>=5?'metadata':'content'}));
+        if(exactTitle&&!reasons.some(r=>r.field==='title'))reasons.unshift({term:normalized,word:normalized,field:'title',kind:'exact',score:100});
+        results.push({p:d.p,score,matched,index:d.index,reasons,intent});
+      }
     }
-    return results.sort((a,b)=>b.matched-a.matched||b.score-a.score||a.index-b.index);
+    results.sort((a,b)=>b.matched-a.matched||b.score-a.score||a.index-b.index);
+    // Nearby keywords may be useful, but avoid a wall of weak mentions when clear results exist.
+    if(!partial&&terms.length&&results.length){
+      const leaders=results.filter(x=>x.score>=Math.min(7,results[0].score*(terms.length===1?.60:.45)));
+      if(leaders.length)return leaders;
+    }
+    return results;
   }
   function corrections(query){
+    const parsed=parseQuery(query);
     const terms=words(query);
     const candidates=[];
     for(const [i,q] of terms.entries()){
-      if(vocabulary.has(q)||aliases.has(q)||STOP.has(q)||(/^[בלמהוכש][א-ת]{3,}$/.test(q)&&aliases.has(q.slice(1))))continue;
+      if(!parsed.terms.includes(q)||vocabulary.has(q)||aliases.has(q)||QUERY_STOP.has(q)||(/^[בלמהוכש][א-ת]{3,}$/.test(q)&&aliases.has(q.slice(1))))continue;
       for(const {w} of fuzzyWords(q).slice(0,3)){
         const next=terms.map((x,j)=>i===j?w:x).join(' ');
         if(search(next,{fuzzy:false}).length)candidates.push(next);
@@ -208,5 +284,6 @@ export function createSearch(projects, metadata = () => '') {
     return [...new Set(candidates)].slice(0,3);
   }
   const byProject=new Map(docs.map(d=>[d.p,d]));
-  return {search, corrections, platforms:p=>byProject.get(p)?.platforms || platformsFor(p)};
+  return {search, corrections, parseQuery, traits:p=>byProject.get(p)?.traits||traitsFor(p), platforms:p=>byProject.get(p)?.platforms || platformsFor(p)};
 }
+
