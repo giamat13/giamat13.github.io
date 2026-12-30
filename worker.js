@@ -2,6 +2,7 @@
 import { orMissing } from './404/page.js';
 import { browserEvidence, runtimePlatforms, PLATFORMS } from './search.mjs';
 import { downloadable } from './catalog.mjs';
+import { cut } from './scripts/summary.mjs';
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const LABELS = { games: 'Games', garmin: 'Garmin', minecraft: 'Minecraft', claude: 'Claude tools', pc: 'PC tools', study: 'Study', hp: 'Harry Potter', '3d': '3D', web: 'Web tools' };
@@ -35,8 +36,9 @@ setTimeout(go,800); // an ad blocker must not stop the visitor
 const jsonScript=value=>JSON.stringify(value).replace(/</g,'\\u003c');
 const safeUrl=value=>{try{const u=new URL(value);return ['https:','http:'].includes(u.protocol)?u.href:''}catch{return ''}};
 const btn=(h,t,main=false)=>safeUrl(h)?`<a class="btn${main?' main':''}" href="${esc(safeUrl(h))}">${esc(t)}</a>`:'';
-function page(p, all, others) {
-  const d = p.description || `${p.title}, a ${p.language || 'software'} project by GIAMAT13.`;
+function page(p, all, others, s = {}) {
+  const intro = p.description || s.short || `${p.title}, a ${p.language || 'software'} project by GIAMAT13.`;
+  const d = p.description || cut(intro, 160);
   const img = p.art || p.thumb;
   const platform=runtimePlatforms(p), browser=browserEvidence(p), live=!!safeUrl(p.site)&&!p.broken;
   const tags = [...(p.categories || []).filter(c=>LABELS[c]).map(c=>`<a class="tag t-${c}" data-category="${c}" href="/?cat=${c}">${LABELS[c]}</a>`), ...[['new','New',Date.now()-Date.parse(p.created)<14*864e5],['multiplayer','Multiplayer',p.multiplayer],['featured','Featured',p.featured]].filter(t=>t[2]).map(([c,label])=>`<a class="tag t-${c}" data-category="${c}" href="/?cat=${c}">${label}</a>`),p.fork&&safeUrl(p.fork)?`<a class="tag t-fork" href="${esc(safeUrl(p.fork))}">FORK</a>`:''].join('');
@@ -59,7 +61,7 @@ function page(p, all, others) {
 <header class="detail-nav"><a href="/" data-i18n="back">← All projects</a><div class="preferences"><button id="detail-language" type="button">עברית</button><select id="detail-theme" aria-label="Theme"><option value="light" data-i18n="light">Light</option><option value="dark" data-i18n="dark">Dark</option><option value="system" data-i18n="system">System</option></select></div></header>
 <main id="main" tabindex="-1"><div class="detail-top"><div><h1 dir="auto">${esc(p.title)}</h1><div class="tags">${tags}</div></div><button id="detail-favorite" type="button" aria-pressed="false" class="favorite" aria-label="Save to favorites">♡</button></div>
 ${img?`<img class="hero" src="${esc(src(img))}" alt="${esc('Screenshot of '+p.title)}" width="800" height="500" decoding="async" fetchpriority="high">`:''}
-<p class="intro" dir="auto">${esc(d)}</p>
+<p class="intro" dir="auto">${esc(intro)}</p>
 ${live?`<p class="status" data-i18n="${browser?'playVerified':'webUnknown'}">${browser?'Browser use documented':'Website only; browser play not confirmed'}</p>`:p.broken?'<p class="status" data-i18n="websiteUnavailable">Website currently flagged unavailable</p>':''}
 <div class="actions">
 ${live?`<a class="btn main" data-i18n="open" href="${esc(safeUrl(p.site))}">Open site</a>`:''}
@@ -69,7 +71,7 @@ ${safeUrl(p.source)?`<a class="btn" href="${esc(safeUrl(p.source))}" data-i18n="
 </div>
 <dl class="facts"><div><dt data-i18n="created">Created</dt><dd><time datetime="${esc(p.created)}">${date(p.created)}</time></dd></div><div><dt data-i18n="updated">Updated</dt><dd><time datetime="${esc(p.pushed)}">${date(p.pushed)}</time></dd></div><div><dt>Language</dt><dd>${esc(p.language||'—')}</dd></div><div><dt data-i18n="platform">Platforms</dt><dd>${platform.map(x=>esc(PLATFORMS[x])).join(' · ')||'—'}</dd></div></dl>
 ${files.length?`<section class="detail-section" id="downloads"><h2 data-i18n="allDownloads">All downloads</h2><p id="recommended-download" hidden></p><ul class="asset-list">${files.filter(downloadable).map(a=>`<li>${btn(a.url,a.name)}</li>`).join('')}</ul>${files.some(a=>!downloadable(a))?`<details><summary>Other release files</summary><ul class="asset-list">${files.filter(a=>!downloadable(a)).map(a=>`<li>${btn(a.url,a.name)}</li>`).join('')}</ul></details>`:''}</section>`:''}
-<section class="detail-section"><h2 data-i18n="about">About this project</h2><p id="readme-state" data-i18n="loading">Loading project information…</p><div id="readme-summary" class="readme-text" dir="auto" hidden></div><a id="readme-link" href="${esc(safeUrl(p.source)||'/')}" data-i18n="readme">README on GitHub</a></section>
+<section class="detail-section"><h2 data-i18n="about">About this project</h2><p id="readme-state" data-i18n="loading"${s.about?' hidden':''}>Loading project information…</p><div id="readme-summary" class="readme-text" dir="auto"${s.about?'':' hidden'}>${esc(s.about||'')}</div><a id="readme-link" href="${esc(safeUrl(p.source)||'/')}" data-i18n="readme">README on GitHub</a></section>
 <section class="detail-section" id="how-section" hidden><h2 data-i18n="how">How to use</h2><p id="how-text" class="readme-text" dir="auto"></p></section>
 <section class="detail-section" id="gallery-section" hidden><h2 data-i18n="gallery">Gallery</h2><div id="gallery" class="gallery"></div></section>
 <section class="detail-section" id="video-section" hidden><h2 data-i18n="videos">Demo videos</h2><div id="videos" class="actions"></div></section>
@@ -114,7 +116,9 @@ async function route(req, env) {
   const all = await (await env.ASSETS.fetch(new URL('/projects.json', u))).json();
   const p = all.find((x) => x.name === name);
   if (!p) return new Response('Not found', { status: 404 });
-  return new Response(page(p, all, await related(p, all, u, env)), { headers: { 'content-type': 'text/html;charset=utf-8' } });
+  // written by the nightly script; the page still works without it
+  const summaries = await env.ASSETS.fetch(new URL('/summaries.json', u)).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+  return new Response(page(p, all, await related(p, all, u, env), summaries[p.name]), { headers: { 'content-type': 'text/html;charset=utf-8' } });
 }
 
 export default {

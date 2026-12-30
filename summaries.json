@@ -1,0 +1,708 @@
+{
+ "2048": {
+  "short": "2048: משחק האריחים הקלאסי בדפדפן, במקשי החיצים או בהחלקה."
+ },
+ "floating-yt-subtitels": {
+  "about": "A small Chrome extension that shows the current YouTube subtitles in a floating window that stays above all other windows.\n\nWebsite and download: https://giamat13.github.io/floating-yt-subtitels/\n\n1. Download the ZIP from the website and extract its contents, or use this repository folder. 2. Open chrome://extensions and turn on Developer mode. 3. Click Load unpacked and choose the extracted folder. 4. Open Chrome’s Extensions menu and pin YouTube Subtitles Always On Top to the toolbar. 5. With a YouTube video active, turn on captions (CC) and click the extension’s toolbar icon. Click again to focus the floating window. Close it with its X button."
+ },
+ "last-ember": {
+  "about": "The last ember is all that stands between you and the Ice Age night.\n\nLast Ember is a realistic first-person survival game set at the end of the last Ice Age, about 15,000 years ago. You wake up by a river in a frozen valley with nothing. You are hungry, cold, and night is coming. Every skill you learn – a sharp stone, fire, a spear, a shelter, fur clothing – is a real step that changes what you can do. In the end you gather a tribe, build a village and survive the winter.\n\nFirst person, hands and tools visible Realistic rules: food spoils, injuries take time, nights are truly dark, no map markers Hunger, thirst, body warmth, stamina and health Animals with sight, hearing and smell (wind matters) Progress by crafting and building – no skill tree"
+ },
+ "out-of-character": {
+  "about": "A 3D puppet-theatre game for the browser. You are a small wooden puppet. The giant above you is a real neural network that learns your habits while you play, and his hand falls where he thinks you will be.\n\nTap one of the four lanes to hop there. On a keyboard, use 1 to 4, A S D F or the left and right arrows. When the red thread reaches you, his hand strikes the lane he predicted. Be in another one. The less likely he thought your move was, the more strings snap. Snap them all to finish the act. Six buttons buy a peek: time stops and you see what his network is thinking. Use the eye button, or Space. There are three acts: a march, a waltz and a gallop.\n\nThe rival (brain.js) is a network with 665 weights, written from scratch in plain JavaScript. It was trained on simulated players, and it trains on you after every strike. The stage is built in code with three.js. There are no model or texture files. The music and sounds are synthesized in the browser with Web Audio. Players. He keeps a separate memory of each player, in your browser's local storage. Accounts (account.js) are optional. If you sign in, your players are also saved in Firebase, so you have them on every device. firestore.rules lets each account reach only its own players. Analytics. The site uses Google Analytics to count visits and button presses. It is never sent player names or emails. Logs (log.js). On the live site, moves, button presses and errors are saved in Firebase, without names or emails. Only the owner can read them."
+ },
+ "bikenyc-offline": {
+  "about": "Offline mirror of Ride a bike through New York (bikenyc.netlify.app).\n\nOriginal site: https://bikenyc.netlify.app/ Offline mirror by markldn. Hosted at . All credit for the game goes to its original author and the open map/asset contributors listed in files/creditsindex-.html and files/notices-.txt.\n\n| Street level (Flatiron) | Aerial Manhattan | | :---: | :---: | | | |"
+ },
+ "PowerNap": {
+  "about": "Automatic power saving for Windows 11. PowerNap watches whether you are really using the PC and moves it step by step to screen-off, sleep and hibernate when you are not. English UI (a local HTML page shown in a small window plus a tray icon).\n\nSafe by default. It starts in measure-only mode: it changes nothing and only writes to its log what it would have done. Turn that off in the \"Status\" tab when you trust it. Everything that touches Windows settings saves the original value first; \"Undo all\" restores it.\n\nWhat counts as \"in use\" Keyboard/mouse, CPU load, network traffic, programs from a catalog (with all their child processes), your own scripts by path (most specific rule wins), Windows wake requests (needs admin), and optional presence sources: ActivityWatch and screen-time-track (read-only)."
+ },
+ "Kidlearn": {
+  "about": "אוסף משחקים ומשאבים חינוכיים לילדים, בעברית ובאנגלית. כל משחק הוא דף HTML עצמאי, ואין צורך בהתקנה.\n\n1. שכפלו את המאגר: git clone https://github.com/giamat13/Kidlearn.git 2. פתחו את index.html בדפדפן.\n\nהמאגר הוא אתר סטטי בלבד. אין שלב build ואין צורך ב-npm install."
+ },
+ "new-year": {
+  "about": "Open index.html in a browser. All assets are included, so the countdown works offline.\n\nThe countdown follows your device's local time. In the last ten seconds of December 31, each number fills the screen. Keep the page open for the midnight show. From an hour before midnight, the screen stays on in supported browsers. Fireworks and fountains light up the snow and the lake, confetti falls, and sparks spell out the new year in gold. An aurora spreads across the sky and paper lanterns rise from the water. Until then the scene stays calm, with gentle snow, chimney smoke, and a small boat.\n\nThe greeting stays on screen throughout January 1. Opening the page within the first minute still plays the show. Later that day, only the greeting appears. On January 2, the countdown starts again for the next year."
+ },
+ "town": {
+  "about": "An endless, procedurally generated village in the browser, built with three.js in a single HTML file. No build step and no dependencies to install.\n\nServe the folder and open it (an internet connection is needed, since three.js and the models load from CDNs):\n\n| Input | Action | |---|---| | WASD / arrows | Drive around | | Drag | Look | | Scroll | Zoom (you can get inside houses) | | View distance slider | How many chunks are loaded |"
+ },
+ "zombie-tag": {
+  "short": "A Zombie Tag built with Expo and React Native. The game runs as an Android app (in the emulator or on a phone) and in the browser. Both come from the same code in src/, so a change made once shows up in both. Code that differs per platform is isolated behind Platform.OS checks (for example…",
+  "about": "A Zombie Tag built with Expo and React Native.\n\nThe game runs as an Android app (in the emulator or on a phone) and in the browser. Both come from the same code in src/, so a change made once shows up in both. Code that differs per platform is isolated behind Platform.OS checks (for example keyboard controls on web, haptics on Android).\n\nTo try the browser version without installing the Android tools: npm install, then npm run web (or npm run web:offline for bots only). npm run web:build exports a static site to dist/."
+ },
+ "katawise": {
+  "about": "Puzzle games with one more direction. Each game lives in its own folder in games/:\n\nKatawise, the main game: a puzzle game in four real dimensions, in English and Hebrew. Another Me (עוד אני): time-loop puzzles with a team of yourself, in Hebrew.\n\nKata the cat gets out of locked houses because she knows one more direction. In this game that direction is the seasons. Turn the world, and winter, spring, summer and autumn stand side by side, so a wall that is shut in autumn can be walked around by way of winter."
+ },
+ "thread-in-the-dark": {
+  "about": "משחק התגנבות בגוף ראשון בלבירינת של המינוטאור. חושך מוחלט: רואים רק מה שההד מחזיר, והמינוטאור שומע הכל.\n\nהמטרה: לאסוף 3 חותמות זהב ולחזור לשער. חוט אריאדנה נפרש מאחוריכם ומראה את הדרך חזרה.\n\nאיך מפעילים: מורידים את index.html ופותחים אותו בדפדפן. אין מה להתקין. עם אוזניות שומעים מאיזה צד הוא מגיע."
+ },
+ "chrismestyle-anything": {
+  "short": "A Claude Code skill that gives any UI a Christmas look only during the Christmas season. The rest of the year the UI is unchanged. One date gate (isChristmas()), default window Dec 1 – Dec 26, easy to change. Festive styling is an overlay behind the gate, so the base theme is never edited. Test…",
+  "about": "A Claude Code skill that gives any UI a Christmas look only during the Christmas season. The rest of the year the UI is unchanged.\n\nOne date gate (isChristmas()), default window Dec 1 – Dec 26, easy to change. Festive styling is an overlay behind the gate, so the base theme is never edited. Test without changing the system date: ?christmas=1 / ?christmas=0. Respects prefers-reduced-motion, keeps text contrast, never blocks clicks. Realistic snow for web pages (snow.js, no dependencies): it piles up on buttons, the pointer digs through it, loose lumps tumble and spill, and a sideways sweep rolls a snowball. Console: snow(), snow(99), snow(-99). Works for web, and the same idea applies to Unity, Unreal, Monkey C and native UIs.\n\nCopy the skill folder into your Claude Code skills directory."
+ },
+ "more-easter-eggs4google": {
+  "short": "Easter eggs בדף החיפוש של גוגל. חיפוש של מילים מסוימות, למשל lumos או let it snow, מפעיל אפקט על הדף. Userscript (Tampermonkey / Violentmonkey): פותחים את dist/easter-eggs.user.js (או קישור ה-raw שלו ב-GitHub) והדפדפן יציע להתקין. תוסף Chrome: chrome://extensions > מפעילים Developer mode > Load…",
+  "about": "Easter eggs בדף החיפוש של גוגל. חיפוש של מילים מסוימות, למשל lumos או let it snow, מפעיל אפקט על הדף.\n\nUserscript (Tampermonkey / Violentmonkey): פותחים את dist/easter-eggs.user.js (או קישור ה-raw שלו ב-GitHub) והדפדפן יציע להתקין.\n\nתוסף Chrome: chrome://extensions > מפעילים Developer mode > Load unpacked > בוחרים את התיקייה extension/."
+ },
+ "space-game": {
+  "short": "מגיני החלל: משחק יריות בחלל בדפדפן, עם בחירת ספינה, שלבים, ניקוד וטבלת שיאים."
+ },
+ "basketball-simulator": {
+  "about": "One-on-one 3D basketball in the browser, on a Tel Aviv rooftop. Pick a rival, beat basketball powers from around the world and upgrade your player.\n\nPlay: https://basketball.giamat13.com Classic 2D version: https://old.basketball.giamat13.com\n\nFeatures 9 rivals with their own difficulty, uniforms, court mural and time of day Upgrades bought with winnings: speed, shot power, accuracy, stamina, steal Shot timing meter, dunks, rebounds, steals and buzzer beaters Keyboard and mouse, or touch controls"
+ },
+ "screen-time-track": {
+  "short": "A background screen-time tracker for Windows. It detects which application is in the foreground, counts how long you actively use each app (skipping idle time), and shows it all on a polished dashboard. It runs in the system tray 24/7 and can start automatically at login. Live tracking of the…",
+  "about": "A background screen-time tracker for Windows. It detects which application is in the foreground, counts how long you actively use each app (skipping idle time), and shows it all on a polished dashboard. It runs in the system tray 24/7 and can start automatically at login.\n\nLive tracking of the active app, with a real-time \"Today's Screen Time\" counter. Idle aware — time is not counted when there's no keyboard/mouse input (configurable threshold), or while the screen is locked / the PC is asleep. Dashboard — usage distribution donut, top applications, session summary, today-vs-yesterday trend. Statistics — daily usage bars and per-app breakdown over 7 / 14 / 30 days. App Blocking — apps on your block list are closed automatically when launched. Runs in the background — closing the window minimizes to the tray; tracking keeps going. Start at login — toggle in Settings (registers the app to launch hidden on sign-in). Remote sessions — Parsec, Chrome Remote Desktop, and Windows Remote Desktop usage is tracked in a separate daily total, outside local app totals and daily limits. Telegram watcher alerts — watchers are notified when Study Mode, Not Me, or tracking is turned on or off, when the computer unlocks, and when an action adds screen time.\n\nA tiny persistent PowerShell helper (src/main/foreground.ps1) reports the foreground window's process every couple of seconds using the Win32 GetForegroundWindow API — so there are no native modules to compile. Electron's powerMonitor.getSystemIdleTime() provides idle detection. Local usage is aggregated per day per app. Remote desktop"
+ },
+ "tHe-worst-game-in-the-world": {
+  "about": "A single-file browser game. Open index.html in any browser to play. No build step, no dependencies.\n\nIssues and pull requests are welcome. See CONTRIBUTING.md."
+ },
+ "Warp-for-garmin": {
+  "short": "A collection of small games for Garmin watches, including Pong, 2048, Snake, Breakout, Tic-Tac-Toe, Simon and more."
+ },
+ "our-songs-notes": {
+  "about": "A single-page Hebrew (RTL) songbook: read sheet music for a few songs, play it back, transpose it, and export a PDF or MIDI for piano, trumpet or alto sax at three difficulty levels.\n\nLive: https://songs.tamat.giamat13.com — or open public/index.html in a browser. No build step, no server, no dependencies to install.\n\nInstrument: piano, trumpet (B♭), alto sax (E♭), with written/sounding pitch handling Difficulty: easy / medium / advanced Transpose to any major key, adjustable tempo (40–150 BPM), play a single part Export PDF and MIDI"
+ },
+ "HackerTyper2.0": {
+  "about": "סימולטור מערכת הפעלה של האקר — מיועד לבדר, להרשים, ולבלבל כל מי שמסתכל על המסך. כל הפעילות במערכת היא מזויפת לחלוטין ואין בה שום סיכון.\n\n| קובץ | תיאור | |------|-------| | index.html | מבנה הדף וסרגל המשימות | | script.js | כל הלוגיקה — חלונות, אפליקציות, קיצורים, מדריך | | styles.css | כל העיצוב |\n\n| אייקון | שם | תיאור | |--------|----|-------| | ⌨️ | TYPER | מדמה הקלדת קוד חי בשפות Python, JavaScript ו-C++ | | ⚡ | NETWORK | מפת רשת עם נודים וחיבורים מונפשים | | 🎯 | RADAR | רדאר איתור איומים עם blips מסתובבים | | 📊 | STATS | גרפי עמודות של נתוני מערכת | | 💻 | SYSTEM | מוניטור משאבים עם CPU, RAM, GPU ועוד | | 🔢 | MATRIX | זרם תווים של Matrix נופל | | 🌍 | GLOBE | מעקב גלובלי עם סמנים על גלובוס מסתובב | | 💻 | TERMINAL | טרמינל עם פקודות מדומות | | 🛡️ | FIREWALL | ויזואליזציה של חומת אש עם חלקיקי תקיפה | | 📥 | EXFIL | גניבת קבצים מזויפת עם progress bars בזמן אמת | | ☣️ | PAYLOAD | פריסת נוזקות מזויפת על מטרות רנדומליות | | ₿ | MINER | כריית ביטקויין מדומה עם hashrate וטמפרטורות | | 🔓 | CRACK | פריצת סיסמאות עם 3 מצבים ותוצאות חיות |"
+ },
+ "chef-world": {
+  "short": "Chef World is a recipe app for keeping your own recipe library, cooking from it step by step, and sharing recipes with other people. It is a single static page (index.html) that talks to Firebase directly from the browser. There is no build step and no server of its own. Your library: create, edit…",
+  "about": "Chef World is a recipe app for keeping your own recipe library, cooking from it step by step, and sharing recipes with other people.\n\nIt is a single static page (index.html) that talks to Firebase directly from the browser. There is no build step and no server of its own.\n\nYour library: create, edit and delete recipes. Ingredients have quantities, units and optional sections (for example \"Dough\" and \"Filling\"). Servings are adjustable. Import with AI: paste recipe text or a link, and Gemini turns it into a structured recipe. Cook mode: a step-by-step view with an ingredient checklist and a timer. Community: publish a recipe as public or unlisted, tagged with its language. You can unpublish at any time. Ratings and reviews: rate public recipes from 1 to 5 stars and write a short review. Average ratings show on every card. You cannot review your own recipe. Follow chefs: follow the authors of public recipes. The Following tab is a feed of their newest recipes. Smarter search: filter by tag, maximum prep time and favorites, or list what is in your fridge to see the recipes you can make with it. Hands-free cooking: the screen stays on, steps can be read aloud, and voice commands work in Hebrew and English (\"next\" / הבא, \"back\" / חזור, \"repeat\" / שוב, \"timer\" / טיימר). Translation: translate a recipe with AI, or write the translation yourself. Home screen: a greeting, big shortcuts, \"continue cooking\", your streak, level and recently cooked dishes. Kitchen timers: several timers at once that keep running outside cook mode, with a repeating alarm. AI helpers: dictate a recipe, in"
+ },
+ "code-req": {
+  "short": "Ask a developer to build your app. code-req is a free, open-source website where people send app requests to developers, follow their progress, and agree on a quote, without creating an account. Status: version 0.1.0 is in development. This README will be completed before the release. You need…",
+  "about": "Ask a developer to build your app. code-req is a free, open-source website where people send app requests to developers, follow their progress, and agree on a quote, without creating an account.\n\nStatus: version 0.1.0 is in development. This README will be completed before the release.\n\nYou need Node.js 22.22.2 or later and Java 11 or later (for the Firebase emulators)."
+ },
+ "learnote": {
+  "about": "A free, offline-capable web app for learning to read music notes, with note names in Hebrew (דו רה מי פה סול לה סי). Built for the bass clef first, with treble clef support too. No build step, no dependencies.\n\nBass clef, treble clef, or both, drawn on a real staff with ledger lines Learning path: start with one note; fast correct answers unlock the next Sharps, flats and naturals (naturals are there to confuse), each with its own setting: opened by the learning path after every note is at 90%, or switched on right away High-notes mode for saxophone, flute, violin: the treble clef goes up to F6 and the notes above the staff open first Chain mode, 60-second sprint, \"find the note on the staff\", free practice Points, streak multiplier, levels, badges, per-question timer (optional limit) Per-note accuracy and speed stats, daily streak Sound (Web Audio), installable PWA, works offline Optional Google Analytics 4 (off until you set an ID, and users can opt out)\n\nOn a phone on the same Wi-Fi, open http:// :8080."
+ },
+ "homework-easy-times": {
+  "about": "אפליקציית ווב בעברית, RTL מלא, מובייל־first, לניהול משימות ומבחנים. HTML + CSS + JavaScript נטו. בלי React, בלי build step, בלי npm install.\n\nהדפדפן ייפתח על http://localhost:8000/index.html.\n\nלמה צריך שרת ולא סתם דאבל־קליק על index.html? הדפדפן חוסם import בין מודולים מעל פרוטוקול file:// (מדיניות CORS) — זה כלל של הדפדפן, לא בחירת תכנון. גם Firebase v10 מסופק כ-ESM בלבד. לכן המפרט של \"מודולי ES נפרדים\" ושל \"פתיחה ישירה מהדיסק\" אינם יכולים להתקיים יחד; בחרנו במודולים (כפי שנדרש במפורש) והוספנו משגר בשורה אחת. אין שלב build ואין תלויות."
+ },
+ "flight-sim": {
+  "about": "A web-based 3D flight simulator built with vanilla JavaScript and Three.js. Experience realistic flight physics, autopilot modes, and an immersive green-monochromatic cockpit HUD—all in a single self-contained HTML file.\n\nRealistic Flight Physics — Forces-based simulation including gravity, thrust, drag, and lift; realistic attitude kinematics 3D Terrain Rendering — Real-world Esri imagery, AWS elevation data, and OpenStreetMap buildings streamed on-demand Autopilot System — Altitude hold, heading hold, and nav-to-point modes with automatic landing Authentic Cockpit HUD — Green monochrome display with flight instruments, warnings, and system indicators Flight Instruments: - Artificial Horizon Indicator (AHI) with pitch and bank - Digital compass with heading display - Altitude, airspeed, vertical speed, throttle indicators - Angle of attack (AOA) and G-force displays Warning Systems — Stall, overspeed, terrain proximity, fuel, and structural damage alerts Multiple Control Schemes — Keyboard, gamepad, and touch (tilt-to-steer for mobile) Visual Effects — Scanlines and vignette for authentic CRT monitor aesthetic Airport Selection — Start from any airport worldwide via ICAO code or geolocation Traffic Models — Visualize other aircraft in your airspace\n\nNode.js 16+ and npm Modern browser with WebGL support (Chrome, Firefox, Safari, Edge)"
+ },
+ "gamepad-for-vscode": {
+  "about": "Use an Xbox (XInput) gamepad for Git, running your code and quick messages to Claude Code. It adds to the keyboard, it does not replace it.\n\nWindows only. No dependencies and no drivers: a small PowerShell helper reads the gamepad. PlayStation and Switch controllers need a tool that exposes them as XInput (Steam Input, DS4Windows).\n\n| Button | Action | |---|---| | A | Stage all changes | | X | Commit. Press again to accept the message | | Y (hold) | Push | | B | Pull | | LB | Start debugging / continue | | RB | Stop debugging | | RT | Voice typing (Windows Win+H) | | LT + A / B / X / Y | Send Claude Code: yes / no / fix the error / continue (in Hebrew by default) |"
+ },
+ "monkeyC-design-skill": {
+  "short": "A Claude Code skill for the UI and graphics of Garmin Connect IQ (Monkey C) screens: menus, navigation, button and touch input, and drawing. Vector drawing only, no image assets. | Solitaire | 15 Puzzle | Pong | |---|---|---| | | | | git clone https://github.com/GIAMAT13/monkeyC-design-skill…",
+  "about": "A Claude Code skill for the UI and graphics of Garmin Connect IQ (Monkey C) screens: menus, navigation, button and touch input, and drawing. Vector drawing only, no image assets.\n\n| Solitaire | 15 Puzzle | Pong | |---|---|---| | | | |\n\ngit clone https://github.com/GIAMAT13/monkeyC-design-skill ~/.claude/skills/monkeyc-design"
+ },
+ "wrapped-anything-claude": {
+  "short": "A Claude skill that turns any data (CSV, Excel, JSON, Google Sheets, logs, lists, chat exports) into a Spotify Wrapped-style animated story. What it does Computes real stats with code: totals, top 5, peak times, streaks, records, comebacks, fun comparisons, and a personality archetype. Builds one…",
+  "about": "A Claude skill that turns any data (CSV, Excel, JSON, Google Sheets, logs, lists, chat exports) into a Spotify Wrapped-style animated story.\n\nWhat it does Computes real stats with code: totals, top 5, peak times, streaks, records, comebacks, fun comparisons, and a personality archetype. Builds one self-contained HTML story: full-screen slides, a bold art direction (no \"AI look\"), GSAP / WebGL / canvas animations, designed transitions, and a downloadable summary card. Supports Hebrew and other RTL languages. Tests itself with Playwright on phone and desktop before delivering: text fits, every button works.\n\nInstall Copy the wrapped-anything folder into your skills folder (e.g. ~/.claude/skills/), or zip it and upload it as a skill in Claude."
+ },
+ "search-in-pi": {
+  "short": "חיפוש בפאי: תוכנת Python ששומרת את ספרות פאי דחוסות בדיסק ומחפשת בהן מספרים או אותיות."
+ },
+ "etibox": {
+  "short": "A 6-compartment pill box with a flower-shaped body. Each compartment has its own hinged lid (print-in-place pin hinge) that locks with a hook latch, so the box can be flipped, shaken or dropped without spilling. Every lid has the same large handle, made to be easy for adults and older people. The…",
+  "about": "A 6-compartment pill box with a flower-shaped body. Each compartment has its own hinged lid (print-in-place pin hinge) that locks with a hook latch, so the box can be flipped, shaken or dropped without spilling. Every lid has the same large handle, made to be easy for adults and older people. The model is generated from code, so every dimension is a parameter.\n\nFiles models/etiboxallwhite.stl - single-colour print: body + 6 lids (lids print standing open at 90°), symbols engraved. models/etiboxwhitepart.stl + models/etiboxblackpart.stl - the same split for two-colour printing (black symbol inlays). models/etiboxdetentcoupon.stl - calibration plate, see below. scripts/makeetibox.py - parametric generator (trimesh + shapely + manifold3d). scripts/checketibox.py - print and strength checks. scripts/testlid.py - lid swing sweep, open stop, print clearance. scripts/simblender.py - Blender (Bullet) rigid-body tests: flip, tumble, shake, drop, open, close, tilt. scripts/femtongue.py - finite-element test of the latch tongue on the real geometry (CalculiX, see below). scripts/ramguard.py - runs a command and stops it if system RAM goes above 90%.\n\nPrint (target: Bambu Lab P1S) Material: PETG. PLA is too brittle for the latch tongue and hinge. 0.2 mm layers, 4 walls, 5 top/bottom layers, 30-40% gyroid infill. Print upright, no supports. The only bridges are the hinge pins (11 mm span). After printing, fold each lid down by hand (0.35 mm hinge clearance) and press it shut until the latch clicks. Not a medical device. Clean before use and do not rely on it for dosing safety."
+ },
+ "whanrain": {
+  "short": "Short-term rain forecast in the browser, for any city worldwide. It shows the next break and the next rain for the next 3 hours, plus which way the clouds are moving. Single static file, no build, no dependencies: index.html. Geolocation needs a secure context, so serve it instead of opening the…",
+  "about": "Short-term rain forecast in the browser, for any city worldwide. It shows the next break and the next rain for the next 3 hours, plus which way the clouds are moving.\n\nSingle static file, no build, no dependencies: index.html.\n\nGeolocation needs a secure context, so serve it instead of opening the file:"
+ },
+ "Vortex-spinning-top": {
+  "about": "A 3D-printable spinning top designed for one goal: to keep spinning as long as possible without falling. It is printed in PLA only (no metal parts), spun by hand, and the shape is optimised with physics.\n\nCurrent version: V2, printed and tested: easy to spin, with a clean-printing tip. See Versions.\n\n| | Vortex V2 | |---|---| | Measured spin time (real print, P1S, finger launch) | 2:42 on smooth marble, 2:20 on smooth metal, 2:06 on wood (V1 by the same hands on marble: 2:20) | | Comfort of the launch (user's rating) | 10/10 | | Simulated, as printed, practised launch | 188 s; 148 s on a hard launch | | Diameter × height | 61.9 × 29.2 mm | | Mass (PLA, 100 % infill) | 12.1 g designed, 12.3 g as printed |"
+ },
+ "dictionary-tetra": {
+  "short": "tetralingua: המילון הרשמי של שפת הטריזם, עם חיפוש, מיון וטבלה."
+ },
+ "agent-dashboard": {
+  "short": "לוח בקרה חי ב-VS Code עבור Claude Code: משימות (TODO), הקשר (זיכרון השיחה), וסקריפטים ארוכים עם שלבים, תת-שלבים וזמן משוער, בשפה פשוטה. שני חלקים שעובדים דרך קובץ משותף .agent-dashboard/state.json בתיקיית הפרויקט: claude-plugin/ — תוסף Claude: hooks שמסנכרנים TODO והקשר, ומזכירים ל-Claude לדווח…",
+  "about": "לוח בקרה חי ב-VS Code עבור Claude Code: משימות (TODO), הקשר (זיכרון השיחה), וסקריפטים ארוכים עם שלבים, תת-שלבים וזמן משוער, בשפה פשוטה.\n\nשני חלקים שעובדים דרך קובץ משותף .agent-dashboard/state.json בתיקיית הפרויקט:\n\nclaude-plugin/ — תוסף Claude: hooks שמסנכרנים TODO והקשר, ומזכירים ל-Claude לדווח שלבים וזמן משוער; כלי dash.js לדיווח; skill שמסביר איך. vscode-extension/ — תוסף VS Code: לוח בקרה בסרגל הצד, חלון גדול, ושורת סטטוס."
+ },
+ "realistic-minecraft-xray": {
+  "short": "X-ray שמתנהג כמו צילום רנטגן אמיתי, ולא כמו x-ray קלאסי שפשוט מעלים בו את כל הבלוקים. כל טקסטורה (4,505 קבצים: בלוקים, אייטמים, UI, ישויות, חלקיקים, שמיים, מפות, אפקטים) עברה כך: 1. הערכת חומרים לכל אזור. סוכן (Haiku) בחן כל טקסטורה: אשכולות הצבע שלה ומפת האזורים, וקבע לכל אזור חומר אמיתי ועובי…",
+  "about": "X-ray שמתנהג כמו צילום רנטגן אמיתי, ולא כמו x-ray קלאסי שפשוט מעלים בו את כל הבלוקים.\n\nכל טקסטורה (4,505 קבצים: בלוקים, אייטמים, UI, ישויות, חלקיקים, שמיים, מפות, אפקטים) עברה כך:\n\n1. הערכת חומרים לכל אזור. סוכן (Haiku) בחן כל טקסטורה: אשכולות הצבע שלה ומפת האזורים, וקבע לכל אזור חומר אמיתי ועובי אמיתי (בלוק = 100 ס\"מ, חרב ~0.5 ס\"מ ברזל, גוף זומבי ~10 ס\"מ רקמה). וריאנטים זהים (סוגי עץ, צבעים, שלבי נחושת, פריימים) קיבלו את אותה הערכה, ו-tools/harmonize.py מבטיח שסט אחד נראה אותו דבר. 2. מאגר חומרים: 138 חומרים עם צפיפות והרכב יסודות (tools/materials.py). 3. סימולציה (tools/xrayphysics.py, tools/physicsrender.py): קרן 100 kVp פוליכרומטית (ספקטרום Kramers) עם פילטר אלומיניום 2.5 מ\"מ, חוק Beer-Lambert, ומקדמי הנחתה אמיתיים של NIST XCOM ל-92 היסודות (tools/data/nistelements.json, חוק התערובות לפי הרכב המסה). לכל פיקסל מחושב עומק אופטי אפקטיבי −ln(T). הבהירות מגיעה מחלון לוגריתמי של צילום רנטגן, ואטימות הבלוקים היא 1−T האמיתית. הפרטים הקטנים בתוך אזור נשארים בעזרת שינוי קל בעובי לפי הצללה של הטקסטורה המקורית. 4. הצגה: בבלוקים, באייטמים ובחלקיקים האטימות היא 1−T הפיזיקלית (באייטמים ובחלקיקים יש רצפה של 55/255, כי המשחק לא מצייר דברים שקופים יותר). ב-UI ובגופנים נשמר רק הסדר היחסי בצפיפות, כדי שיישארו קריאים. עננים, גשם ושלג נעלמים, כי הקרניים עוברות דרכם. שאר אפקטי המסך והשמיים (misc/, environment/) הם רק המקור בשחור לבן, כי המשחק משתמש בבהירות שלהם כמסכה."
+ },
+ "ATF": {
+  "short": "ATF (Accessible Typed Fast) is a small programming language that is easy to learn and compiles to fast native Windows programs. Its syntax is short and readable, the compiler explains mistakes in plain words, and the result is a stand-alone .exe that needs nothing else to run. Former name: the…",
+  "about": "ATF (Accessible Typed Fast) is a small programming language that is easy to learn and compiles to fast native Windows programs. Its syntax is short and readable, the compiler explains mistakes in plain words, and the result is a stand-alone .exe that needs nothing else to run.\n\nFormer name: the project and its Python package were previously called atefintalode.\n\nEasy to learn. One way to write things, few symbols, type inference (let x = 5), no header files, no manual memory management. Error messages point at the exact place and suggest a fix:"
+ },
+ "chess-set-physics": {
+  "short": "A template for making your own 3D-printable chess set. Drop a logo SVG into assets/, run one command, and you get a full set of print-ready STL files with your emblem on every piece, a preview image and a printability check. It is the generator behind chess-set-ai, with the finished models and…",
+  "about": "A template for making your own 3D-printable chess set. Drop a logo SVG into assets/, run one command, and you get a full set of print-ready STL files with your emblem on every piece, a preview image and a printability check.\n\nIt is the generator behind chess-set-ai, with the finished models and brand logos taken out.\n\nWhite plays classical physics, black plays quantum physics. Each piece type has the same height and outline on both sides."
+ },
+ "commitpush-mod": {
+  "short": "A Claude Code mod that adds two slash commands. Each runs a fresh subagent with no conversation context, on Haiku 5.5 at low effort. /commit [hint] stages and commits the current changes. /commitpush [hint] does the same, then pushes. The subagent never creates branches, amends, force-pushes or…",
+  "about": "A Claude Code mod that adds two slash commands. Each runs a fresh subagent with no conversation context, on Haiku 5.5 at low effort.\n\n/commit [hint] stages and commits the current changes. /commitpush [hint] does the same, then pushes.\n\nThe subagent never creates branches, amends, force-pushes or skips hooks."
+ },
+ "claude-translate-mod": {
+  "about": "A Claude Code mod that lets you write in Hebrew. Each prompt is translated to English before it reaches Claude, and nothing else is added: no history, no extra context, no system prompt changes.\n\nOn at every session start (change DEFAULTON in hooks/register.tsx to start off). Type commands alone on their line: - /he on|off|status turns both directions on or off (/he toggles). - /he in on|off|status: your Hebrew prompts are translated to English before Claude sees them. - /he out on|off|status: Claude's English replies are shown to you in Hebrew, paragraph by paragraph as they stream. The stored message can end up in Hebrew too, so use /he orig to see the English. - /he mode haiku|argos|status: haiku (default) translates with Haiku, with offline Argos as fallback. argos skips Haiku entirely and uses only the offline Argos translator; replies then stay English, because showing them in Hebrew needs Haiku. The choice is kept across sessions. The default is DEFAULTMODE in hooks/register.tsx. - /he orig: the English original of Claude's latest reply. Translation: Haiku called with no history, no tools and a one-line system prompt. If that fails, an optional offline fallback (Argos Translate, he→en) runs locally. Lines without Hebrew and fenced code blocks are left as they are (fallback translator). Claude is told when a message was translated (one short line appended), and may read the original through the mcphe-to-enoriginal tool, only if it must. For installers: Claude should not call that tool on every message or every turn, only when a message is truly unclear and the answer"
+ },
+ "preprompt-claude-mod": {
+  "short": "A Claude Code mod. Before each prompt is sent, a model one tier below the one you use asks you a few questions, then writes the real prompt, in great detail, and sends that instead. 1. You type /preprompt . Prompts typed without it are left alone. 2. A helper model one tier below your session…",
+  "about": "A Claude Code mod. Before each prompt is sent, a model one tier below the one you use asks you a few questions, then writes the real prompt, in great detail, and sends that instead.\n\n1. You type /preprompt . Prompts typed without it are left alone. 2. A helper model one tier below your session model reads it: fable uses opus, opus uses sonnet, sonnet uses haiku. 3. It asks up to 4 short questions, only where the answer would change the result. Skip any you like. 4. It writes the final prompt in your language and keeps all your facts. The detail matches the task: short for a small one, structured for a big one, never padded. 5. That prompt is sent. If anything fails, your original prompt is sent as typed.\n\nNeeds a Claude Code version that supports mods (2.1.287 or newer in the terminal)."
+ },
+ "CMDC": {
+  "short": "A small command-line program in Python that picks random numbers, shows the date and time, and answers a few commands."
+ },
+ "claude-talk": {
+  "short": "Let separate Claude Code sessions on the same machine talk to each other and share findings, with no manual copy-paste. Requires Node.js (already needed by Claude Code). Plugin commands are namespaced: /claude-talk:claude-talk-join etc. For the short names (/claude-talk-join), run once:",
+  "about": "Let separate Claude Code sessions on the same machine talk to each other and share findings, with no manual copy-paste.\n\nRequires Node.js (already needed by Claude Code).\n\nPlugin commands are namespaced: /claude-talk:claude-talk-join etc. For the short names (/claude-talk-join), run once:"
+ },
+ "spotify-wrapped-style-stats-claude-skill": {
+  "short": "A Claude skill that turns your own tracking data into a Spotify-Wrapped-style year recap. Give it a spreadsheet, CSV or log of anything with dates (tea, books, runs, games…) and it builds an interactive, phone-sized story: bold cards you tap through, with charts, quizzes, races, calendars…",
+  "about": "A Claude skill that turns your own tracking data into a Spotify-Wrapped-style year recap.\n\nGive it a spreadsheet, CSV or log of anything with dates (tea, books, runs, games…) and it builds an interactive, phone-sized story: bold cards you tap through, with charts, quizzes, races, calendars, synthesized sound, and a share card at the end.\n\nReads your dated log and computes the real numbers: totals, top items, streaks, records, discoveries, comebacks, loyalty, milestones. Plans the card list with you before building, or picks sensible defaults. Optionally enriches the story from apps you have connected (trip planner, calendar, fitness, music). Produces one self-contained HTML page with inline CSS and JS. The only external load is Google Fonts. Synthesizes all sound with the Web Audio API. No audio files. Supports right-to-left layouts, such as Hebrew."
+ },
+ "desktop-pet": {
+  "short": "Desktop Pet is a Windows desktop companion that keeps small, interactive pets near the taskbar. Each pet shows activity or status from a different app or part of the system. Claude — Claude Code activity and usage gauges. VLC, Spotify, YouTube, Chrome, Discord, VS Code, and CurseForge — app or…",
+  "about": "Desktop Pet is a Windows desktop companion that keeps small, interactive pets near the taskbar. Each pet shows activity or status from a different app or part of the system.\n\nClaude — Claude Code activity and usage gauges. VLC, Spotify, YouTube, Chrome, Discord, VS Code, and CurseForge — app or media status. System — CPU, memory, disk, battery, and network information. Bambu — printer status and camera support.\n\nSome pets require their corresponding application to be installed and running. The YouTube pet also requires the companion Chrome extension; see youtube-extension/README.md."
+ },
+ "steam-deals": {
+  "short": "מחירים והנחות בזמן אמת על משחקים מ-Steam ומ-Epic Games, לפי אזור מחירים."
+ },
+ "bambu-widget": {
+  "short": "A small, borderless, always-on-top desktop widget that shows the progress of your Bambu Lab 3D printer. Cloud mode (printer bound to your Bambu account, no LAN Only Mode needed): Local mode (printer needs LAN Only Mode and Developer Mode):",
+  "about": "A small, borderless, always-on-top desktop widget that shows the progress of your Bambu Lab 3D printer.\n\nCloud mode (printer bound to your Bambu account, no LAN Only Mode needed):\n\nLocal mode (printer needs LAN Only Mode and Developer Mode):"
+ },
+ "chess-set-naama": {
+  "short": "A template for making your own 3D-printable chess set. Drop a logo SVG into assets/, run one command, and you get a full set of print-ready STL files with your emblem on every piece, a preview image and a printability check. It is the generator behind chess-set-ai, with the finished models and…",
+  "about": "A template for making your own 3D-printable chess set. Drop a logo SVG into assets/, run one command, and you get a full set of print-ready STL files with your emblem on every piece, a preview image and a printability check.\n\nIt is the generator behind chess-set-ai, with the finished models and brand logos taken out.\n\nstl/mylogo/: one STL per piece and platemylogo16pieces.stl (a whole side on one plate) images/previewmylogo.png: a render of the six pieces a printability report in the terminal (written for a Bambu Lab P1S; see below)"
+ },
+ "chess-set-ai": {
+  "short": "A 3D-printable chess set themed on AI and technology. Every piece is a piece of the AI stack, and its rank on the board matches its importance in the stack. There is no text on any piece; the shape says what it is. Every version uses the same piece designs. The only difference is the model emblem…",
+  "about": "A 3D-printable chess set themed on AI and technology. Every piece is a piece of the AI stack, and its rank on the board matches its importance in the stack. There is no text on any piece; the shape says what it is.\n\nEvery version uses the same piece designs. The only difference is the model emblem, which sits in a prominent spot on every piece. Pick two versions and print one white and one black, for example Claude vs GPT.\n\n| Version | Folder | Preview | |---|---|---| | Claude | stl/claude/ | image | | GPT | stl/gpt/ | image | | Gemini | stl/gemini/ | image | | No logo | stl/plain/ | image |"
+ },
+ "ai-cost-per-task-charts": {
+  "short": "AI Cost Per Task vs. Intelligence Score — Chart Visualizer 📊 An interactive visualization tool mapping LLM average cost-per-task against intelligence benchmark scores (Artificial Analysis Intelligence Index v5.0) across varying reasoning/thinking effort levels.",
+  "about": "AI Cost Per Task vs. Intelligence Score — Chart Visualizer 📊\n\n \n\nAn interactive visualization tool mapping LLM average cost-per-task against intelligence benchmark scores (Artificial Analysis Intelligence Index v5.0) across varying reasoning/thinking effort levels."
+ },
+ "lie-detector4garmin": {
+  "short": "A for-fun HRV stress-spike detector for Garmin watches. Not a real polygraph. 1. Waits for the first valid beat-to-beat (RR) intervals. 2. Calibrates for ~60 s (RMSSD over the last 12 valid RR, sampled once per second) to build a personal baseline. 3. Draws a live z-score graph (last 60 points)…",
+  "about": "A for-fun HRV stress-spike detector for Garmin watches. Not a real polygraph.\n\n1. Waits for the first valid beat-to-beat (RR) intervals. 2. Calibrates for ~60 s (RMSSD over the last 12 valid RR, sampled once per second) to build a personal baseline. 3. Draws a live z-score graph (last 60 points) with a center line and +/-2.5 reference lines. 4. When |z| > 2.5 it shows \"Lie hypothesis!\" for ~5 s and marks the spike with a magenta dot. 5. To restart calibration (hand the watch to someone else), exit the app and open it again. Buttons do nothing inside the app, so pressing one for the backlight is safe.\n\nOnly live data from the moment the app opens is used. Nothing is stored or persisted."
+ },
+ "calc-for-garmin": {
+  "about": "מחשבון (widget) לשעוני Garmin, כתוב ב-Monkey C עבור Connect IQ. תומך בביטויים עם סוגריים וחזקות, עריכה עם סמן, משתנים שמורים ופתרון משוואות.\n\nקונספט המחשבון בנוי סביב ביטוי טקסטואלי: כל לחיצת כפתור מוסיפה תו למחרוזת נוסחה (למשל \"12(3+4)\"), כך שסוגריים וחזקות מורכבות נבנים בצורה טבעית כמו בכתיבה רגילה. הביטוי כולו מחושב רק בלחיצה על \"=\", באמצעות פרסר ייעודי.\n\nתכונות עיקריות מנוע חישוב מבוסס ביטוי (CalculatorEngine) — מנהל את מחרוזת הנוסחה, מצב שגיאה, ותוצאה אחרונה (כפתור ANS). פרסר ביטויים (ExprParser) — מפענח ומעריך את הביטוי, כולל תמיכה במשתנים בעלי שם בתוך הנוסחה (למשל \"A+B2\"). עריכה עם סמן — ניתן לזוז שמאלה/ימינה בתוך הביטוי הקיים ולהכניס ערכים (כגון מספר אקראי או תוצאה מומרת) באמצע נוסחה, לא רק בסופה. משתנים בעלי שם — A/B/C/D דרך מסך VAR ייעודי, וכן X/Y/Z... אוטומטית לאחר פתרון משוואה. המשתנים נשמרים ב-Storage של השעון ונשארים זמינים גם אחרי יציאה וחזרה לאפליקציה. פתרון משוואות — יכולת לפתור עבור משתנה לא ידוע ולשמור את התוצאה כמשתנה חדש לשימוש חוזר. ניווט בתפריטים — מסך תפריט ראשי לגישה לפונקציות נוספות (למשל ניקוי משתנים, מעבר בין מסכים). תמיכה רחבה במכשירים — עשרות דגמי Garmin: Fenix, Forerunner, Edge, Venu, Instinct, Approach, Descent, Epix, Marq ועוד (הרשימה המלאה ב-manifest.xml)."
+ },
+ "chess-set-template": {
+  "short": "A template for making your own 3D-printable chess set. Drop a logo SVG into assets/, run one command, and you get a full set of print-ready STL files with your emblem on every piece, a preview image and a printability check. It is the generator behind chess-set-ai, with the finished models and…",
+  "about": "A template for making your own 3D-printable chess set. Drop a logo SVG into assets/, run one command, and you get a full set of print-ready STL files with your emblem on every piece, a preview image and a printability check.\n\nIt is the generator behind chess-set-ai, with the finished models and brand logos taken out.\n\nstl/mylogo/: one STL per piece and platemylogo16pieces.stl (a whole side on one plate) images/previewmylogo.png: a render of the six pieces a printability report in the terminal (written for a Bambu Lab P1S; see below)"
+ },
+ "gh-release-skill": {
+  "short": "A Claude Code skill that generates a GitHub release process for a repository. It writes the release instructions, local-test and release-watch tooling, and release/test workflows if the repository does not have them yet. The skill only creates the instructions and tooling. It never publishes a…",
+  "about": "A Claude Code skill that generates a GitHub release process for a repository. It writes the release instructions, local-test and release-watch tooling, and release/test workflows if the repository does not have them yet.\n\nThe skill only creates the instructions and tooling. It never publishes a release itself.\n\n1. Release instructions: a ## Releasing section in the project's CLAUDE.md (created if missing, appended to otherwise), and an AGENTS.md that points to CLAUDE.md. For a program that users install or run, the section also says to add an automatic update system. 2. Local tests and release watcher: scripts that run the local tests (stopping at the first failure) and watch the GitHub release workflow. Copied to tools/releasestatus/. Progress is shown in the agent-dashboard; no HTML page is generated. 3. Workflows (only if the repository has none): a test workflow and a release workflow under .github/workflows/. For a Windows program, the release also builds an installer EXE and a portable EXE."
+ },
+ "create-connector-skill": {
+  "short": "A Claude Code skill that walks Claude through building a remote MCP server (a claude.ai custom connector) in TypeScript, testing it with a real MCP client, and deploying it to Vercel. It optionally adds inline visual cards (MCP Apps). It was distilled from a real connector with 30+ tools, so it…",
+  "about": "A Claude Code skill that walks Claude through building a remote MCP server (a claude.ai custom connector) in TypeScript, testing it with a real MCP client, and deploying it to Vercel. It optionally adds inline visual cards (MCP Apps).\n\nIt was distilled from a real connector with 30+ tools, so it includes the pitfalls that cost real time (slow upstream APIs, stale dev servers, tool-list caching in claude.ai).\n\nAs a plugin (clone, then add the folder as a local marketplace/plugin), or copy just the skill:"
+ },
+ "claude-business-sim": {
+  "short": "A small, self-contained simulation of an online shop. An operator runs it through the same kind of tool interface a real operator would use: it sets prices, buys stock from suppliers, reads and sends email, keeps notes, and closes each day. The operator can be a fixed rule set (offline) or a…",
+  "about": "A small, self-contained simulation of an online shop. An operator runs it through the same kind of tool interface a real operator would use: it sets prices, buys stock from suppliers, reads and sends email, keeps notes, and closes each day. The operator can be a fixed rule set (offline) or a Claude model.\n\nThe world moves on its own between the operator's decisions. Customers buy according to price and stock, deliveries arrive after supplier lead times, and rent and utilities are charged on schedule. Every run is reproducible from its seed.\n\nThis is a simulation. The shop has no connection to the internet, a bank, a payment processor, or email. The only network traffic is the operator's own model calls when you use --operator claude. See Responsible use."
+ },
+ "photag": {
+  "short": "A local photo and video manager for Windows: catalog, collections, flags, ratings, color labels, keywords, face recognition and non-destructive editing (the original is always kept). The interface is available in 17 languages (English by default). A Hebrew version of this file is in README.he.md…",
+  "about": "A local photo and video manager for Windows: catalog, collections, flags, ratings, color labels, keywords, face recognition and non-destructive editing (the original is always kept). The interface is available in 17 languages (English by default). A Hebrew version of this file is in README.he.md.\n\nWhat's inside A photo-manager interface — Library, Edit and Slideshow modules; grid, loupe, compare, survey and people views; filmstrip, library filter and keyboard shortcuts for rating, flagging and moving between photos. AI tagging (optional, with your own key) — an \"AI tagging\" button next to the keywords. Providers: OpenAI, Claude (Anthropic), Gemini (Google), OpenRouter (one key for dozens of providers) and any OpenAI-compatible server (Groq, Together, local Ollama…). The model is automatic (a cheap, fast vision model is picked from the provider's live list) or chosen by hand. Only a small thumbnail (512 px) of each photo is sent, and only while tagging runs. You can choose the keyword language, tag the selection or all photos without keywords, and stop at any time. The API key is stored encrypted (Windows DPAPI) and is never sent back to the UI. Video compression with HandBrake — a button in the player. If HandBrakeCLI is not installed, its download page opens; otherwise you choose compression strength and speed with two sliders (with a plain-words description of what was chosen), and in \"Advanced\" mode the encoder (H.264 / H.265 / AV1), quality, resolution, frame rate and audio. The default keeps every frame and the resolution. After compressing, photag verifies the result"
+ },
+ "mind-galaxy": {
+  "short": "A local-first visual knowledge explorer for Claude. Save ideas through Claude, connect them as a graph, and explore them in a dark, interactive galaxy. A local MCP server for Claude Desktop and Claude Code. Tools to save, list, search, connect, and delete ideas in a local graph. Claude deletes…",
+  "about": "A local-first visual knowledge explorer for Claude. Save ideas through Claude, connect them as a graph, and explore them in a dark, interactive galaxy.\n\nA local MCP server for Claude Desktop and Claude Code. Tools to save, list, search, connect, and delete ideas in a local graph. Claude deletes only after an explicit request and with an exact idea ID. A browser-based graph explorer with rotation, zoom, topic filters, a timeline, source details, and JSON export. Claude can open the explorer, and ideas saved by Claude appear in it. The web UI talks only to a loopback server on 127.0.0.1; there is no hosted backend, API key, or telemetry. The visual demo includes sample nodes so the graph is useful before you add your own memories.\n\n2. In Claude Desktop, open Settings → Extensions → Advanced settings → Install Extension… and choose dist/mind-galaxy.mcpb. 3. Restart Claude Desktop if the extension does not show immediately. 4. Ask Claude to “open Mind Galaxy” or “remember this in Mind Galaxy: …”."
+ },
+ "i-am-not-an-iphone": {
+  "short": "ווידג'ט בסגנון תיבת \"לא רובוט\", שבודק אם הגולש באייפון. הבדיקה רצה בדפדפן של הגולש לפי navigator.userAgent, ולא נשלח שום מידע לשרת. כל אלמנט עם data-not-an-iphone הופך לווידג'ט. הסקריפט עובד גם לפני וגם אחרי סוף הדף. לפתיחת הדמו, פתחו את demo.html בדפדפן. הוספת ?click לכתובת מדמה לחיצה אחת על התיבה.",
+  "about": "ווידג'ט בסגנון תיבת \"לא רובוט\", שבודק אם הגולש באייפון. הבדיקה רצה בדפדפן של הגולש לפי navigator.userAgent, ולא נשלח שום מידע לשרת.\n\nכל אלמנט עם data-not-an-iphone הופך לווידג'ט. הסקריפט עובד גם לפני וגם אחרי סוף הדף.\n\nלפתיחת הדמו, פתחו את demo.html בדפדפן. הוספת ?click לכתובת מדמה לחיצה אחת על התיבה."
+ },
+ "map2globe2": {
+  "short": "ממיר תמונת מפה (הטלה equirectangular, יחס 2:1) למודל תלת-ממדי של כדור, ומציג אותו כגלובוס שניתן לסובב ולהתקרב אליו. ואז לפתוח http://localhost:3000 בדפדפן. ספריית Three.js נטענת מ-CDN, לכן נדרש חיבור לאינטרנט. טען תמונה - בחירת קובץ תמונה מהמחשב. אפשר גם לגרור תמונה אל החלון. תמונת דוגמה - רשת…",
+  "about": "ממיר תמונת מפה (הטלה equirectangular, יחס 2:1) למודל תלת-ממדי של כדור, ומציג אותו כגלובוס שניתן לסובב ולהתקרב אליו.\n\nואז לפתוח http://localhost:3000 בדפדפן. ספריית Three.js נטענת מ-CDN, לכן נדרש חיבור לאינטרנט.\n\nטען תמונה - בחירת קובץ תמונה מהמחשב. אפשר גם לגרור תמונה אל החלון. תמונת דוגמה - רשת קווי רוחב ואורך לבדיקה. ייצא GLB - הורדת הכדור כקובץ globe.glb (glTF בינארי), שנפתח בתוכנות תלת-ממד. סיבוב בעכבר, זום בגלגלת."
+ },
+ "HP-librery": {
+  "short": "A remote MCP server that gives Claude real tools for Harry Potter data. Runs 100% in the cloud (Vercel Hobby, free) — nothing to install. Works as a custom connector in claude.ai (Streamable HTTP, stateless, no auth) and in Claude Code. Data comes from PotterDB (primary) and the Wizard World API…",
+  "about": "A remote MCP server that gives Claude real tools for Harry Potter data. Runs 100% in the cloud (Vercel Hobby, free) — nothing to install. Works as a custom connector in claude.ai (Streamable HTTP, stateless, no auth) and in Claude Code.\n\nData comes from PotterDB (primary) and the Wizard World API (secondary, optional — if it is down, every tool still works from PotterDB and says so).\n\nDisclaimer: the data is community-maintained, may be incomplete or inaccurate, and this project is not affiliated with J.K. Rowling or Warner Bros."
+ },
+ "clone-orchestrator": {
+  "short": "A routing skill for Claude Code. Say \"clone this\", \"recreate this app\" or \"reverse engineer this\" about almost any target (website, web app, desktop app, APK, browser extension, game, binary, backend product, screenshot) and it classifies the target, picks the right installed tool, runs the…",
+  "about": "A routing skill for Claude Code. Say \"clone this\", \"recreate this app\" or \"reverse engineer this\" about almost any target (website, web app, desktop app, APK, browser extension, game, binary, backend product, screenshot) and it classifies the target, picks the right installed tool, runs the phases, and checks the result against the reference.\n\nIt does not clone anything itself. It routes to existing open-source tools and keeps the process safe and bounded. Website-only tools (clone-website, clone-team, UI Reverse Engineering, MCP Web Clone) run only on websites and web apps.\n\n| Target | Primary tool | |---|---| | Website | clone-website (+ UI Reverse Engineering for animation) | | Web app | Replica Skill (+ REA, MCP Web Clone, clone-team) | | Desktop app | REA (+ Replica for flows) | | Android APK | Android reverse engineering skill (+ REA) | | Mobile app, no file | Replica Skill | | Browser extension | REA (+ Replica) | | Game | REA (+ Replica) | | Binary / firmware / library | REA | | Backend / SaaS product | Replica Skill (architect, backend) | | Screenshot / video only | Replica Skill (no pixel-exact tool included) |"
+ },
+ "wait-rest": {
+  "short": "A Claude Code plugin you start by hand. When a plan limit (5-hour or weekly window) reaches 95%, it stops Claude's work, sleeps until the limit resets plus a 5-minute safety margin, then wakes the session and tells Claude to continue the task it was on. Nothing happens unless you run /wait-rest in…",
+  "about": "A Claude Code plugin you start by hand. When a plan limit (5-hour or weekly window) reaches 95%, it stops Claude's work, sleeps until the limit resets plus a 5-minute safety margin, then wakes the session and tells Claude to continue the task it was on.\n\nNothing happens unless you run /wait-rest in the session. The plugin does not run in the background on its own.\n\nOr point marketplace add at a local clone of this repository."
+ },
+ "runsearch": {
+  "short": "A clone of PowerToys Run (the Windows launcher) built with Electron. Press Alt+Space, or change the shortcut in Settings. Plugins (same activation keywords as PowerToys Run) | Keyword | Plugin | Notes | | --- | --- | --- | | (global) | Programs, Calculator, Units, Folders, System commands, Time &…",
+  "about": "A clone of PowerToys Run (the Windows launcher) built with Electron. Press Alt+Space, or change the shortcut in Settings.\n\nPlugins (same activation keywords as PowerToys Run)\n\n| Keyword | Plugin | Notes | | --- | --- | --- | | (global) | Programs, Calculator, Units, Folders, System commands, Time & date, URIs, Web search, Window walker, Terminal profiles | | | . | Programs | Start Menu, packaged apps, PATH | | = | Calculator | | | %% | Unit converter | also global: 10 cm in inches | | (global) | Currency converter | not in PowerToys Run; 50 ils to usd or 50ils2usd, ECB rates | | > | Shell | | | ? | Windows Search index | | | ?? | Web search | | | // | URI | | | < | Window walker | | | $ | Windows settings | 306 entries taken from PowerToys | | : | Registry | | | ! | Services | | | | Windows Terminal profiles | | | # | Value generator | guid, uuid, md5, sha, base64, url | | ) | Time & date | | | !! | History | | | { | VS Code workspaces | | | o: | OneNote | pages of the desktop OneNote app, read over COM; needs the desktop version, not the Store app | | @ | PowerToys | launches PowerToys modules, found in the PowerToys install folder |"
+ },
+ "handy": {
+  "short": "Control your PC with a webcam (Windows, macOS, Linux). Hand or head tracking moves the mouse, and a hand sign triggers clicks, scrolling, dragging, key combinations or any program you choose. The main window shows the live camera with the MediaPipe hand mesh and face landmarks drawn on top. A…",
+  "about": "Control your PC with a webcam (Windows, macOS, Linux). Hand or head tracking moves the mouse, and a hand sign triggers clicks, scrolling, dragging, key combinations or any program you choose.\n\nThe main window shows the live camera with the MediaPipe hand mesh and face landmarks drawn on top. A status line under the video shows what is detected right now (for example \"thumbs up\").\n\nLive video with hand mesh (21 points) and face landmarks, switchable in settings Mouse control by hand (palm center) or head (nose tip), with smoothing and sensitivity Dominant hand: right, left or both control the mouse; the active hand is marked on the video Hand signs: pinch, OK, victory (V), hang loose, thumbs up / down, fist, open palm, point, three fingers, rock Custom gestures: record your own static poses of the hand or the head (tilt, turn, open mouth, raised brows). Hand gestures and head gestures live in separate tabs. Name them, rename, re-record, train more or delete them Every gesture can be mapped to an action: left / right / middle / double click, scroll up / down, turn the control on / off, press a key combination (Ctrl+C, Alt+Tab, Win+D) or run a program or script with arguments A click (or a key combination) stays pressed for as long as you keep making the gesture: a short gesture is a click, a held gesture is a long press or a drag. There is no separate long-press action Run in the background: closing the window can leave the program running (system tray) with the mouse control The interface is a web page (web/), see below Optional glow trail after the controlling point (blue w"
+ },
+ "better-xbox-mode": {
+  "short": "A console-style, full-screen shell for Windows that you drive entirely with a gamepad: a home screen, an app library, a Guide-button task switcher, controller-as-mouse for desktop apps, and a built-in on-screen keyboard (English, Hebrew, symbols). It is modelled on the Windows 11 \"Xbox full screen…",
+  "about": "A console-style, full-screen shell for Windows that you drive entirely with a gamepad: a home screen, an app library, a Guide-button task switcher, controller-as-mouse for desktop apps, and a built-in on-screen keyboard (English, Hebrew, symbols).\n\nIt is modelled on the Windows 11 \"Xbox full screen experience\" from public documentation and screenshots. It is a behavioral approximation, not a copy, and it is not affiliated with, endorsed by, or sponsored by Microsoft. \"Xbox\" and the Xbox logo are trademarks of Microsoft.\n\nThe UI (home, switcher, keyboard) is HTML/CSS/JS in Electron. Window thumbnails come from Electron's desktopCapturer, app icons from the Windows shell. The engine is Python using only the standard library and ctypes. It polls the controller, lists and focuses windows, hides the taskbar, and injects mouse and keyboard input."
+ },
+ "Automatic-perfect-circle": {
+  "short": "סקריפט Python שמזיז את העכבר בעצמו ומצייר עיגול בתוכנת צייר (למשל MS Paint). למי שרוצה עיגול מושלם, בלי יד רועדת. 1. ציור חופשי (ברירת מחדל) – העכבר עובר על היקף העיגול נקודה-נקודה. הדיוק מוגבל לפיקסלים, ולכן התוצאה תהיה כמעט מושלמת, אבל לא מושלמת לגמרי. 2. מצב --shape – העכבר גורר תיבה מרובעת…",
+  "about": "סקריפט Python שמזיז את העכבר בעצמו ומצייר עיגול בתוכנת צייר (למשל MS Paint). למי שרוצה עיגול מושלם, בלי יד רועדת.\n\n1. ציור חופשי (ברירת מחדל) – העכבר עובר על היקף העיגול נקודה-נקודה. הדיוק מוגבל לפיקסלים, ולכן התוצאה תהיה כמעט מושלמת, אבל לא מושלמת לגמרי. 2. מצב --shape – העכבר גורר תיבה מרובעת, בדיוק כמו כלי האליפסה בתוכנת הצייר. כשהתיבה מרבועת, התוכנה מציירת עיגול מתמטי מושלם. זו הדרך להגיע ל-100%.\n\nPython 3 החבילה pyautogui נבדק בעיקר על Windows. בשאר המערכות, לזיהוי מסכים מומלץ להתקין גם screeninfo."
+ },
+ "turnfall": {
+  "short": "A one-screen puzzle. The world turns in steps of 90 degrees, and the ball falls with gravity. Turn the world so the ball rolls into the hole, in as few turns as possible. The main product is the Android app, in this repository's root. The browser version (the HTML page) is the base it was made…",
+  "about": "A one-screen puzzle. The world turns in steps of 90 degrees, and the ball falls with gravity. Turn the world so the ball rolls into the hole, in as few turns as possible.\n\nThe main product is the Android app, in this repository's root. The browser version (the HTML page) is the base it was made from: it holds the rules and the levels, and the Android app is checked against it.\n\nPush the joystick left or right (or press the left and right arrow keys) to turn the world. Push past halfway and let go to turn. A small push turns nothing. Walls stop the ball. Mud stops it on the spot. A pit ends the attempt, and you can undo or restart. Arrows send the ball in their direction. Springs send it back. Stars: 3 at or under par, 2 within par + 2, 1 otherwise. Each attempt has 2 undos and 3 hints. A hint adds no turn. There are 108 designed levels in 18 chapters. After them, the levels never end: each one is generated from its number. The daily puzzle is the same for everyone on the same UTC date."
+ },
+ "context-dashboard-claude": {
+  "short": "A local web dashboard (http://127.0.0.1:7788) that shows, live, how full the context window is in every active Claude Code session, and lets you act on a session from the browser. Context fill per session, with the /context breakdown by category Plan usage (5h / 7d limits) and session cost…",
+  "about": "A local web dashboard (http://127.0.0.1:7788) that shows, live, how full the context window is in every active Claude Code session, and lets you act on a session from the browser.\n\nContext fill per session, with the /context breakdown by category Plan usage (5h / 7d limits) and session cost Fullscreen view per session: messages, tool calls rendered readably, Markdown, thinking / idle / tool-running indicator Send messages (also while the session is working), run slash commands, Compact, Stop Shows the /goal and messages waiting in the queue\n\nEverything stays on your machine: the server listens on 127.0.0.1 only, has no dependencies, and reads session transcripts from ~/.claude."
+ },
+ "bg-cmd-for-claude": {
+  "short": "Claude Code plugin: runs Bash commands in the background by default, so you can keep working. Minimal token use. Bash commands run with runinbackground: true, except trivial instant ones. No polling or waiting; output is read only when needed (tail / error lines). Reports only failures or…",
+  "about": "Claude Code plugin: runs Bash commands in the background by default, so you can keep working. Minimal token use.\n\nBash commands run with runinbackground: true, except trivial instant ones. No polling or waiting; output is read only when needed (tail / error lines). Reports only failures or decisions needed.\n\nSingle skill: skills/background-runner/SKILL.md"
+ },
+ "Ytdlp-ui": {
+  "short": "ממשק דפדפן מקומי ופשוט ל-yt-dlp: מדביקים קישור, בודקים, ומורידים. השרת רץ רק על המחשב שלך (127.0.0.1) ולא נגיש מהרשת. Python 3.10 ומעלה ffmpeg — נדרש למיזוג וידאו+שמע ולהמרת אודיו. בלעדיו הורדת וידאו עובדת בקובץ אחד (לפי הפורמט הזמין), אבל מיזוג והמרה לא. 1. הדביקו קישור לסרטון, לפלייליסט או לאתר…",
+  "about": "ממשק דפדפן מקומי ופשוט ל-yt-dlp: מדביקים קישור, בודקים, ומורידים. השרת רץ רק על המחשב שלך (127.0.0.1) ולא נגיש מהרשת.\n\nPython 3.10 ומעלה ffmpeg — נדרש למיזוג וידאו+שמע ולהמרת אודיו. בלעדיו הורדת וידאו עובדת בקובץ אחד (לפי הפורמט הזמין), אבל מיזוג והמרה לא.\n\n1. הדביקו קישור לסרטון, לפלייליסט או לאתר נתמך. 2. לחצו בדוק כדי לראות כותרת, תמונה ואיכויות זמינות. 3. בחרו וידאו או אודיו, איכות, ואם צריך כתוביות. 4. לחצו הורד. ההורדות רצות ברקע, ואפשר לעקוב אחריהן ברשימה."
+ },
+ "semantle-word-hunter": {
+  "short": "Plays Hebrew Semantle (סמנטעל) for you. An AI model (Claude, OpenAI, Google, Ollama and more) picks the guesses, and the hunter learns from every game it plays. Semantle is a word-guessing game: a secret word is chosen each day, and every guess returns a similarity score from a word-embedding…",
+  "about": "Plays Hebrew Semantle (סמנטעל) for you. An AI model (Claude, OpenAI, Google, Ollama and more) picks the guesses, and the hunter learns from every game it plays.\n\nSemantle is a word-guessing game: a secret word is chosen each day, and every guess returns a similarity score from a word-embedding model. This solver asks the model for guesses, submits them, feeds the scores back, and repeats until the secret word is found.\n\nUnofficial project. Not affiliated with the Semantle site or its author."
+ },
+ "giamat13ai": {
+  "short": "אנימציות וסרטונים קצרים שנוצרו בעזרת AI, עם קוד היצירה שלהם."
+ },
+ "ollama-chat": {
+  "short": "A browser chat interface for local Ollama models, with chat history, a system prompt and context settings."
+ },
+ "blocky13": {
+  "short": "A Minecraft Fabric mod that adds decorative and functional block variants for Minecraft 26.2+. Blocky13 expands the building possibilities in Minecraft by creating a comprehensive set of variants for base materials. For each base block — 15 metals/minerals (dirt, iron block, coal block, copper…",
+  "about": "A Minecraft Fabric mod that adds decorative and functional block variants for Minecraft 26.2+.\n\nBlocky13 expands the building possibilities in Minecraft by creating a comprehensive set of variants for base materials. For each base block — 15 metals/minerals (dirt, iron block, coal block, copper block, gold block, redstone block, emerald block, lapis block, diamond block, netherite block, raw iron block, raw copper block, raw gold block, quartz block, amethyst block), the full concrete/terracotta/glass color sets, and 16-color brick blocks — the mod generates:\n\nSlabs — Half-height blocks for detail work Vertical Slabs — Half-blocks oriented vertically; two matching ones merge into a full block (issue #18) Layers — Snow-style stackable 1–8 layers of any material (issue #7) Stairs — Diagonal blocks for elevation changes Fences — Perimeter blocks with no collision Fence Gates — Openable fence segments Doors — Full-size entryways Trapdoors — Horizontal access blocks Pressure Plates — Redstone input sensors Buttons — Redstone input triggers Chains — Hanging connectors Bars — Decorative barriers Walls — Connecting barriers that lower fence gates"
+ },
+ "quantum-alarm": {
+  "short": "A joke alarm for Garmin watches. It looks like a loud alarm, and the only hint of \"quantum\" is electrons orbiting the warning sign, a Schrödinger's cat that is alive and dead at once, and a pause where every message is on screen at the same time. The idea is that you see the word \"quantum\"…",
+  "about": "A joke alarm for Garmin watches. It looks like a loud alarm, and the only hint of \"quantum\" is electrons orbiting the warning sign, a Schrödinger's cat that is alive and dead at once, and a pause where every message is on screen at the same time. The idea is that you see the word \"quantum\", understand it is complicated, and run.\n\nאפליקציית בדיחה לשעוני Garmin: אזעקה רועשת עם רמז קוונטי. נא להתרחק מהמיקרופון עם ידיים על הפה.\n\nIt does not set a real alarm. It is a Connect IQ watch app (not a widget) that only plays an animation, a siren-like beep and a vibration while it is open."
+ },
+ "camman18-scripter": {
+  "short": "A web tool that builds \"what's the rarest ___ in Minecraft\" video scripts and exports a subtitle file (SRT)."
+ },
+ "info-keeper-for-garmin": {
+  "short": "An app for Garmin watches that keeps categories of codes, numbers or a weekly timetable, with a web editor that creates the data to paste into the watch."
+ },
+ "Charging-screen": {
+  "short": "A Garmin Connect IQ watch application that provides real-time charging statistics and battery monitoring while your device is charging. Charging Screen is a foreground-only watchapp designed to display detailed charging information during the battery charging process. It calculates and visualizes…",
+  "about": "A Garmin Connect IQ watch application that provides real-time charging statistics and battery monitoring while your device is charging.\n\nCharging Screen is a foreground-only watchapp designed to display detailed charging information during the battery charging process. It calculates and visualizes charging rates, estimated time to full battery, and current battery percentage with an intuitive visual interface.\n\nReal-Time Charging Monitoring Displays current battery percentage with color-coded status (red/yellow/green) Continuously updates charging statistics every 15 seconds Visual battery icon with fill level representation"
+ },
+ "I-PC": {
+  "short": "אפליקציית Python/Tkinter ל\"תפיסת\" מחשב — נועלת את המסך עם שם ילד וסיסמה, ומשחררת רק לאחר הקלדת הסיסמה הנכונה. 🚀 תכונות עיקריות מסך טעינה עם התקנה אוטומטית של ספריות חסרות וקונסול מובנה להצגת התקדמות. הגדרה דינמית: קביעת שם ילד וסיסמה בכל הפעלה. נעילת מסך מלא שחוסמת Alt+F4 וסגירת חלון עד לשחרור…",
+  "about": "אפליקציית Python/Tkinter ל\"תפיסת\" מחשב — נועלת את המסך עם שם ילד וסיסמה, ומשחררת רק לאחר הקלדת הסיסמה הנכונה.\n\n🚀 תכונות עיקריות מסך טעינה עם התקנה אוטומטית של ספריות חסרות וקונסול מובנה להצגת התקדמות. הגדרה דינמית: קביעת שם ילד וסיסמה בכל הפעלה. נעילת מסך מלא שחוסמת Alt+F4 וסגירת חלון עד לשחרור. נעילת סמן עכבר לפינה השמאלית-עליונה באמצעות ClipCursor (Windows API), ללא לולאת polling. תזכורת תקופתית: כל 59 דקות נשאלת השאלה \"עדיין פה?\" עם ספירה לאחור של 60 שניות. שחרור אוטומטי ברגע שהסיסמה הנכונה מוקלדת (ללא צורך ב-Enter), כולל אפשרות \"הצג סיסמה\". סיסמה מאוחסנת כ-hash (SHA-256) ולא כטקסט גלוי.\n\n🛠️ הוראות שימוש 1. הרץ את main.py (או את ה-EXE הבנוי). 2. הזן שם וסיסמה (פעמיים לאימות) ולחץ \"תפסתי את המחשב!\". 3. המסך ננעל; לשחרור יש להקליד את הסיסמה הנכונה. 4. אפשר לסמן \"הצג סיסמה\" כדי לראות את הסיסמה שהוגדרה."
+ },
+ "Weather-for-garmin": {
+  "short": "A Garmin Connect IQ app that shows the weather and the moon, with optional Fahrenheit and a fallback location."
+ },
+ "tesseract-simulator": {
+  "short": "Tesseract simulator: a rotating four-dimensional cube in the browser, with controls for speed, size, line width and color."
+ },
+ "Giamat13-claude-skill": {
+  "short": "A Claude Code plugin that forces a delegate-first workflow instead of hoping the model remembers to. Five rules, enforced from the first turn of every session: 1. Ask before you start - AskUserQuestion when the request is ambiguous or complex. 2. TODO list - TodoWrite before the first edit, or a…",
+  "about": "A Claude Code plugin that forces a delegate-first workflow instead of hoping the model remembers to.\n\nFive rules, enforced from the first turn of every session:\n\n1. Ask before you start - AskUserQuestion when the request is ambiguous or complex. 2. TODO list - TodoWrite before the first edit, or a checklist in the message where that tool isn't available (e.g. the VSCode extension). 3. Explore with a subagent - map the codebase with the Explore agent before editing files you have not read. 4. Delegate isolated work - hand self-contained tasks to subagents, in parallel when they are independent. 5. Commit progress on large tasks - checkpoint with local commits at meaningful points instead of leaving a long task uncommitted until the end."
+ },
+ "Minerva": {
+  "short": "An AI model company. Our first model is Swift, and we trained it ourselves. Swift is not a fine-tune and not a wrapper around someone else's weights. Its architecture, its tokenizer, its training corpus and every one of its 9,875,520 parameters come from this repository. minerva train reproduces…",
+  "about": "An AI model company. Our first model is Swift, and we trained it ourselves.\n\nSwift is not a fine-tune and not a wrapper around someone else's weights. Its architecture, its tokenizer, its training corpus and every one of its 9,875,520 parameters come from this repository. minerva train reproduces it from scratch.\n\nMinerva is also the platform around the model: a real inference engine, tool calling, a seven-level thinking scale, and a structure built to hold the models that come after Swift."
+ },
+ "100RAMoptimal": {
+  "short": "A Python tool for Windows that cleans temporary files and frees RAM, with a quick mode and a deep mode."
+ },
+ "School-timetable": {
+  "short": "A school timetable app for Garmin watches, with a web editor for lesson days, times and subjects."
+ },
+ "lucid-dream-generator": {
+  "short": "A Garmin watch app that tries to detect REM sleep from the watch sensors, to help with lucid dreaming."
+ },
+ "end-year-cooldown-garmin": {
+  "short": "A Garmin watch widget that counts down to the end of the school year, with a web page for building the school schedule."
+ },
+ "tetraism-calendar-for-garmin": {
+  "short": "The Tetraism calendar on a Garmin watch, with holidays, days off and an option to switch to the Gregorian calendar."
+ },
+ "calendar": {
+  "short": "לוח השנה של הטריזם: לוח זמנים עשרוני עם המרה ללוח הלועזי."
+ },
+ "stair-challenge-garmin": {
+  "short": "A Garmin Connect IQ watch-app for stair-based workouts — free-form training with various exercises and drills on stairs, recorded as a real Stair Climbing activity that syncs to Garmin Connect like any built-in activity. Records a genuine FIT activity (SPORTFITNESSEQUIPMENT /…",
+  "about": "A Garmin Connect IQ watch-app for stair-based workouts — free-form training with various exercises and drills on stairs, recorded as a real Stair Climbing activity that syncs to Garmin Connect like any built-in activity.\n\nRecords a genuine FIT activity (SPORTFITNESSEQUIPMENT / SUBSPORTSTAIRCLIMBING) via Toybox.ActivityRecording — it shows up in Garmin Connect as Stair Climbing, not a generic workout. Free-form recording: start, pause, resume, and mark a manual Lap between exercises — no fixed set/rep structure. Live display: elapsed time, heart rate, calories, lap count, and floors climbed/descended (from totalAscent/totalDescent, ~3m per floor). On devices without a barometric altimeter (e.g. Forerunner 55), the floors row is compiled out entirely rather than shown with fake/unreliable data. Back button is blocked while an activity is recording or paused, to avoid losing a workout by accident — you must explicitly Save or Discard.\n\nSelect — start → pause → resume Menu — Lap / Save Activity / Discard Back — exits the app (only when idle)"
+ },
+ "steps-reminder-for-garmin": {
+  "short": "Steps Reminder is an intelligent fitness tracking widget for Garmin wearables that helps users stay on track with their daily step goals through adaptive learning and personalized notifications. Many fitness enthusiasts set daily step goals but struggle to maintain consistent progress throughout…",
+  "about": "Steps Reminder is an intelligent fitness tracking widget for Garmin wearables that helps users stay on track with their daily step goals through adaptive learning and personalized notifications.\n\nMany fitness enthusiasts set daily step goals but struggle to maintain consistent progress throughout the day. By the time they realize they're behind schedule, it's often too late to catch up. Traditional step trackers only show current progress without providing proactive guidance.\n\nSteps Reminder uses machine learning to understand your unique walking patterns and provides timely alerts when you're falling behind your typical pace. Instead of rigid thresholds, the widget learns from 90 days of your activity history to predict where you should be at any given time."
+ },
+ "pong-for-garmin": {
+  "short": "Pong for Garmin watches, with easy, normal and hard difficulty."
+ },
+ "Parkour": {
+  "short": "A Garmin watch app for parkour training that records time, reps, sets and heart rate."
+ },
+ "life-sim": {
+  "short": "משחק עולם פתוח תלת-ממדי עשיר עם פיזיקה, צרכי חיים, עבודה, משטרה, משימות וקזינו. Static client-side app — no API keys or server required. Pushes to main automatically build and deploy to GitHub Pages via .github/workflows/deploy.yml. Enable it once in the repo under Settings → Pages → Source →…",
+  "about": "משחק עולם פתוח תלת-ממדי עשיר עם פיזיקה, צרכי חיים, עבודה, משטרה, משימות וקזינו.\n\nStatic client-side app — no API keys or server required.\n\nPushes to main automatically build and deploy to GitHub Pages via .github/workflows/deploy.yml. Enable it once in the repo under Settings → Pages → Source → GitHub Actions."
+ },
+ "food-piramide": {
+  "short": "פירמידת מזון אינטראקטיבית בתלת-ממד, עם מידע תזונתי על כל שכבה ומאכל."
+ },
+ "num-choose": {
+  "short": "A small Python command-line game where you enter numbers and get replies, including a few hidden surprises."
+ },
+ "echosysim": {
+  "short": "סימולטור אקו-אבולוציוני: מעצבים את הסביבה ורואים איך יצורים עם DNA ומוח משתנים לאורך הדורות."
+ },
+ "thought-machine": {
+  "short": "מכונת המחשבות: כותבים מחשבה, דאגה או שאלה ומקבלים ארבע זוויות ראייה."
+ },
+ "factory-manager": {
+  "short": "משחק ניהול מפעל להרכבת רחפני צילום: קווי ייצור, כסף, משמרות ומוניטין."
+ },
+ "burschool": {
+  "short": "פירומן ג'וניור: משחק תלת-ממדי בדפדפן שבו אוספים ענפים ומדליקים מדורה. משחק בדיוני בלבד."
+ },
+ "lie-detector": {
+  "short": "גלאי שקר משחקי בדפדפן: כיול קצר לפי קצב ההקלדה ותנועת העכבר, ואז בדיקה. לשעשוע בלבד."
+ },
+ "lan-chat-overlay": {
+  "short": "צ'אט טקסט שקוף בין שני מחשבים באותה רשת מקומית (LAN), מיועד לשבת מעל משחק כ-overlay. אין שרת חיצוני — חיבור ישיר (TCP) בין המחשבים. שני הצדדים מריצים בדיוק את אותה תוכנה. כל צד מזין את כתובת ה-IP (ברשת המקומית) של הצד השני ולוחץ התחבר. מי שלוחץ ראשון הופך אוטומטית ל\"מארח\" (פותח פורט האזנה 51837)…",
+  "about": "צ'אט טקסט שקוף בין שני מחשבים באותה רשת מקומית (LAN), מיועד לשבת מעל משחק כ-overlay. אין שרת חיצוני — חיבור ישיר (TCP) בין המחשבים.\n\nשני הצדדים מריצים בדיוק את אותה תוכנה. כל צד מזין את כתובת ה-IP (ברשת המקומית) של הצד השני ולוחץ התחבר. מי שלוחץ ראשון הופך אוטומטית ל\"מארח\" (פותח פורט האזנה 51837), והשני מתחבר אליו כ\"לקוח\". אין צורך להחליט מראש מי מארח. החלון קטן, בפינה, שקוף. כשאין הודעות לזמן מה הוא נעשה שקוף לגמרי (רק נקודה קטנה נשארת בפינה כתזכורת). ברגע שמגיעה או נשלחת הודעה הוא דועך פנימה לכמה שניות ואז נעלם שוב. כברירת מחדל החלון \"קליק-ת'רו\" — לא חוסם קליקים למשחק. לחיצה על סמל הנעילה (📌) בפינה, או Ctrl+Shift+C, נועלת אותו במצב פעיל כדי להקליד בנוחות.\n\n1. ודאו ששני המחשבים באותה רשת (Wi-Fi/LAN ביתי). 2. בכל מחשב, מצאו את כתובת ה-IP המקומית שלו (Windows: ipconfig, בשורת \"IPv4 Address\"). 3. במחשב א' הזינו את ה-IP של מחשב ב', ולהפך. 4. לחצו \"התחבר\" משני הצדדים (אין חשיבות לסדר). 5. ברגע שהחיבור נוצר, אפשר לצ'וטט. החלון נשאר צף מעל המשחק."
+ },
+ "mazai": {
+  "short": "Mazai: סוכן AI שלומד ב-Q-Learning לנווט במבוך, לנהוג ולחנות, כולו בדפדפן."
+ },
+ "chef-challenge": {
+  "short": "אתגר השף: משחק לשני שחקנים שבוחרים זה לזה מאכלים שחובה להשתמש בהם ומאכלים שאסור."
+ },
+ "chess-vs-claude": {
+  "short": "שחמט מול Claude: כל מהלך נשלח בזמן אמת ל-API, כולל מצב כאוס ללא אכיפת חוקים."
+ },
+ "new-keyborad": {
+  "short": "Tetraist Keyboard: מקלדת לשתי שפות ושתים-עשרה ספרות, עם תצוגה של המקשים שמשתנים ותוכנה ל-Windows."
+ },
+ "giamap": {
+  "short": "giamap: תכנון מסלולים על מפה עם TomTom, כולל אנימציה של חיפוש המסלול."
+ },
+ "password-crack": {
+  "short": "Password vault cracking visualizer (Hebrew, RTL, educational). Open index.html directly, or serve it with VS Code Live Server / any static file server. No install or build step needed. Browsers throttle timers and GPU work in background/unfocused tabs, and may pick a low-power integrated GPU on…",
+  "about": "Password vault cracking visualizer (Hebrew, RTL, educational).\n\nOpen index.html directly, or serve it with VS Code Live Server / any static file server. No install or build step needed.\n\nBrowsers throttle timers and GPU work in background/unfocused tabs, and may pick a low-power integrated GPU on hybrid-graphics laptops. The Electron wrapper in electron/main.js disables those throttles so the GPU compute pass can actually stress the machine (visible in Task Manager)."
+ },
+ "AI-teacher": {
+  "short": "אפליקציית לימוד מבוססת AI שרצה כולה מקומית באמצעות Ollama. ההפצה היא קובץ התקנה (MoreAI-Setup.exe) שמתקין תוכנה אמיתית על המחשב, בדיוק כמו כל תוכנה אחרת: 1. מריצים את MoreAI-Setup.exe פעם אחת — הוא רק מעתיק את התוכנה ל-%LOCALAPPDATA%\\MoreAI ויוצר קיצור דרך בתפריט התחל ובשולחן העבודה בשם \"AI…",
+  "about": "אפליקציית לימוד מבוססת AI שרצה כולה מקומית באמצעות Ollama. ההפצה היא קובץ התקנה (MoreAI-Setup.exe) שמתקין תוכנה אמיתית על המחשב, בדיוק כמו כל תוכנה אחרת:\n\n1. מריצים את MoreAI-Setup.exe פעם אחת — הוא רק מעתיק את התוכנה ל-%LOCALAPPDATA%\\MoreAI ויוצר קיצור דרך בתפריט התחל ובשולחן העבודה בשם \"AI Teacher\". אין הורדות, אין הרשאות מיוחדות, ואין פתיחה אוטומטית של שום דבר. (השם באנגלית דווקא: יש מגבלה ב-COM הישן של Windows‏ (WScript.Shell) שגורמת ליצירת קיצור דרך עם שם בעברית להיכשל בשקט - זו הסיבה היחידה, כל שאר האפליקציה בעברית.) 2. מכאן ואילך פותחים את \"AI Teacher\" מתפריט התחל בכל פעם שרוצים ללמוד, בדיוק כמו כל תוכנה מותקנת - הממשק עצמו (וה-title של החלון) בעברית מלאה. 3. בפעם הראשונה שפותחים אותה, נפתח חלון קטן עם מסך טעינה — בלי חלון קונסולה — ומופיע אישור הרשאת מנהל (UAC); אחריו הכול אוטומטי: בודק אם Ollama מותקן, ואם לא מוריד ומתקין אותו בשקט, ומפעיל את השרת. 4. ברגע שהשרת מוכן, נפתח אוטומטית דפדפן עם דף מעוצב (RTL, עברית) שמדבר עם המודל. 5. הדף עצמו בודק אם המודל קיים, ואם לא — מוריד אותו ומציג פס התקדמות חי (אחוזים, MB/GB שהורדו) דרך ה-streaming API של Ollama, לפני שפותח את הצ'אט. 6. חלון \"המורה שלי\" נשאר פתוח ברקע (עם כפתור \"סגור\" ליציאה) כדי שהשרת המקומי ימשיך לפעול כל עוד רוצים לדבר עם המורה.\n\nאין שליחת מידע לאינטרנט אחרי ההתקנה הראשונית — הכול רץ על המחשב המקומי."
+ },
+ "youtube2-concept": {
+  "short": "A video platform built around friendship. Electric teal, not red. This is a real, working front end, not a slideshow. You upload a video and it plays. It is stored on your device and it is still there after a reload. It needs a static server (ES modules do not load from file://):",
+  "about": "A video platform built around friendship. Electric teal, not red.\n\nThis is a real, working front end, not a slideshow. You upload a video and it plays. It is stored on your device and it is still there after a reload.\n\nIt needs a static server (ES modules do not load from file://):"
+ },
+ "minecraft-alone-pull": {
+  "short": "A Windows tool that, on an F2 key press, switches to a chosen window (such as a second Minecraft instance), sends ESC and a right-click, and switches back."
+ },
+ "baritone": {
+  "about": "Baritone is the pathfinding system used in Impact since 4.4. Here's a (very old!) video I made showing off what it can do.\n\n| Forge | Fabric | NeoForge | |---------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------| | 1.12.2 Forge | | | | 1.16.5 Forge | 1.16.5 Fabric | | | 1.17.1 Forge | 1.17.1 Fabric | | | 1.18.2 Forge | 1.18.2 Fabric | | | 1.19.2 Forge | 1.19.2 Fabric | | | 1.19.3 Forge | 1.19.3 Fabric | | | 1.19.4 Forge | 1.19.4 Fabric | | | 1.20.1 Forge | 1.20.1 Fabric | | | 1.20.3 Forge | 1.20.3 Fabric | 1.20.3 NeoForge | | 1.20.4 Forge | 1.20.4 Fabric | 1.20.4 NeoForge | | 1.21.1 Forge | 1.21.1 Fabric | 1.21.1 NeoForge | | 1.21.3 Forge | 1.21.3 Fabric | 1.21.3 NeoForge | | 1.21.4 Forge | 1.21.4 Fabric | 1.21.4 NeoForge | | 1.21.5 Forge | 1.21.5 Fabric | 1.21.5 NeoForge | | 1.21.6 Forge | 1.21.6 Fabric | 1.21.6 NeoForge | | 1.21.7 Forge | 1.21.7 Fabric | 1.21.7 NeoForge | | 1.21.8 Forge | 1.21.8 Fabric | 1.21.8 NeoForge |\n\nHow to immediately get started: Type #goto 1000 500 in chat to go to x=1000 z=500. Type #mine diamondore to mine diamond ore. Type #stop to stop. For more, read the usage page and/or watch this tutorial playlist. Also try #elytra for Elytra flying in the Nether using fireworks (trailer, usage). For help, join the Baritone Discord Server."
+ },
+ "minecraft-food-mod": {
+  "short": "A culinary expansion for Minecraft that turns survival into a kitchen. Grow new crops, forage wild fruit, set up your own food-processing chain, and cook 80+ new dishes — from fresh pita and schnitzel to pizza, sushi, gummy candy, and magical cakes. If you've ever wished Minecraft's food system…",
+  "about": "A culinary expansion for Minecraft that turns survival into a kitchen. Grow new crops, forage wild fruit, set up your own food-processing chain, and cook 80+ new dishes — from fresh pita and schnitzel to pizza, sushi, gummy candy, and magical cakes. If you've ever wished Minecraft's food system had more depth, variety, and reward, this mod is for you.\n\nBuilt for Minecraft 26.1.2 (Fabric). Requires Fabric API and Java 21.\n\n🌾 Grow & forage your own ingredients Stock your pantry straight from the world: Crops: corn and rice you can plant and farm. Wild bushes: tomato and grape bushes scattered across the plains, plus chili pepper bushes out in the desert. Orchard trees: banana, lemon, pomegranate, and olive trees that grow harvestable fruit."
+ },
+ "camman18-golden-dandelion": {
+  "short": "A Minecraft resource pack that gives the golden dandelion a camman18-inspired appearance. This pack modifies the textures of the golden dandelion block and item to match a custom camman18 style. Perfect for players who want to personalize their Minecraft experience with unique block aesthetics…",
+  "about": "A Minecraft resource pack that gives the golden dandelion a camman18-inspired appearance.\n\nThis pack modifies the textures of the golden dandelion block and item to match a custom camman18 style. Perfect for players who want to personalize their Minecraft experience with unique block aesthetics.\n\nCustom golden dandelion block texture Custom golden dandelion item texture Compatible with Minecraft versions supporting pack format 84-88"
+ },
+ "pizza-calc": {
+  "short": "🍕 מחשבון הפיצה החכם (Smart Pizza Calculator) מחשבון הפיצה החכם הוא כלי אינטראקטיבי מבוסס ווב שנועד לפתור את אחת הבעיות העתיקות בעולם: איך להזמין פיצה לקבוצה גדולה של אנשים מבלי שאף אחד יתלונן על הזיתים או יריב על המשולש האחרון. המחשבון מאפשר התאמה אישית ברמת המשולש הבודד, תוך התחשבות במלאי…",
+  "about": "🍕 מחשבון הפיצה החכם (Smart Pizza Calculator)\n\nמחשבון הפיצה החכם הוא כלי אינטראקטיבי מבוסס ווב שנועד לפתור את אחת הבעיות העתיקות בעולם: איך להזמין פיצה לקבוצה גדולה של אנשים מבלי שאף אחד יתלונן על הזיתים או יריב על המשולש האחרון.\n\nהמחשבון מאפשר התאמה אישית ברמת המשולש הבודד, תוך התחשבות במלאי התוספות הזמין, העדפות קולינריות (מה חייבים, מה אפשר ומה שונאים) ואפילו את רמת הצפיפות של כל תוספת."
+ },
+ "The-Powder-Toy": {
+  "about": "The Powder Toy - June 2026 ==========================\n\nGet the latest version from the Powder Toy website. We're also on Steam.\n\nTo use online features such as saving, you need to register an account. You can also visit the official TPT forum."
+ },
+ "bestAI": {
+  "short": "מירוץ ה-AI: דירוג וציר זמן של מודלי AI לפי מדד כללי, קוד ומחקר."
+ },
+ "clonerURL": {
+  "short": "A Python tool that downloads a web page's source and assets into a ZIP file, keeping the folder structure."
+ },
+ "wizard2muggle-fast-comm-Concept": {
+  "short": "מטבעות הקסם: סימולציה משפחתית של כלים קסומים לתקשורת בין הוגוורטס לבית."
+ },
+ "Solar-system-model": {
+  "short": "דגם מערכת שמש אינטראקטיבי (Solar System Model) דגם אינטראקטיבי מבוסס דפדפן המציג את תנועת כוכבי הלכת במערכת השמש בזמן אמת או במהירות מואצת. המערכת כוללת חישובי מיקום אסטרונומיים לזיהוי ליקויים בהתבסס על מיקום המשתמש. סימולציה דינמית: תנועה של 8 כוכבי לכת במסלוליהם סביב השמש, כולל תנועת הירח סביב…",
+  "about": "דגם מערכת שמש אינטראקטיבי (Solar System Model)\n\nדגם אינטראקטיבי מבוסס דפדפן המציג את תנועת כוכבי הלכת במערכת השמש בזמן אמת או במהירות מואצת. המערכת כוללת חישובי מיקום אסטרונומיים לזיהוי ליקויים בהתבסס על מיקום המשתמש.\n\nסימולציה דינמית: תנועה של 8 כוכבי לכת במסלוליהם סביב השמש, כולל תנועת הירח סביב כדור הארץ. זיהוי ליקויים: שימוש בספריית SunCalc לחישוב זווית ההפרדה בין השמש לירח בזמן אמת כדי להתריע על ליקויי חמה ולבנה. שליטה בזמן: אפשרות למעבר בין זמן אמת לסימולציה מואצת, ובחירת תאריכים ספציפיים דרך בורר תאריכים ייעודי. התאמה אישית: הסתרה או הצגה של כוכבי לכת ספציפיים והירח. שינוי מהירות הסימולציה באמצעות סליידר. קביעת מיקום גאוגרפי (קו רוחב וגובה) ידנית או באמצעות GPS לדיוק החישוב האסטרונומי. ממשק מפה: שילוב מפת Leaflet אינטראקטיבית לעדכון מיקום הצופה."
+ },
+ "resource-packs-minecraft-LAVACHICKEN-name": {
+  "short": "A Minecraft resource pack that renames chicken items to \"lava chicken\" themed names. Renames raw chicken to \"lava chicken soon\" Renames cooked chicken to \"lava chicken\" Multi-language support: - English (enus) - Hebrew (heil) 1. Download the LavaChicken.zip file 2. Open Minecraft and go to Options…",
+  "about": "A Minecraft resource pack that renames chicken items to \"lava chicken\" themed names.\n\nRenames raw chicken to \"lava chicken soon\" Renames cooked chicken to \"lava chicken\" Multi-language support: - English (enus) - Hebrew (heil)\n\n1. Download the LavaChicken.zip file 2. Open Minecraft and go to Options → Resource Packs 3. Click Open Pack Folder 4. Paste the resource pack folder or zip file into the directory 5. Select the pack and click Done 6. Restart Minecraft to apply the changes"
+ },
+ "football-live-stats": {
+  "short": "Live World Cup 2026 match statistics: scores, events, line-ups and win probability."
+ },
+ "MaraudersMapHP": {
+  "short": "The Marauder's Map from Harry Potter in the browser: say the words to reveal the map and click places to travel there."
+ },
+ "dnd-helper": {
+  "short": "A lightweight, client-only toolkit for managing D&D 5E characters during play. Track spells, combat abilities, resources, loot, and access the complete SRD reference — all in a single HTML file with no dependencies. Interface language: Hebrew (RTL) | No build required | No server needed Character…",
+  "about": "A lightweight, client-only toolkit for managing D&D 5E characters during play. Track spells, combat abilities, resources, loot, and access the complete SRD reference — all in a single HTML file with no dependencies.\n\nInterface language: Hebrew (RTL) | No build required | No server needed\n\nCharacter Setup — Define name, level, class, race, HP, and spell slots. Class/race data is fetched live from the Open5e API (with local fallback). Spellbook — Manage spells with free-form tags, track spell slots and \"uses per day\" counters, and get automatic recommendations for the cheapest available spell for a given tag. Fighter Abilities — Track limited-use class features (specials), calculate critical damage, and plan multi-attack combos in a single round. Dice Roller — Roll with advantage/disadvantage, apply modifiers, and run 20,000-trial Monte Carlo simulations to visualize probability distributions. HP & Resources — Track current/temporary HP with damage and healing buttons; apply short and long rests across the whole character. Inventory & Loot — Manage coins (gold, silver, copper) and loot with quick-sell actions. Encyclopedia — Browse the entire D&D 5E SRD: spells, monsters, items, weapons, armor, classes, races, feats, conditions, and more. Add spells/weapons/items directly to your character."
+ },
+ "resource-packs-minecraft-manager": {
+  "short": "מנהל חבילות משאבים — Minecraft Resource Pack Manager כלי דפדפן עצמאי (ללא שרת) שמאחד חבילות משאבים של מיינקראפט ממקורות שונים לחבילה אחת. מה זה עושה מכניסים קישור ל־Modrinth / CurseForge / PlanetMinecraft, בוחרים גרסה, ומעלים עוד קובצי ZIP לפי הצורך. הכלי ממזג הכל לחבילה אחת (ZIP) עם pack.mcmeta…",
+  "about": "מנהל חבילות משאבים — Minecraft Resource Pack Manager\n\nכלי דפדפן עצמאי (ללא שרת) שמאחד חבילות משאבים של מיינקראפט ממקורות שונים לחבילה אחת.\n\nמה זה עושה מכניסים קישור ל־Modrinth / CurseForge / PlanetMinecraft, בוחרים גרסה, ומעלים עוד קובצי ZIP לפי הצורך. הכלי ממזג הכל לחבילה אחת (ZIP) עם pack.mcmeta תקין לגרסת המיינקראפט שבחרת. אפשר ליצור כמה פרויקטים, והכול נשמר בדפדפן — לא מתאפס ברענון, אפשר לחזור ולערוך בעתיד. סדר עדיפויות: גוררים מקורות (או ▲▼) — המקור מספר 1 הכי חשוב וגובר על התחתונים בהתנגשות קבצים. פעולות המוניות: מסמנים כמה מקורות עם התיבות שליד כל שורה ואז מפעילים/מכבים את כולם יחד, או מעבירים את כולם לראש/סוף סדר העדיפות בבת אחת."
+ },
+ "LandAndCityOnline": {
+  "short": "ארץ עיר אונליין: משחק ארץ עיר מרובה משתתפים בדפדפן, עם חדרים, אווטארים ומסגרות."
+ },
+ "deep-research": {
+  "short": "A Claude skill for deep research: it plans, searches the web, ties every claim to a source and continues until the goal is met."
+ },
+ "ai-model": {
+  "short": "MiniLM — Minimal Neural Language Model from Scratch A tiny, from-scratch language model built on PyTorch. A minimal single-head Transformer block (self-attention + feed-forward head) — small enough to read end to end, real enough to grow. Bilingual (Hebrew + English). The model learns behavior…",
+  "about": "MiniLM — Minimal Neural Language Model from Scratch\n\nA tiny, from-scratch language model built on PyTorch. A minimal single-head Transformer block (self-attention + feed-forward head) — small enough to read end to end, real enough to grow. Bilingual (Hebrew + English). The model learns behavior instead of relying on hardcoded algorithms.\n\nNote: This project began as a pure-NumPy implementation with a hand-written backprop. It has since been migrated to PyTorch: autograd derives the gradients, a standard optimizer updates the weights, and GPU (CUDA/Intel XPU) is supported — so the model can scale up in the future without rewriting the core."
+ },
+ "Weather-mod-MC": {
+  "short": "A Fabric mod for Minecraft 26.2 that adds tornadoes, hurricanes, and earthquakes. Disasters wander the world, fling entities, and tear blocks apart — plus craftable Alerter blocks that warn you before each disaster strikes. | Disaster | Trigger | Radius | Duration |…",
+  "about": "A Fabric mod for Minecraft 26.2 that adds tornadoes, hurricanes, and earthquakes. Disasters wander the world, fling entities, and tear blocks apart — plus craftable Alerter blocks that warn you before each disaster strikes.\n\n| Disaster | Trigger | Radius | Duration | |----------|---------|--------|----------| | Tornado | Thunderstorm (15% chance) | 8 blocks | 30 sec | | Hurricane | Thunderstorm (15% chance) | 18 blocks | 60 sec | | Earthquake | Command only | 40 blocks | 20 sec |\n\n| Block | Warns About | Recipe | |-------|-------------|--------| | Tornado & Hurricane Alerter | Tornadoes, Hurricanes | Useless Alerter + Wind Charge | | Earthquake Alerter | Earthquakes | Useless Alerter + Dirt |"
+ },
+ "Trivia-minecraft": {
+  "short": "טריוויה מיינקראפט: שאלות בחמש רמות קושי, מ-Peaceful ועד Hardcore."
+ },
+ "ranking-game": {
+  "short": "משחק הדירוג: בוחרים קטגוריה (אוכל, חיות, ספורט ועוד) ומדרגים פריט אחרי פריט."
+ },
+ "stoputer": {
+  "short": "Stoputer: תוכנת Python שבודקת כל שעה אם אתם ליד המחשב ומצפצפת עד שתצאו להפסקה."
+ },
+ "microbit-shortcuts": {
+  "short": "A micro:bit shortcut button: pressing button A on the micro:bit opens Chrome on the computer."
+ },
+ "gamepad-support-for-chrome": {
+  "short": "A Chrome extension that adds gamepad controls to websites that do not support a gamepad."
+ },
+ "Galgochim-MC": {
+  "short": "Galgochim: a Fabric mod for Minecraft that adds three new creatures and three original music discs.",
+  "about": "Galgochim is a Fabric mod that adds three brand-new creatures — and three original music discs — to Minecraft. It started as a kid's drawing and grew into a small living ecosystem you can find while exploring.\n\n🐔 Galgoach — a wheeled, chicken-like bird 🦒 Pilapa — a tall, long-legged grazer (breeding can produce a faster, taller variant) 🐺 Karner — a predator that hunts Pilapot 🛸 Hagit spaceship & 👽 alien ship — drift across the night sky 🧑‍🎤 Doron Fishler — a villager whose workstation is a microphone 🧺 Washing machine & microphone blocks 🍿 New items: Shmamba, Shmilki, the book \"I can explain\", laundry powder, the chrono-thing, and single socks 💿 3 original music discs you can play in a jukebox 🌍 Natural spawning across forests, plains and savanna 🥚 Spawn eggs, discs, blocks and items available in the vanilla creative menu\n\nBreeding two Pilapot has a 20% chance to produce an improved Pilapa: it runs faster and stands taller (long legs!). The boost is permanent and survives reloads."
+ },
+ "more-totems": {
+  "short": "More Totems adds a family of new totems that pick up where the Totem of Undying leaves off. Keep your inventory through death, walk away from any fall, auto-enchant your gear in a pinch, or blast a ring of enemies off their feet — and craft a tougher Iron version of each for the moments that…",
+  "about": "More Totems adds a family of new totems that pick up where the Totem of Undying leaves off. Keep your inventory through death, walk away from any fall, auto-enchant your gear in a pinch, or blast a ring of enemies off their feet — and craft a tougher Iron version of each for the moments that really matter.\n\nA lightweight, vanilla-friendly Fabric mod. No config, no setup — craft a totem, carry it, survive.\n\n| Totem | What it does | Charges | |-------|--------------|:-------:| | Totem of Keep Inventory | Die with it on you and your full inventory survives — keep everything after respawn. | 10 | | Totem of No Fall | Cancels otherwise-lethal fall damage before it ever hits you. | 10 | | Totem of Enchant | Saves you from a fatal blow and applies Unbreaking III to every piece of damageable gear you're carrying. | 10 | | Totem of Shockwave | Saves you from death and knocks every nearby enemy back in an 8-block shockwave. | Single use |"
+ },
+ "BOLHTREY": {
+  "short": "BOLHTREY: ספר החוקים הרשמי של משחק כדורים לטרמפולינה, עם שלושה כדורים ומעקב ניקוד."
+ },
+ "Catching-a-mouse": {
+  "short": "תופסת עכבר: משחק מהירות בדפדפן שבו לוחצים על העכברים לפני שהם בורחים."
+ },
+ "Catch-the-star": {
+  "short": "תפוס את הכוכבים: משחק בדפדפן עם 20 שלבים, כוכבים מסוגים שונים, פצצות וכוחות מיוחדים."
+ },
+ "giamat-travel": {
+  "short": "Giamatravel: a Fabric mod for Minecraft that overhauls transportation, with upgraded horses, boats and minecarts.",
+  "about": "For setup instructions, please see the Fabric Documentation page related to the IDE that you are using.\n\nThis template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects."
+ },
+ "datapack-minecraft-makesence": {
+  "short": "This datapack enhances your Minecraft world with immersive biome-specific effects, granting players unique potion effects and particles based on their location. Features environmental interactions like slowness in deserts, speed boosts in plains, and atmospheric particles in the End, creating a…",
+  "about": "This datapack enhances your Minecraft world with immersive biome-specific effects, granting players unique potion effects and particles based on their location. Features environmental interactions like slowness in deserts, speed boosts in plains, and atmospheric particles in the End, creating a more dynamic and engaging gameplay experience.\n\nBiome Effects: Each biome applies unique potion effects to players - Desert: Slowness - Plains: Speed boost - Mushroom Fields: Regeneration - Cherry Grove: Regeneration - Jungle: Jump boost\n\nBiome Particles: Immersive particle effects based on location - White ash particles in Basalt Deltas - Splash particles in rivers - Ash particles in Deep Dark caves - Cherry leaf particles in Cherry Groves - Bubble particles on beaches - Portal particles in The End - Soul fire particles in Soul Sand Valley"
+ },
+ "Tanakh-Sim": {
+  "short": "סימולציות תנ\"ך דיגיטליות: חוויות אינטראקטיביות של סיפורים מהתנ\"ך, בעברית."
+ },
+ "HarryPotter4CMD": {
+  "short": "Harry Potter spells for the Windows command line, written in Python."
+ },
+ "win12-demo": {
+  "short": "Windows 12 Web Edition: a concept of Windows 12 that runs in the browser.",
+  "about": "🎉🎉 Happy 1st anniversary to Windows 12 Web Edition! o(^o^)o Thank you sincerely for your support!\n\nThe original author is now in the third year of middle school, so there will not be major feature updates from them. Maintenance and continued development are handed over to @User782Tec. See Notices.\n\n🎉🎉 The project has now surpassed ✨3.6k✨ stars on GitHub! Thank you all for your support! 🎊🎈o(^o^)o"
+ },
+ "srl-eraser": {
+  "short": "A browser tool for editing STL files: rotate a 3D model, erase triangles or keep only a selected area."
+ },
+ "chess-for-garmin": {
+  "short": "Chess for Garmin watches against the computer, with levels from ELO 600 to 1500."
+ },
+ "URL2GLB": {
+  "short": "URL to GLB: turns a web address into a colorful 3D QR code, ready for Blender, Unity or 3D printing."
+ },
+ "big-telegram": {
+  "short": "מערכת Python לניטור הודעות Telegram מאנשי קשר מסוימים. monitor.py – רץ ברקע, מאזין להודעות, מצפצף כשמגיע משהו showmessage.py – מציג בגדול על המסך את כל ההודעות שהתקבלו config.json – כל ההגדרות שלב 1 – קבל API מטלגרם 1. לך ל: https://my.telegram.org/auth 2. התחבר עם מספר הטלפון שלך 3. לחץ \"API…",
+  "about": "מערכת Python לניטור הודעות Telegram מאנשי קשר מסוימים. monitor.py – רץ ברקע, מאזין להודעות, מצפצף כשמגיע משהו showmessage.py – מציג בגדול על המסך את כל ההודעות שהתקבלו config.json – כל ההגדרות\n\nשלב 1 – קבל API מטלגרם 1. לך ל: https://my.telegram.org/auth 2. התחבר עם מספר הטלפון שלך 3. לחץ \"API development tools\" 4. צור אפליקציה חדשה (שם + תיאור כלשהם) 5. קבל apiid ו-apihash\n\nwatchedcontacts – אפשר לרשום: שם משתמש: \"johndoe\" (בלי @) מספר טלפון: \"+972501234567\" שם פרטי: \"יוסי\" (פחות מדויק)"
+ },
+ "the-big-holiday-IL-cooldown": {
+  "short": "ספירה לאחור לחופש הגדול, עם הגדרות לשלב הלימודים, שעת הסיום, שישי, שבת וחגים."
+ },
+ "onshape2unshape": {
+  "short": "A joke Chrome extension that replaces the Onshape name and logo with \"Unshape\"."
+ },
+ "3dpaint": {
+  "short": "Sculptor: a 3D painting and sculpting studio in the browser, with brushes, symmetry and OBJ import."
+ },
+ "bomb-sim": {
+  "short": "A bomb defusing prop simulation in the browser: cut the wires on a pretend control panel. For display only."
+ },
+ "claude-skill-DeepResearch": {
+  "short": "A Claude skill for in-depth web research that gathers several sources and writes a report."
+ },
+ "pi-calc": {
+  "short": "A Python program that computes pi, using the GPU or CPU depending on the hardware it finds."
+ },
+ "Warp": {
+  "short": "WARP: אתר של משחקים חינמיים בדפדפן, עם התחברות, שמירה בענן והגשת משחקים."
+ },
+ "DigiTrace": {
+  "about": "🏺 מערכת ניתוח חפירות ארכיאולוגיות 3D מערכת אינטראקטיבית מבוססת דפדפן המיועדת להצגה, ניתוח וסנכרון של מודלים תלת-ממדיים משכבות חפירה. המערכת מאפשרת שילוב של סריקות שונות לכדי סצנה אחת מאוחדת לצורך מחקר ארכיאולוגי ויזואלי.\n\nשלב 1: העלאת המודלים איפה לוחצים: בצד ימין, בתוך התיבה הלבנה עם האייקון 📤. מה קורה: ייפתח חלון לבחירת קבצים מהמחשב. ניתן לבחור מספר קבצים בבת אחת (OBJ, STL, GLB, GLTF). טיפ: המערכת תציג הודעת טעינה עד שהמודל יופיע במרכז המסך.\n\nשלב 2: ניהול ושליטה בשכבות לאחר הטעינה, המודלים יופיעו ברשימה ב-Sidebar הימני. לכל מודל יש 3 כפתורים: 1. כפתור העין: לוחצים כדי להסתיר/להציג את המודל (שימושי כשרוצים לראות מה יש \"מתחת\" לשכבה מסוימת). 2. כפתור הנעץ (📍): לוחצים כדי להתחיל תהליך יישור (ראה שלב 3). 3. כפתור הפח: לוחצים למחיקת המודל מהסצנה."
+ },
+ "Warp-desktop": {
+  "short": "אפליקציית הדסקטופ של WARP – כל המשחקים בחינם, בלי דפדפן. מה יש כאן? WARP-Setup-1.0.0.exe – מתקין רגיל עם קיצור דרך בשולחן העבודה WARP-Portable-1.0.0.exe – פותח ישירות, ללא התקנה שמירת משחקים אופליין המשחקים נשמרים ב: %APPDATA%\\warp-desktop\\ games.json – רשימת כל המשחקים (קאש) savedgames.json –…",
+  "about": "אפליקציית הדסקטופ של WARP – כל המשחקים בחינם, בלי דפדפן.\n\nמה יש כאן? WARP-Setup-1.0.0.exe – מתקין רגיל עם קיצור דרך בשולחן העבודה WARP-Portable-1.0.0.exe – פותח ישירות, ללא התקנה\n\nשמירת משחקים אופליין המשחקים נשמרים ב: %APPDATA%\\warp-desktop\\ games.json – רשימת כל המשחקים (קאש) savedgames.json – המשחקים שבחרת לשמור gamescache/ – קבצי המשחקים המורדים"
+ },
+ "heollama": {
+  "short": "ollama עם תמיכה מובנית בעברית — כל הודעה בעברית מתורגמת לאנגלית לפני שליחה למודל. תרגום חכם: heollama משתמש באותו מודל שבחרת כדי לתרגם — אין צורך ב-API חיצוני! | פקודה | תיאור | |-------|--------| | /exit | יציאה מהתוכנית | | /quit | יציאה מהתוכנית | | Ctrl+C | יציאה מהתוכנית |",
+  "about": "ollama עם תמיכה מובנית בעברית — כל הודעה בעברית מתורגמת לאנגלית לפני שליחה למודל.\n\nתרגום חכם: heollama משתמש באותו מודל שבחרת כדי לתרגם — אין צורך ב-API חיצוני!\n\n| פקודה | תיאור | |-------|--------| | /exit | יציאה מהתוכנית | | /quit | יציאה מהתוכנית | | Ctrl+C | יציאה מהתוכנית |"
+ },
+ "STRATUM": {
+  "short": "STRATUM: תיעוד סטרטיגרפי לחפירות, עם מאגר רישומים, חיפוש וסינון."
+ },
+ "usage-limit-reducer": {
+  "about": "A Claude Code skill that stops you from burning through your usage limit.\n\nClaude re-reads the entire conversation on every turn. One developer measured it: 98.5% of his tokens went to re-reading history, only 1.5% to generating responses. This skill diagnoses where your tokens are actually going and applies Dubi's 11 rules for cutting usage — using real data from the JSONL logs Claude Code already writes to your disk.\n\n1. Measures — runs scripts/usage-report.py against ~/.claude/projects//.jsonl and shows token/cost breakdowns by model, project, and day (with cache-hit % and heuristic callouts). 2. Diagnoses the current session — conversation length, CLAUDE.md presence, model in use. 3. Applies the 2–4 rules most relevant to what it finds. No dumping all 11 on you. 4. Suggests concrete next actions (/compact, /clear, /model claude-haiku-4-5, create CLAUDE.md, etc.) and acts only on confirmation."
+ },
+ "0temp_ai-skill": {
+  "short": "Instructions for an AI assistant that asks for strictly factual, verified answers."
+ },
+ "AI-skill-reservoir": {
+  "short": "AI Skills Registry: a community-curated collection of skills for AI assistants such as Claude, ChatGPT and Gemini."
+ },
+ "madkol2.0": {
+  "short": "מדקול: משחק Scratch שמוצג במסך מלא."
+ },
+ "pose-controlled-subway-surfers": {
+  "short": "Play Subway Surfers with your body: a Python program that reads poses from the camera and presses the arrow keys."
+ },
+ "Nimrod-9000_Bens-Nephew": {
+  "short": "נמרוד 9000: צ'אט AI עם שתי אישיויות, \"גיהינום\" הסרקסטי ו\"גן עדן\" האופטימי."
+ },
+ "statsme": {
+  "short": "Tea Stats: יומן תה אישי עם היסטוריה וסטטיסטיקות."
+ },
+ "OwnFIT": {
+  "short": "OwnFIT: מתכנן אימונים עם לוח שנה, ספריית אימונים, תוכנית וחיבור ל-Google Calendar."
+ },
+ "py2exe": {
+  "short": "A Python tool that turns a Python script into a Windows EXE file using PyInstaller."
+ },
+ "the-password-game": {
+  "short": "Password Game: בונים סיסמה שעומדת ב-50 דרישות."
+ },
+ "PC-app-priority-manager": {
+  "short": "A Python tool that changes the CPU, RAM and I/O priority of any running program."
+ },
+ "del100": {
+  "short": "A Python tool that permanently deletes files by overwriting them several times."
+ },
+ "timelaps-screenshot": {
+  "short": "צילום מסך אוטומטי במרווחים קבועים והורדת התמונות כקובץ ZIP."
+ },
+ "qStats": {
+  "short": "qStats: בונה טפסים, עם שיתוף קישור, תשובות, סטטיסטיקות וייצוא ל-CSV ול-JSON."
+ },
+ "telegram-bot-cmd": {
+  "short": "A Telegram bot that lets authorized users run commands on their computer from the chat."
+ },
+ "Encryption-text": {
+  "short": "הצפנה ופענוח טקסט ב-16 שיטות, ביניהן קיסר, אניגמה, פלייפייר ומורס."
+ },
+ "update-all-apps": {
+  "short": "סקריפט Batch רב-עוצמה המיועד לאוטומציה מלאה של עדכוני תוכנה, סביבות פיתוח וחבילות מערכת ב-Windows. הסקריפט חוסך זמן יקר על ידי ריכוז כל פעולות התחזוקה במקום אחד. בדיקת הרשאות מנהל (Elevated Privileges): הסקריפט מזהה אם הוא רץ ללא הרשאות ומשדרג את עצמו אוטומטית (Run as Admin). ניהול חבילות מערכת…",
+  "about": "סקריפט Batch רב-עוצמה המיועד לאוטומציה מלאה של עדכוני תוכנה, סביבות פיתוח וחבילות מערכת ב-Windows. הסקריפט חוסך זמן יקר על ידי ריכוז כל פעולות התחזוקה במקום אחד.\n\nבדיקת הרשאות מנהל (Elevated Privileges): הסקריפט מזהה אם הוא רץ ללא הרשאות ומשדרג את עצמו אוטומטית (Run as Admin). ניהול חבילות מערכת: בדיקה והתקנה אוטומטית של Winget ו-Scoop אם הם חסרים. הוספת מאגרי תוכנה (Buckets) חיוניים ל-Scoop (extras, versions, nerd-fonts, games, nonportable). עדכון שקט וגורף לכל האפליקציות המותקנות דרך מנהלי החבילות. סביבות פיתוח (DevOps & Programming): Node.js/NPM: עדכון גירסת ה-NPM והחבילות הגלובליות. Python/Pip: שדרוג ה-Pip עצמו ועדכון אוטומטי של כל חבילות ה-Python המותקנות במערכת.\n\n1. העתק את קוד הסקריפט לקובץ טקסט חדש. 2. שמור את הקובץ עם סיומת .bat (לדוגמה: UpdateAll.bat). 3. הרץ את הקובץ בלחיצה כפולה. 4. אשר את חלונית ה-UAC במידה ותופיע."
+ },
+ "transcriber": {
+  "short": "מתמלל קולי בדפדפן בעברית, אנגלית ושפות נוספות, עם העתקה והורדה."
+ },
+ "calc": {
+  "short": "מחשבון: מחשבון פשוט ומדעי, המרת מטבעות, משקל ואורך, וספירת מילים."
+ },
+ "logging-ram-cpu": {
+  "short": "A Windows batch script that logs RAM and CPU usage to a CSV file."
+ },
+ "live-price-tracker-chrome-extension": {
+  "short": "תוסף Chrome למעקב אחרי מחירים בזמן אמת, עם התראות, גרפים וחיזוי מחיר.",
+  "about": "🛠 טכנולוגיות JavaScript (ES6+) Chrome Extension API (Storage, Notifications, Runtime, Alarms) Chart.js (ויזואליזציה של נתונים) TensorFlow.js (AI וחיזוי מחירים) HTML/CSS (ממשק המשתמש של הפופ-אפ) MutationObserver API (זיהוי שינויים בזמן אמת)\n\nהתוסף כולל מערכת AI מתקדמת לניתוח וחיזוי מחירים:\n\nתכונות: חיזוי מחירים - חיזוי המחיר לשבוע הבא עם רמת ביטחון ציון קנייה - ציון אוטומטי 1-10 (כמה כדאי לקנות) ניתוח מגמות - עולה/יורד/יציב תנודתיות - זיהוי אם המחיר משתנה הרבה או מעט המלצות חכמות - \"קנה עכשיו\", \"חכה\", \"מחיר סביר\""
+ },
+ "removing_bad_trends_and_curses_chrome_extension": {
+  "short": "Brainrot Blocker: תוסף Chrome שמצנזר טרנדים וקללות בדפים, לפי קטגוריות."
+ },
+ "tetris-numbers_chrome-extension": {
+  "short": "A Chrome extension that shows all numbers on web pages in the Tetrasaim font."
+ },
+ "the-periodic-table": {
+  "short": "טבלת היסודות המחזורית האינטראקטיבית: פרטים מלאים על כל יסוד וסינון לפי קבוצות."
+ },
+ "model-locel-offline-import-helper": {
+  "short": "מדריך להוספת בחירת מודלי AI מקומיים לפרויקט, עם זיהוי RAM, פס התקדמות ומטמון."
+ },
+ "pro-english": {
+  "short": "English Fun Quiz: לומדים אנגלית עם טריוויה, דו-שיח, השלמת משפטים ותרגול דיבור."
+ },
+ "broken-phone-translate": {
+  "short": "HyperTranslate: טלפון שבור, מעבירים טקסט בשרשרת תרגומים בין שפות ורואים מה יוצא."
+ },
+ "my-chef": {
+  "short": "מתכון בקליק: חיפוש ויצירת מתכונים בעזרת AI, עם מועדפים ורשימת קניות."
+ },
+ "decimal-clock-for-garmin": {
+  "short": "A decimal time watch face for Garmin watches."
+ },
+ "Rock-Paper-Scissors": {
+  "short": "אבן נייר ומספריים בדפדפן: מול המחשב, שני שחקנים או אונליין, עם סטטיסטיקות."
+ },
+ "DND-helper": {
+  "short": "Chronicle: an online room for tabletop RPG games, with characters, a map and shared tools."
+ },
+ "drone-game": {
+  "short": "משחק הרחפן: טיסה ברחפן בדפדפן, עם ארבע רמות קושי."
+ },
+ "tetris": {
+  "short": "טטריס קלאסי בדפדפן."
+ },
+ "money-save-stats": {
+  "short": "הכסף: מעקב חיסכון למשפחה, עם חשבונות להורה ולילד."
+ },
+ "snake": {
+  "short": "סנייק: משחק הנחש הקלאסי בדפדפן, עם ארבע רמות קושי ושיא."
+ },
+ "Bee-nest-game": {
+  "short": "כוורת הדבש: משחק לחיצות שבו אוספים דבש, מוכרים אותו וקונים שדרוגים."
+ },
+ "ai-private-bot": {
+  "short": "A private AI chat bot with a web interface, a Telegram bot and an API, protected by a password."
+ },
+ "Main-site": {
+  "short": "ארץ עיר אונליין: משחק ארץ עיר מרובה שחקנים בדפדפן."
+ },
+ "garden-game": {
+  "short": "גינת הפלאים: משחק גינה שבו שותלים, משקים, קוצרים וקונים זרעים."
+ },
+ "Computer-turn": {
+  "short": "🖥️ מערכת חילוק תורות במחשב (Computer Time Manager) מערכת חכמה, מעוצבת וידידותית לניהול זמן מסך וסדר הוגן בין ילדים. הפרויקט נועד לפתור את ה\"וויכוחים\" על זמן המחשב באמצעות אוטומציה, חוקים מוגדרים מראש וממשק ויזואלי ברור. ניהול תורים דינמי: הוספת ילדים, קביעת סדר ידני או ערבוב אקראי (Shuffle)…",
+  "about": "🖥️ מערכת חילוק תורות במחשב (Computer Time Manager)\n\nמערכת חכמה, מעוצבת וידידותית לניהול זמן מסך וסדר הוגן בין ילדים. הפרויקט נועד לפתור את ה\"וויכוחים\" על זמן המחשב באמצעות אוטומציה, חוקים מוגדרים מראש וממשק ויזואלי ברור.\n\nניהול תורים דינמי: הוספת ילדים, קביעת סדר ידני או ערבוב אקראי (Shuffle). מערכת חוקים וקנסות (Rules Engine): בניית נוסחאות מותאמות אישית (למשל: \"אם ילד חרג ב-5 דקות, קזז לו 10 דקות מהתור הבא\"). תעדוף פעילויות: אפשרות למתן עדיפות אוטומטית לילדים העוסקים בלמידה (שיעורי בית, תכנות) על פני משחקים. ממשק מותאם אישית (Themes): תמיכה בערכות נושא: בהיר, כהה, ואוקיינוס. התראות חכמות: התראות קוליות (צפצוף) וויזואליות (הבהוב מסך) לפני סיום התור ובזמן הסיום. מעקב וסטטיסטיקה: מעקב אחר זמני שימוש בפועל ואפשרות לייצוא נתונים. רספונסיביות: מותאם לעבודה מהמחשב, מהטאבלט או מהנייד."
+ },
+ "fake-virus-chrome-setup": {
+  "short": "סקריפט Batch פשוט למטרות שעשוע ומתיחה בלבד. הסקריפט מדמה תהליך של \"פריצה\" והרס של המחשב בעזרת אפקטים ויזואליים, מבלי לבצע שום שינוי או נזק לקבצים שלכם. 1. הסוואה ראשונית: מציג מצג שווא של התקנת Google Chrome. 2. הודעת \"ווירוס\": משנה את צבע המסך ומציג הודעות שגיאה ומחיקה של תיקיית System32. 3…",
+  "about": "סקריפט Batch פשוט למטרות שעשוע ומתיחה בלבד. הסקריפט מדמה תהליך של \"פריצה\" והרס של המחשב בעזרת אפקטים ויזואליים, מבלי לבצע שום שינוי או נזק לקבצים שלכם.\n\n1. הסוואה ראשונית: מציג מצג שווא של התקנת Google Chrome. 2. הודעת \"ווירוס\": משנה את צבע המסך ומציג הודעות שגיאה ומחיקה של תיקיית System32. 3. הפעלה מחדש של הממשק: מבצע taskkill ל-explorer.exe ומחזיר אותו כדי לגרום למסך \"להבהב\" וליצור תחושת תקלה. 4. מצב בהלה (PowerShell): מריץ קוד שגורם לעכבר לזוז לבד וממלא את המסך בכיתוב אדום של המילה ERROR. 5. סימולציית מחיקה: מריץ את פקודת ה-tree שמציגה רשימת קבצים רצה במהירות כדי לדמות מחיקה המונית של הדיסק הקשיח.\n\n1. העתיקו את קוד ה-Batch לקובץ טקסט חדש (Notepad). 2. שמרו את הקובץ בשם לבחירתכם עם סיומת .bat (לדוגמה: setupchrome.bat). 3. הריצו את הקובץ בלחיצה כפולה."
+ },
+ "codeing-resources": {
+  "short": "A collection of loading animations for web pages, with color, size, speed and percentage controls."
+ },
+ "world-simulator": {
+  "short": "סימולטור מלחמות עולמי: משחק בדפדפן עם מפת עולם, מדינות וקרבות."
+ },
+ "live-server-HTML-creator": {
+  "short": "סקריפט BAT פשוט להרצת שרת מקומי עבור קבצי HTML עם פתיחה אוטומטית בדפדפן. סקריפט זה מאפשר לך לגרור קובץ HTML ולהריץ אותו באופן מיידי בשרת מקומי. השרת ייפתח אוטומטית בדפדפן המועדף עליך (Chrome או Edge). 🚀 הפעלה מהירה - פשוט גרור את הקובץ על הסקריפט 🌐 פתיחה אוטומטית - נפתח אוטומטית ב-Chrome, Edge…",
+  "about": "סקריפט BAT פשוט להרצת שרת מקומי עבור קבצי HTML עם פתיחה אוטומטית בדפדפן.\n\nסקריפט זה מאפשר לך לגרור קובץ HTML ולהריץ אותו באופן מיידי בשרת מקומי. השרת ייפתח אוטומטית בדפדפן המועדף עליך (Chrome או Edge).\n\n🚀 הפעלה מהירה - פשוט גרור את הקובץ על הסקריפט 🌐 פתיחה אוטומטית - נפתח אוטומטית ב-Chrome, Edge או דפדפן ברירת המחדל 🛑 סגירה נקייה - סגירת הקונסול עוצרת את השרת ✅ בדיקת תנאים - בודק אם Python מותקן ואם הקובץ קיים 📁 תמיכה בנתיבים - עובד עם קבצים בכל תיקייה"
+ },
+ "Despair-table": {
+  "short": "טבלת ייאוש: ספירת ימים לאירועים כמו טיול או יום הולדת, עם משפטי עידוד."
+ },
+ "minecraft-resource-packs-unites": {
+  "short": "A Python script that merges several Minecraft resource packs into one."
+ },
+ "chess-PGN-viewer": {
+  "short": "Chess PGN Viewer: מדביקים PGN ועוברים על משחק השחמט מהלך אחרי מהלך."
+ },
+ "WinSDK---Native-Windows-SDK": {
+  "about": "This is a very simple example of how to read what users do (mouse/keyboard) in multiplex or switched mode.\n\nEnable the SDK option in the settings of mousemux and also enable the 'target' window option. Then compile this example, on most compilers do:\n\nrun main.exe and then run MouseMux. You can now draw on the screen with any of the mice."
+ },
+ "Map-to-globe": {
+  "short": "גלובוס תלת-ממדי: מעלים תמונה והיא מוצגת על כדור שאפשר לסובב ולהגדיל."
+ }
+}

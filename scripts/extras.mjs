@@ -24,8 +24,13 @@ export function feed(projects) {
 export async function checkSite(p) {
   const r = p.site && await fetch(p.site, { signal: AbortSignal.timeout(10000) }).catch(() => null);
   if (p.site && (!r || [404, 410].includes(r.status) || r.status >= 500)) p.broken = true; else delete p.broken;
+  const html = r?.ok ? await r.text().catch(() => '') : '';
+  // only my own pages describe the project: a store or video page would describe itself
+  const own = p.site && /(^|\.)(github\.io|giamat13\.com)$/.test(new URL(p.site).hostname);
+  const meta = own && html.match(/<meta[^>]+name=["']description["'][^>]*content=(["'])(.*?)\1/i);
+  if (meta) p.siteDescription = meta[2].replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&'); else delete p.siteDescription;
   // the page's visible text says what it is, even when the repo has no description
-  return r?.ok ? (await r.text().catch(() => '')).replace(/<(script|style|svg)[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ') : '';
+  return html.replace(/<(script|style|svg)[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ');
 }
 
 const STOP = new Set('the and for with you your are this that from can not all new use one into how its has have will was run see get set out a an of to in on is it or by be as at http https github com www project app web site html css javascript python file files code install license mit readme giamat giamat13 garmin monkey watch connect iq minecraft claude skill game games play google sign login password account של את על עם או זה לא כל אם יש הוא אני כדי גם רק משחק התחבר התחברות שם שלך כאן לחץ בחר הגדרות'.split(' '));

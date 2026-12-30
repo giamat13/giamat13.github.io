@@ -4,6 +4,7 @@ import { categorize } from './categories.mjs';
 import { syncTopics } from './topics.mjs';
 import { addExtras, addSimilar, checkSite, feed } from './extras.mjs';
 import { buildSearchData } from '../search.mjs';
+import { summarize } from './summary.mjs';
 const USER = 'GIAMAT13';
 const h = { 'User-Agent': 'projects-site', ...(process.env.GITHUB_TOKEN && { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` }) };
 const api = async (p) => { const r = await fetch(`https://api.github.com/${p}`, { headers: h }); if (!r.ok) return r.status === 404 ? null : Promise.reject(new Error(`${p}: ${r.status}`)); return r.json(); };
@@ -94,18 +95,25 @@ for (const r of repos) {
   });
 }
 const texts = new Map(out.map((p) => [p.name, '']));
+const readmes = new Map();
 const topicsOf = new Map(repos.map((r) => [r.name, ownTopics(r)]));
-for (let i = 0; i < out.length; i += 16) await Promise.all(out.slice(i, i + 16).map(async (p) => { texts.set(p.name, await addExtras(p, topicsOf.get(p.name), multiplayer, notMultiplayer)); }));
+for (let i = 0; i < out.length; i += 16) await Promise.all(out.slice(i, i + 16).map(async (p) => { const readme = await addExtras(p, topicsOf.get(p.name), multiplayer, notMultiplayer); readmes.set(p.name, readme); texts.set(p.name, readme); }));
 // resolve in parallel batches
 for (let i = 0; i < out.length; i += 16) await Promise.all(out.slice(i, i + 16).map(async (p) => { if (p.site && !p.fromHome) p.site = await resolveSite(p.site); }));
 for (let i = 0; i < out.length; i += 16) await Promise.all(out.slice(i, i + 16).map(async (p) => { texts.set(p.name, `${texts.get(p.name)} ${await checkSite(p)}`); }));
+const manual = existsSync('descriptions.json') ? JSON.parse(readFileSync('descriptions.json', 'utf8')) : {};
+const summaries = {};
 for (const p of out) {
+  const s = summarize(p, readmes.get(p.name), manual, p.siteDescription);
+  if (s) summaries[p.name] = s;
+  delete p.siteDescription;
   delete p.fromHome;
   // Reuse the README and visible site text already retrieved for similar.json.
   // The directory's own site lists every project; indexing it would match unrelated queries.
   p.search = buildSearchData(p, p.name.toLowerCase() === 'giamat13.github.io' ? '' : texts.get(p.name), topicsOf.get(p.name));
 }
 // its own file: the home page does not need it
+writeFileSync('summaries.json', JSON.stringify(summaries, null, 1));
 writeFileSync('similar.json', JSON.stringify(addSimilar(out, texts)));
 if (process.env.TOPICS_TOKEN) writeFileSync('topics.json', JSON.stringify(await syncTopics(out, repos, topicState, USER, process.env.TOPICS_TOKEN), null, 1));
 out.sort((a, b) => b.pushed.localeCompare(a.pushed));
