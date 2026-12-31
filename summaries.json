@@ -362,6 +362,10 @@
  "new-year": {
   "about": "Open index.html in a browser. All assets are included, so the countdown works offline.\n\nThe countdown follows your device's local time. In the last ten seconds of December 31, each number fills the screen. Keep the page open for the midnight show. From an hour before midnight, the screen stays on in supported browsers. Fireworks and fountains light up the snow and the lake, confetti falls, and sparks spell out the new year in gold. An aurora spreads across the sky and paper lanterns rise from the water. Until then the scene stays calm, with gentle snow, chimney smoke, and a small boat.\n\nThe greeting stays on screen throughout January 1. Opening the page within the first minute still plays the show. Later that day, only the greeting appears. On January 2, the countdown starts again for the next year."
  },
+ "newyear": {
+  "short": "Count down to local midnight, tap the sky to launch fireworks, and share the celebration with a phone. This standalone Connect IQ watch app brings newyear.giamat13.com to the wrist. | Countdown | Final ten seconds | January 1 | Open on phone | | :---: | :---: | :---: | :---: | | | | | | | | | | |…",
+  "about": "Count down to local midnight, tap the sky to launch fireworks, and share the celebration with a phone. This standalone Connect IQ watch app brings newyear.giamat13.com to the wrist.\n\n| Countdown | Final ten seconds | January 1 | Open on phone | | :---: | :---: | :---: | :---: | | | | | | | | | | |\n\nDesign previews from the interactive HTML mockup. Download both normal and 2026 to the same folder and open either file locally. Use the gear to switch designs, compare 21 display layouts or replay midnight."
+ },
  "Nimrod-9000_Bens-Nephew": {
   "short": "נמרוד 9000: צ'אט AI עם שתי אישיויות, \"גיהינום\" הסרקסטי ו\"גן עדן\" האופטימי."
  },
