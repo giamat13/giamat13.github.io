@@ -174,6 +174,9 @@
  "deep-research": {
   "short": "A Claude skill for deep research: it plans, searches the web, ties every claim to a source and continues until the goal is met."
  },
+ "DeepThought": {
+  "about": "A Chrome extension that turns \"answer to life the universe and everything\" into 42 as you type, so calculators can do math with it.\n\nWebsite and download: https://deepthought.giamat13.com/\n\nSpaces, hyphens, underscores, commas, capital letters, a leading \"the\" / \"ultimate\", one typo per word and copied LaTeX (\\\\ , \\\\operatorname{and}) don't matter."
+ },
  "del100": {
   "short": "A Python tool that permanently deletes files by overwriting them several times."
  },
@@ -273,6 +276,9 @@
  },
  "info-keeper-for-garmin": {
   "short": "An app for Garmin watches that keeps categories of codes, numbers or a weekly timetable, with a web editor that creates the data to paste into the watch."
+ },
+ "israel-alerts-map": {
+  "about": "Live map of rocket alerts in Israel: coloured alert areas, town search, history by time.\n\nEvery push to main is deployed automatically by Cloudflare Workers Builds.\n\nEverything (page and data proxy) is in worker.js."
  },
  "katawise": {
   "about": "Puzzle games with one more direction. Each game lives in its own folder in games/:\n\nKatawise, the main game: a puzzle game in four real dimensions, in English and Hebrew. Another Me (עוד אני): time-loop puzzles with a team of yourself, in Hebrew.\n\nKata the cat gets out of locked houses because she knows one more direction. In this game that direction is the seasons. Turn the world, and winter, spring, summer and autumn stand side by side, so a wall that is shut in autumn can be walked around by way of winter."
@@ -577,6 +583,9 @@
   "short": "ממשק דפדפן מקומי ופשוט ל-yt-dlp: מדביקים קישור, בודקים, ומורידים. השרת רץ רק על המחשב שלך (127.0.0.1) ולא נגיש מהרשת. Python 3.10 ומעלה ffmpeg — נדרש למיזוג וידאו+שמע ולהמרת אודיו. בלעדיו הורדת וידאו עובדת בקובץ אחד (לפי הפורמט הזמין), אבל מיזוג והמרה לא. 1. הדביקו קישור לסרטון, לפלייליסט או לאתר…",
   "about": "ממשק דפדפן מקומי ופשוט ל-yt-dlp: מדביקים קישור, בודקים, ומורידים. השרת רץ רק על המחשב שלך (127.0.0.1) ולא נגיש מהרשת.\n\nPython 3.10 ומעלה ffmpeg — נדרש למיזוג וידאו+שמע ולהמרת אודיו. בלעדיו הורדת וידאו עובדת בקובץ אחד (לפי הפורמט הזמין), אבל מיזוג והמרה לא.\n\n1. הדביקו קישור לסרטון, לפלייליסט או לאתר נתמך. 2. לחצו בדוק כדי לראות כותרת, תמונה ואיכויות זמינות. 3. בחרו וידאו או אודיו, איכות, ואם צריך כתוביות. 4. לחצו הורד. ההורדות רצות ברקע, ואפשר לעקוב אחריהן ברשימה."
  },
+ "end-year-cooldown-garmin": {
+  "short": "A Garmin watch widget that counts down to the end of the school year, with a web page for building the school schedule."
+ },
  "zombie-tag": {
   "short": "A Zombie Tag built with Expo and React Native. The game runs as an Android app (in the emulator or on a phone) and in the browser. Both come from the same code in src/, so a change made once shows up in both. Code that differs per platform is isolated behind Platform.OS checks (for example…",
   "about": "A Zombie Tag built with Expo and React Native.\n\nThe game runs as an Android app (in the emulator or on a phone) and in the browser. Both come from the same code in src/, so a change made once shows up in both. Code that differs per platform is isolated behind Platform.OS checks (for example keyboard controls on web, haptics on Android).\n\nTo try the browser version without installing the Android tools: npm install, then npm run web (or npm run web:offline for bots only). npm run web:build exports a static site to dist/."
@@ -613,9 +622,6 @@
  },
  "lucid-dream-generator": {
   "short": "A Garmin watch app that tries to detect REM sleep from the watch sensors, to help with lucid dreaming."
- },
- "end-year-cooldown-garmin": {
-  "short": "A Garmin watch widget that counts down to the end of the school year, with a web page for building the school schedule."
  },
  "tetraism-calendar-for-garmin": {
   "short": "The Tetraism calendar on a Garmin watch, with holidays, days off and an option to switch to the Gregorian calendar."
