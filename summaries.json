@@ -33,6 +33,9 @@
   "short": "סקריפט Python שמזיז את העכבר בעצמו ומצייר עיגול בתוכנת צייר (למשל MS Paint). למי שרוצה עיגול מושלם, בלי יד רועדת. 1. ציור חופשי (ברירת מחדל) – העכבר עובר על היקף העיגול נקודה-נקודה. הדיוק מוגבל לפיקסלים, ולכן התוצאה תהיה כמעט מושלמת, אבל לא מושלמת לגמרי. 2. מצב --shape – העכבר גורר תיבה מרובעת…",
   "about": "סקריפט Python שמזיז את העכבר בעצמו ומצייר עיגול בתוכנת צייר (למשל MS Paint). למי שרוצה עיגול מושלם, בלי יד רועדת.\n\n1. ציור חופשי (ברירת מחדל) – העכבר עובר על היקף העיגול נקודה-נקודה. הדיוק מוגבל לפיקסלים, ולכן התוצאה תהיה כמעט מושלמת, אבל לא מושלמת לגמרי. 2. מצב --shape – העכבר גורר תיבה מרובעת, בדיוק כמו כלי האליפסה בתוכנת הצייר. כשהתיבה מרבועת, התוכנה מציירת עיגול מתמטי מושלם. זו הדרך להגיע ל-100%.\n\nPython 3 החבילה pyautogui נבדק בעיקר על Windows. בשאר המערכות, לזיהוי מסכים מומלץ להתקין גם screeninfo."
  },
+ "azakot": {
+  "about": "Live map of rocket alerts in Israel: coloured alert areas, town search, history by time.\n\nEvery push to main is deployed automatically by Cloudflare Workers Builds.\n\nEverything (page and data proxy) is in worker.js."
+ },
  "bambu-widget": {
   "short": "A small, borderless, always-on-top desktop widget that shows the progress of your Bambu Lab 3D printer. Cloud mode (printer bound to your Bambu account, no LAN Only Mode needed): Local mode (printer needs LAN Only Mode and Developer Mode):",
   "about": "A small, borderless, always-on-top desktop widget that shows the progress of your Bambu Lab 3D printer.\n\nCloud mode (printer bound to your Bambu account, no LAN Only Mode needed):\n\nLocal mode (printer needs LAN Only Mode and Developer Mode):"
@@ -276,9 +279,6 @@
  },
  "info-keeper-for-garmin": {
   "short": "An app for Garmin watches that keeps categories of codes, numbers or a weekly timetable, with a web editor that creates the data to paste into the watch."
- },
- "israel-alerts-map": {
-  "about": "Live map of rocket alerts in Israel: coloured alert areas, town search, history by time.\n\nEvery push to main is deployed automatically by Cloudflare Workers Builds.\n\nEverything (page and data proxy) is in worker.js."
  },
  "katawise": {
   "about": "Puzzle games with one more direction. Each game lives in its own folder in games/:\n\nKatawise, the main game: a puzzle game in four real dimensions, in English and Hebrew. Another Me (עוד אני): time-loop puzzles with a team of yourself, in Hebrew.\n\nKata the cat gets out of locked houses because she knows one more direction. In this game that direction is the seasons. Turn the world, and winter, spring, summer and autumn stand side by side, so a wall that is shut in autumn can be walked around by way of winter."
@@ -582,6 +582,9 @@
  "Ytdlp-ui": {
   "short": "ממשק דפדפן מקומי ופשוט ל-yt-dlp: מדביקים קישור, בודקים, ומורידים. השרת רץ רק על המחשב שלך (127.0.0.1) ולא נגיש מהרשת. Python 3.10 ומעלה ffmpeg — נדרש למיזוג וידאו+שמע ולהמרת אודיו. בלעדיו הורדת וידאו עובדת בקובץ אחד (לפי הפורמט הזמין), אבל מיזוג והמרה לא. 1. הדביקו קישור לסרטון, לפלייליסט או לאתר…",
   "about": "ממשק דפדפן מקומי ופשוט ל-yt-dlp: מדביקים קישור, בודקים, ומורידים. השרת רץ רק על המחשב שלך (127.0.0.1) ולא נגיש מהרשת.\n\nPython 3.10 ומעלה ffmpeg — נדרש למיזוג וידאו+שמע ולהמרת אודיו. בלעדיו הורדת וידאו עובדת בקובץ אחד (לפי הפורמט הזמין), אבל מיזוג והמרה לא.\n\n1. הדביקו קישור לסרטון, לפלייליסט או לאתר נתמך. 2. לחצו בדוק כדי לראות כותרת, תמונה ואיכויות זמינות. 3. בחרו וידאו או אודיו, איכות, ואם צריך כתוביות. 4. לחצו הורד. ההורדות רצות ברקע, ואפשר לעקוב אחריהן ברשימה."
+ },
+ "zucchini-simulator": {
+  "about": "A funny browser game in Hebrew. You are a zucchini: sprout, lure a bee, grow, and hide from the gardener.\n\nFeatures Three life stages: sprout, flower, zucchini 8 endings to collect, one of them secret Falling drops, sunbeams and fertilizer to catch, with combos and small missions Visitors: a snail, aphids, a crow, a mole, a heat wave, aliens and the gardener 23 questions from the neighbours in the vegetable bed Day and night, sound, touch and keyboard (1 to 4)\n\nDevelopment The whole game is public/index.html, with no build step. Open it in a browser to run it. Pushing to main deploys it to Cloudflare automatically."
  },
  "end-year-cooldown-garmin": {
   "short": "A Garmin watch widget that counts down to the end of the school year, with a web page for building the school schedule."

@@ -475,5 +475,8 @@
  ],
  "DeepThought": [
   "pc-tool"
+ ],
+ "zucchini-simulator": [
+  "game"
  ]
 }
